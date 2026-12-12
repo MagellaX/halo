@@ -2,7 +2,7 @@
 
 **ft-hf · Qwen/Qwen3-4B-Instruct-2507 · Modal · Team lead @MagellaX**
 
-Public fork branch `submission/ft-hf`
+Public fork branch `submission/ft-hf` · [Writeup](https://huggingface.co/spaces/alpha69420/halo-kernel-audit-writeup) · [Film](https://x.com/Infopulsed/status/2131812847902654726) · [X post with writeup](https://x.com/Infopulsed/status/2131813799242121451)
 
 ## What I changed
 

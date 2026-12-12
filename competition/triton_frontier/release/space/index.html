@@ -72,27 +72,48 @@
       .metrics small {display:inline}
       #detail {scroll-margin-top:12px}
     }
+    nav {display:flex; flex-wrap:wrap; gap:.55rem 1.4rem; font-size:.94rem; font-weight:600; padding-top:8px}
+    a {text-underline-offset:.17em}
+    h1 {font-size:clamp(2.05rem,4.8vw,3.8rem); max-width:25ch}
+    p {line-height:1.65; overflow-wrap:anywhere}
+    h2,section {scroll-margin-top:1.1rem}
+    .equation {font:500 clamp(.94rem,2vw,1.38rem)/1.75 ui-monospace,monospace;color:var(--green);max-width:65ch;padding:16px 18px;background:#e5eee8;border-left:3px solid var(--green)}
+    .equation sub {font-size:.65em}
+    aside {padding:1.25rem 1.5rem;background:white;border:1px solid var(--line);border-left:4px solid var(--green);margin-block:1.7rem;max-width:84ch}
+    aside h3 {margin:0;font-size:1.36rem} aside p:last-child {margin-bottom:0}
+    @media(max-width:580px){main {padding:24px 15px 54px} aside {padding:1rem} .lede{font-size:1.08rem}}
   </style>
 </head>
 <body>
 <main>
   <div class="eyebrow">White Circle Halo Competition · ft-hf · Team lead: @MagellaX</div>
-  <h1>How often does kernel RL need the GPU to check its work?</h1>
-  <p class="lede">I trained Qwen3-4B to write fused Triton kernels. A CPU interpreter checked the answers first. I then sampled whole groups for a more expensive GPU check. How much learning survived?</p>
-  <h2>Change the formula, keep the inputs</h2>
-  <p>Move one multiplication inside a SiLU and a fast answer can become the wrong answer. On 16 edited programs, the original model scored <strong>0/48</strong>, supervised training reached <strong>19/48</strong> and the merged model after audited RL reached <strong>22/48</strong>. Each win passed three numerical tests and ran more than 1.05× as fast as compiled PyTorch on H200. Each program got three draws. Most of the gain came before RL.</p>
-  <p>All four operator families appeared in training. Requiring both the familiar and changed versions to pass cut the final score to <strong>20/48</strong>, up from 16/48 after supervised training. In separate three-seed comparisons the CPU-only approach scored highest on that paired test. <a href="#transfer">Inspect the formula changes and regressions.</a></p>
-  <h2>What the audits saved on the original tasks</h2>
+  <h1>Selective GPU verification for kernel reinforcement learning</h1>
+  <p class="lede">With full GPU verification, Qwen3-4B took 2.36 seconds on average to generate eight Triton kernels per step. The trainer then waited another 11 seconds for the last grade. That gap made verification a natural place to look for savings.</p>
+  <p>I tested whether a CPU interpreter could do most of the checking while a smaller sample of GPU tests kept the learning signal accurate. In these runs, Halo’s group relative policy optimization (GRPO) compared four answers to the same prompt. A single wrong grade can change the update for all four.</p>
+  <nav aria-label="Research materials"><a href="#method">Method</a><a href="#transfer">Model evaluation</a><a href="#allocation">Training cost</a><a href="#reproduce">Reproduction</a><a href="https://x.com/Infopulsed/status/2131812847902654726">Five Rows · 94 s</a></nav>
+  <h2>Verification time and model performance</h2>
+  <p>In the first experiment, I compared full verification with a 25% chance of auditing each eligible group. I trained three pairs of models for 60 steps each. On 16 related tasks, the two methods finished one successful sample apart. The direction of that difference varied across seeds.</p>
+
   <div class="metrics" aria-label="Three matched training seeds">
-    <div><span class="label">Verifier time saved</span><b>70.7%</b><small>5,797 → 1,699 summed seconds</small></div>
+  <div><span class="label">Verifier time saved</span><b>70.7%</b><small>5,796.7 → 1,698.7 summed seconds</small></div>
     <div><span class="label">Strict GPU checks</span><b>551 → 131</b><small>Full → selective auditing</small></div>
-    <div><span class="label">Successful draws</span><b>110 → 111</b><small>Out of 144 per method</small></div>
+  <div><span class="label">Correct and fast</span><b>110 → 111</b><small>Out of 144 samples per method</small></div>
   </div>
-  <small>Unmerged models · 16 related tasks · 3 training seeds × 3 samples per task. These counts do not establish equivalent quality.</small>
+  <small>Full verification → selective auditing. Each checkpoint contributes three samples per task. The same four operator families appeared in training.</small>
+  <p>Summing time across verifiers measures work. The training bill also depends on what overlaps and how long the GPUs stay allocated. In a <a href="#allocation">separate 24-step experiment</a>, prioritizing centered normalization reduced metered training cost by <strong>24.3%</strong> against an earlier full-verification control. Correctness rose slightly on the targeted tests and fell slightly on both broader tests. Neither study establishes what it costs to reach the same quality.</p>
+  <h2 id="method">How a GPU audit changes the learning signal</h2>
+  <p>I fine-tuned <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507">Qwen3-4B-Instruct-2507</a> with White Circle Halo. For each prompt the model wrote four candidate kernels. When all four programs were identical, their relative advantages were zero. Otherwise the interpreter graded the group and a random draw determined whether to verify every distinct program in that group on an H200.</p>
+  <p>Let <var>A</var><sub>CPU</sub> and <var>A</var><sub>GPU</sub> be the advantages after normalizing each set of grades within the group. For an audit probability <var>p</var>, the update uses</p>
+  <div class="equation" role="math" aria-label="CPU advantage plus the audit indicator divided by the audit probability times the difference between GPU and CPU advantages">A = A<sub>CPU</sub> + <span>(audited / p)</span> × (A<sub>GPU</sub> − A<sub>CPU</sub>)</div>
+  <p>Here <code>audited</code> is 1 for a selected group and 0 otherwise. At <var>p</var> = 0.25, an audited group contributes four times the difference between the two estimates. Unaudited groups use the CPU estimate alone. If the interpreter fails, the group gets a full check with <var>p</var> = 1. For a fixed group, averaging over the random draw recovers the full GPU advantage. A rare, large correction can still change the next model update and every rollout that follows.</p>
+  <p>I first ran two stages of supervised fine-tuning (SFT) on 186 curriculum examples and 120 kernel examples. Screening selected 31 prompts, 26 with mixed correctness and five with speed differences. For each training seed (731, 732 and 733), the two policies saw the same 30 prompts twice, in the same order. Incorrect kernels earned zero. Correct kernels earned 0.25 plus a log speed bonus that saturated at 2× compiled PyTorch. I used a separate 1.05× cutoff for evaluation.</p>
+  <h2 id="checkpoint">Evaluating the released checkpoint</h2>
+  <p>Moving a multiplication inside a SiLU changes the required output while leaving the input tensors unchanged. I used 16 such formula edits to test whether the model followed the computation in the prompt. For each edit, I drew three answers. Each had to pass three numerical tests and run more than 1.05× as fast as compiled PyTorch on an H200.</p>
+  <p>The original model scored <strong>0/48</strong>, the supervised checkpoint <strong>19/48</strong> and the merged checkpoint after audited RL <strong>22/48</strong>. Supervised training accounts for most of the improvement. When I required numerical correctness on both versions of each pair, the supervised and merged checkpoints scored 16/48 and 20/48. In a separate three-seed comparison, CPU-only training scored highest on that paired test. <a href="#transfer">See the paired results and regressions.</a></p>
 
   <section id="explore" aria-label="Recorded model outputs">
     <div class="eyebrow">Inspect the packaged checkpoint · H200 archive</div>
-    <h2>Which familiar kernels improved?</h2>
+  <h2>Inspect the generated kernels</h2>
     <p>On the original parameter-shift panel, the warm model solved 22 of 48 draws. After audited RL and merging, the model kept all 22 and solved 15 more. Select a cell to compare the same task and sampling seed across three checkpoints. The viewer displays recorded code without running it.</p>
     <div id="controls" aria-label="Highlight paired outcomes"></div>
     <div class="explorer">
@@ -116,8 +137,8 @@
   </section>
   <section id="replay">
     <div class="eyebrow">Fixed-group replay · 38 audited groups</div>
-    <h2>How many wrong CPU labels erase the advantage?</h2>
-    <p>Spend the same expected 425.7 verifier seconds in two ways. One policy uses the CPU on every group and audits 25% on the GPU. The other spends everything on random GPU checks, covering 33.35% of groups. Both estimators recover the full training signal on average over repeated audit draws. Lower mean squared error is better.</p>
+  <h2>Sensitivity to CPU grading errors</h2>
+  <p>This replay holds the generated code fixed and gives each estimator an expected budget of 425.7 verifier seconds. The first checks every group on CPU and audits 25% on GPU. The second spends the whole budget on random GPU checks, covering 33.35% of groups. Both recover the full advantage on average over audit draws. The chart measures how far individual estimates stray from it. Lower mean squared error is better.</p>
     <label for="flips">Allow up to <output id="k">0</output> wrong labels among 131 checks</label>
     <input type="range" id="flips" min="0" max="9" step="1" value="0">
     <div>CPU + audits, worst case &nbsp;<output id="auditScore"></output></div>
@@ -128,7 +149,7 @@
     <p><small>Zero disagreements were observed on these sampled groups. Move the slider to introduce hypothetical errors in the most damaging places. Repeated source within one group shares one label. The proxy alone scored 0.0132 at zero flips, with no guarantee of recovering the full advantage in expectation. This calculation holds measured rollouts and costs fixed. It cannot predict the final trained model.</small></p>
   </section>
   <section id="transfer" hidden>
-    <h2>What happens when the computation changes?</h2>
+  <h2>Transfer to edited formulas</h2>
     <p>The same tensors and sampling seed now appear in two tasks. One follows a familiar formula. The other moves a multiplication across SiLU, gates the skip term, or modulates logits before softmax. Each reference solution must pass its own three GPU checks and fail the other task’s three checks numerically.</p>
     <p>Count a pair only if the model solves both versions. “Both fast” also requires both to beat compiled PyTorch by more than 1.05×. Each training stage has 16 pairs × 3 sampling seeds. The final three rows pool three training seeds for each RL method using unmerged adapters.</p>
     <div class="tabs" id="familyTabs" aria-label="Filter by operation family"></div>
@@ -137,20 +158,20 @@
       <tbody id="transferRows"></tbody>
     </table></div>
     <p>The merged model gained six matched successes and lost two compared with warm SFT. Only one of 16 pairs passed on all three draws. Proxy-only beat auditing in every training seed. Each row reuses the same tasks and sampling seeds.</p>
-    <h3>Did the failed answers still solve the familiar task?</h3>
-    <p>For each changed task we replayed every kernel that ran on all three shapes but failed the numerical check. A match means the same source passed all three checks against the familiar formula. Exact copies also match the code the model wrote for the familiar prompt on that draw. These diagnostics leave the scores above unchanged.</p>
+  <h3>When an incorrect kernel solves the original task</h3>
+    <p>For each changed task I replayed every kernel that ran on all three shapes but failed the numerical check. A match means the same source passed all three checks against the familiar formula. Exact copies also match the code the model wrote for the familiar prompt on that draw. These diagnostics leave the scores above unchanged.</p>
     <div class="scroll"><table>
       <thead><tr><th>All families</th><th>Changed failures</th><th>Numerical</th><th>Matched familiar task</th><th>Of those, exact copies</th></tr></thead>
       <tbody id="replayRows"></tbody>
     </table></div>
     <p>All 65 numerical misses that passed their familiar task came from SwiGLU. The model sometimes wrote <code>(z * up) / (1 + exp(-z))</code> when the exponent also needed the product <code>-(z * up)</code>. Across checkpoints those 65 draws represented 14 distinct source and task combinations.</p>
-    <h2>Did general capabilities change?</h2>
-    <p>We ran three checkpoints with the original tokenizer and greedy decoding. The 402-item screen combined fixed MMLU and GSM8K subsets with eight instruction templates and eight tool scenarios. The tool check grades the emitted call or refusal without contacting a service. We separately asked the checkpoints to predict the return value on every CRUXEval task. A typed literal parser compared the answers without executing any code.</p>
+  <h2>General capability checks</h2>
+    <p>I ran three checkpoints with the original tokenizer and greedy decoding. The 402-item screen combined fixed MMLU and GSM8K subsets with eight instruction templates and eight tool scenarios. The tool check grades the emitted call or refusal without contacting a service. I separately asked the checkpoints to predict the return value on every CRUXEval task. A typed literal parser compared the answers without executing any code.</p>
     <div class="scroll"><table>
       <thead><tr><th>Screen</th><th>Items</th><th>Original</th><th>Warm SFT</th><th>Merged RL</th></tr></thead>
       <tbody id="regressionRows"></tbody>
     </table></div>
-    <p>We found a repeated formatting error in the first math screen. The model sometimes printed <code>####42####</code> instead of <code>#### 42</code>. We froze two scoring rules before evaluating the remaining 1,223 GSM8K test items. The second rule permits one extra closing delimiter on the final line. Truncated responses fail both rules.</p>
+    <p>I found a repeated formatting error in the first math screen. The model sometimes printed <code>####42####</code> instead of <code>#### 42</code>. I froze two scoring rules before evaluating the remaining 1,223 GSM8K test items. The second rule permits one extra closing delimiter on the final line. Truncated responses fail both rules.</p>
     <div class="scroll"><table>
       <thead><tr><th>Remaining GSM8K items</th><th>Items</th><th>Original</th><th>Warm SFT</th><th>Merged RL</th></tr></thead>
       <tbody id="mathRows"></tbody>
@@ -294,16 +315,12 @@
     })();
   </script>
 
-  <h2>Why did the score on familiar tasks rise from 22 to 37?</h2>
+  <h2>Where the 15 additional successes came from</h2>
   <p>Eight additional draws came from SwiGLU (1 → 9), five from masked softmax (5 → 10), and two from LayerNorm (4 → 6). RMSNorm stayed at 12/12. The original base model failed the wrapper contract on all 48 draws, so that comparison includes learning the required interface.</p>
   <p>Inspect SwiGLU 01 at seeds 731 and 732. The bias has one value per column. The failed kernel uses a row offset for this vector, while the passing kernel indexes only by column. The original prompt leaves input layouts implicit. In LayerNorm, centering a zero-padded row can turn padding into nonzero values, which biases the variance unless those lanes are masked again.</p>
   <p>None of the 16 reference functions exactly matches a training function. Once numeric literals are masked, all 16 match training structure. Of 37 successful merged outputs, 16 also match a supervised solution’s Python structure under that test. This measures parameter adaptation within a familiar task family. The eight new compositions have zero reference matches under the same screen.</p>
 
-  <h2>Method</h2>
-  <p>We trained <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507">Qwen3-4B-Instruct-2507</a> with White Circle Halo to write Triton kernels. Each group contained four samples. Groups of identical programs received zero advantage. For other groups, a CPU interpreter checked correctness and a random draw selected the entire group for strict H200 verification with probability <code>p = 0.25</code>. A failed interpreter session forced a full check with <code>p = 1</code>. The training advantage was <code>A_proxy + (audited / p) × (A_full − A_proxy)</code>. For fixed rollouts, that correction recovers the full normalized advantage in expectation over the audit draw. Actual training can still diverge.</p>
-  <p>The warm checkpoint came from 186 curriculum and 120 frontier SFT examples. Screening selected 31 prompts, 26 with mixed correctness and five with speed differences. Each arm trained on 30 distinct prompts twice, in matching order within seeds 731, 732 and 733. Incorrect kernels earned zero. Correct kernels earned 0.25 plus a log speed bonus that saturated at 2× compiled PyTorch. We used a separate 1.05× cutoff for evaluation.</p>
-
-  <h2>Matched training and held-out result</h2>
+  <h2>Full and sampled verification across training seeds</h2>
   <p>The frozen fresh panel has 16 parameter-shift programs from four fused families. Each was sampled at three generation seeds, temperature 0.8 and top-p 0.95. The metric is correct <em>and</em> more than 1.05× faster than compiled PyTorch. The 48 draws are correlated within the 16 programs, which themselves share operator templates with training.</p>
   <div class="scroll"><table>
     <thead><tr><th>Training seed</th><th>Warm SFT</th><th>Full RL</th><th>Audit RL</th><th>Strict calls, full / audit</th><th>Verifier seconds, full / audit</th></tr></thead>
@@ -314,20 +331,28 @@
     </tbody>
   </table></div>
   <p>Across the pairs, auditing made <strong>76.2% fewer strict GPU calls</strong>, spent <strong>70.7% less summed CPU-plus-GPU verifier time</strong>, and reduced trainer wall time from 6,520.8 to 2,425.2 seconds. Audit beat full by four draws in seed 731, trailed by three in seed 732, and tied in seed 733. This does not establish a statistical noninferiority margin, and the verifier-time reduction is not a billed-dollar ratio.</p>
-  <p>We merged the seed-731 audited adapter into a complete bfloat16 checkpoint, loaded it in a separate cloud job, and reran the evaluator on the merged weights. It scored <strong>37/48</strong>; untouched pinned Qwen3-4B scored <strong>0/48</strong> under the same evaluator and settings. That base-to-final gain includes both SFT stages and RL. The unmerged adapter had scored 39/48, and five sampled sources changed on the merged rerun; we report the packaged checkpoint’s measured 37/48.</p>
+  <p>I merged the seed-731 audited adapter into a complete bfloat16 checkpoint, loaded it in a separate cloud job, and reran the evaluator on the merged weights. It scored <strong>37/48</strong>. The original Qwen3-4B scored <strong>0/48</strong> under the same evaluator and settings. That base-to-final gain includes both SFT stages and RL. The unmerged adapter had scored 39/48, and five sampled sources changed after merging. The release score therefore uses the evaluation of the merged weights.</p>
 
-  <h2>What did the GPU checks teach?</h2>
-  <p>At larger sizes up to 512 × 4096, the same 16 programs gave <strong>127/144 for both arms</strong>. Each correct output on both panels cleared 1.05×. The speed cutoff therefore selected exactly the same outputs as correctness alone. On the original panel, full and audited training produced identical source in 91 of 105 pairs where both passed. The main gain we can see is producing a working kernel more often.</p>
-  <p>We also scored the continuous training reward on held-out outputs. On the original panel, full and audited models averaged 0.5511 and 0.5648. On larger shapes they averaged 0.7347 and 0.7341. These are descriptive comparisons across three training seeds. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/REWARD_SIGNAL.md">paired analysis</a> separates changes in correctness from timing differences.</p>
+  <h2>Correctness and speed on familiar tasks</h2>
+  <p>At larger sizes up to 512 × 4096, the same 16 programs gave <strong>127/144 for both arms</strong>. Each correct output on both panels cleared 1.05×. The speed cutoff therefore selected exactly the same outputs as correctness alone. On the original panel, full and audited training produced identical source in 91 of 105 pairs where both passed. The main gain I observed is producing a working kernel more often.</p>
+  <p>I also scored the continuous training reward on held-out outputs. On the original panel, full and audited models averaged 0.5511 and 0.5648. On larger shapes they averaged 0.7347 and 0.7341. These are descriptive comparisons across three training seeds. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/REWARD_SIGNAL.md">paired analysis</a> separates changes in correctness from timing differences.</p>
   <p>Do audits improve on the CPU proxy alone? For the two training seeds with complete proxy evaluations, auditing scored 75/96 versus 70/96 on the original panel, 86/96 versus 87/96 on larger shapes, and 3/48 versus 4/48 on new compositions. The proxy cost 290.2 verifier seconds versus 1,369.5 with audits on those seeds. The extra checks have yet to show a consistent advantage over that cheaper alternative.</p>
 
   <h2>Where the method did not generalize</h2>
-  <p>On eight held-out composite programs from two other families, the audited models scored 2/24, 1/24 and 2/24, with no convincing improvement over warm or full-verifier models. A six-turn extension saved strict GPU calls but not total verifier work, and its final turn did not improve the kernel. We therefore do not claim long-horizon scaling from these runs.</p>
-  <p>We also built a separate broad SFT warm start to test whether the audit method could move beyond the four related families. Of 339 source-compatible DRTriton teachers, 327 passed strict H200 correctness, but only 48 of those 327 beat compiled PyTorch by more than 1.05×. Training on 284 distinct verified broad rows improved a frozen single-operator panel from 0/39 to 9/39 correct draws, five fast. The multioperator composition panel remained <strong>0/36 correct</strong>; an external 26-task panel reached <strong>4/78 correct and 0/78 fast</strong>. These are measurements of a different broad SFT adapter, not the packaged seed-731 RL model.</p>
-  <p>The broad CPU proxy also lost its economic advantage. On trained single-operator outputs it took 111.8 seconds versus 116.8 seconds for full verification. Three interpreter sessions failed; forcing those groups through full verification and auditing 25% of the rest would take an estimated 160.7 seconds, or 1.38× the full-verifier time. That is a replay estimate, not live RL. We did not launch broader audited RL after both its quality and cost gates failed.</p>
+  <p>On eight held-out composite programs from two other families, the audited models scored 2/24, 1/24 and 2/24, with no convincing improvement over warm or full-verifier models. A six-turn extension saved strict GPU calls but not total verifier work, and its final turn did not improve the kernel. Whether this approach scales to longer trajectories remains open.</p>
+  <p>I also built a separate broad SFT warm start to test whether the audit method could move beyond the four related families. Of 339 source-compatible DRTriton teachers, 327 passed strict H200 correctness, but only 48 of those 327 beat compiled PyTorch by more than 1.05×. Training on 284 distinct verified broad rows improved a frozen single-operator panel from 0/39 to 9/39 correct draws, five fast. The multioperator composition panel remained <strong>0/36 correct</strong>. An external 26-task panel reached <strong>4/78 correct and 0/78 fast</strong>. These results describe a separate SFT adapter.</p>
+  <p>The broad CPU proxy also lost its economic advantage. On trained single-operator outputs it took 111.8 seconds versus 116.8 seconds for full verification. Three interpreter sessions failed. Forcing those groups through full verification and auditing 25% of the rest would take an estimated 160.7 seconds, or 1.38× the full-verifier time. This estimate comes from replaying saved outputs. I did not launch broader audited RL after both its quality and cost gates failed.</p>
 
-  <h2>What if the cheap check really does get answers wrong?</h2>
-  <p>I ran a second experiment on the failure cases. It used separate 24-step adapters and measured correctness alone. A centered normalization reduces a whole row before it rescales the output. The CPU check sometimes accepted code that failed on the full inputs. I spent more GPU checks on these reductions and compared that with a flat 40% audit probability.</p>
+  <h2 id="allocation">Allocating more audits to the kernels the CPU misgraded</h2>
+  <p>The first experiment left a practical question open. Can the structure of a kernel help predict where an audit will change the training signal? In a diagnostic replay of 141 eligible groups, CPU and GPU grades led to different advantages in eight groups. Seven involved centered normalization.</p>
+  <aside>
+    <h3>Five rows in a normalization kernel</h3>
+    <p>In <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/results/allocation-v1/train-center-841.json">training seed 841, step 6, group B</a>, the model produced two distinct kernels in four draws. The CPU check passed every answer. On the GPU, one answer passed all three cases. The same faulty kernel appeared in the other three draws and passed two cases each.</p>
+    <p>The difference was a mask. When a kernel pads a row with zeros and then subtracts the row mean, each padded value becomes −μ. Squaring those values adds μ² per padded position to the variance numerator. The correct kernel discarded those positions.</p>
+    <p>On the 199 × 4,615 stress input, a separate CPU reconstruction found five rows outside tolerance. The four rows selected by the quick check missed all five. The GPU trace records pass counts, while the row-level diagnosis comes from that reconstruction. <a href="https://x.com/Infopulsed/status/2131812847902654726">Watch the walkthrough.</a></p>
+  </aside>
+  <p>I compared two audit policies in a separate study with three training seeds and 24 steps per run. Uniform auditing sampled 40% of eligible groups. The targeted policy used the generated source to assign audit probabilities. It set 80% for a sum with a reciprocal square root (a marker of centered normalization), 18% for the remaining unmasked exponential reductions and 10% elsewhere. The trainer ran CPU checks on the first group while generating the second. The timing example at the top comes from this study’s full-verification control.</p>
+  <p>All 66 held-out prompts were graded for correctness on H200, with four draws per prompt per training seed. The table reports correct draws and the combined training cost for three runs. These adapters are separate from the released checkpoint.</p>
   <div class="scroll"><table>
     <thead><tr><th>Training method</th><th>Targeted</th><th>External</th><th>Fused</th><th>Training USD</th></tr></thead>
     <tbody>
@@ -337,22 +362,26 @@
       <tr><td>Full</td><td>30/192</td><td>96/216</td><td>208/384</td><td>$5.42</td></tr>
     </tbody>
   </table></div>
-  <p>Center-first beat CPU-only on the targeted tasks in all three seeds. Five of the seven extra successes came from one family. On the broader panels it lost two correct answers each against full verification. Uniform drew ten more GPU audits than center-first despite similar expected counts. I would keep testing the idea before relying on it to preserve quality.</p>
-  <p>Costs are measured training app usage for the three completed runs per method. Full and CPU-only are historical controls. Two centered runs reached their final save before a workspace interruption and were recovered by hash. Including interrupted attempts, grading and replay, the new experiment metered $16.85. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/ALLOCATION_RESULTS.md">audit study</a> includes the uncertainty intervals and recovery details.</p>
+  <p>The targeted policy scored two more correct answers than full verification on the targeted cases and two fewer on each broader panel. Compared with CPU-only training, it gained seven correct answers on the targeted panel, five from one family. Neither audit policy met the prespecified criterion for matching full verification across all three panels.</p>
+  <p>Targeted training cost <strong>$4.10 versus $5.42</strong> for full verification. Uniform and targeted auditing had similar expected budgets, but drew 67 and 57 GPU sessions respectively. This difference in realized work complicates a direct comparison of the two policies.</p>
+  <p class="muted">The full and CPU-only results are historical controls. I used prior results on these workloads to choose the audit probabilities. Two targeted runs stopped after their final checkpoint, which may have reduced shutdown costs. I verified the recovered checkpoints by hash. The training costs above exclude retries, evaluation and replay. Including those items, the new study cost $16.85. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/ALLOCATION_RESULTS.md">audit report</a> gives the paired intervals, timings and recovery details.</p>
+  <h2>What would establish a cost advantage?</h2>
+  <p>The next comparison should fix a target score on unseen kernel families and measure the total GPU-hours and dollars each policy needs to reach it. I would choose audit probabilities on separate calibration tasks, keep a minimum sampling rate for every family and match the expected number of audits across policies. Additional training steps, idle GPUs and failed runs all count toward that budget.</p>
+  <p>For a team training a coding agent, the analogous decision is when to run an expensive integration suite after a focused test passes. The useful measure is how many previously unseen problems the agent solves for a fixed budget. The kernel experiments give a way to test that idea. They leave its value on longer trajectories and larger clusters open.</p>
 
-  <h2>Reproduce and inspect</h2>
+  <h2 id="reproduce">Reproduce the checkpoint comparison</h2>
   <p>See the <a href="https://github.com/MagellaX/halo/tree/submission/ft-hf/competition/triton_frontier">code and traces</a>, <a href="https://huggingface.co/alpha69420/halo-kernel-audit-qwen3-4b">merged model</a> and <a href="https://huggingface.co/datasets/alpha69420/halo-kernel-audit-data">release dataset</a>. The evaluator preserves the original outputs and records verdicts for each draw.</p>
   <pre>python -m competition.triton_frontier.eval_public \
   --model alpha69420/halo-kernel-audit-qwen3-4b --panel contrast --panel-seed 638973155 --turns 1 \
   --benchmark-baseline compiled</pre>
-  <p>Run the command once with the trained model and once with the original Qwen model at revision <code>cdbee75f17c01a7cc42f958dc650907174af0554</code>. Both evaluations use one H200 and write raw outputs outside the repository. For each pair, the evaluator adds 1,000 times its zero-based index to the same three starting seeds. Read <code>changed_fast_fraction</code> for the edited tasks. The full paired test also reports <code>contrast.total.both_correct</code>. To repeat the original parameter-shift test, replace <code>--panel contrast --panel-seed 638973155</code> with <code>--panel fresh</code>.</p>
+  <p>Run both models from the <a href="https://github.com/MagellaX/halo/tree/submission/ft-hf">submission branch</a>, which contains the evaluator. For the original model, replace the trained model ID with <code>Qwen/Qwen3-4B-Instruct-2507</code> and add <code>--revision cdbee75f17c01a7cc42f958dc650907174af0554</code>. Both evaluations use one H200 and write raw outputs outside the repository. For each pair, the evaluator adds 1,000 times its zero-based index to the same three starting seeds. Read <code>changed_fast_fraction</code> for the edited tasks. The full paired test also reports <code>contrast.total.both_correct</code>. To repeat the original parameter-shift test, replace <code>--panel contrast --panel-seed 638973155</code> with <code>--panel fresh</code>.</p>
 
-  <h2>Materials and platforms</h2>
+  <h2>Attribution and source revisions</h2>
   <p>This work uses Qwen3-4B, White Circle Halo, Triton and PyTorch. The <a href="https://github.com/Josephrp/halo-1/blob/7284eb57692bca85f24f619e1e5c60bd7832be08/halo/environments/tasks/coding/kernels.py">kernel environment and verifier</a> come from Josephrp (Tonic). The group-audit framing builds on <a href="https://portfolio.nazmus-sakib-touhid.app/blog/audit-the-group-not-the-patch">Audit the Group, Not the Patch</a> and <a href="https://arxiv.org/abs/2610.35716">Audit Where Hacks Pay</a>. The broad warm-start test used the MIT-licensed <a href="https://huggingface.co/datasets/siqi00/DRTriton-Data">DRTriton data</a> and adapted <a href="https://github.com/facebookresearch/kernel_bench_verified">KernelBench-Verified</a> references, reported separately from the selected competition model.</p>
   <p>Diagnostic inputs and source revisions include <a href="https://huggingface.co/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe">MMLU</a>, <a href="https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866">GSM8K</a>, <a href="https://huggingface.co/datasets/cruxeval-org/cruxeval/tree/b96af0450242eb4da433032b90998f25588a5d0f">CRUXEval</a>, <a href="https://github.com/facebookresearch/kernel_bench_verified/tree/3fdf6fec7372a4d0cb682635f00e7bdcbc55d50e">KernelBench-Verified</a>, <a href="https://github.com/Optimization-AI/DRTriton/tree/0fa74a3a7a64b407db4e25789070fec165dafdf7">DRTriton</a>. The DRTriton input parquet has SHA-256 <code style="overflow-wrap:anywhere">4c8ba51643e45f6e8b4983c2f647180ac16ee1dc133a919910ee3ce42513eb1e</code>. The extra studies used these materials for separate experiments.</p>
   <h2>Platforms used</h2>
   <p>Hugging Face Jobs ran earlier supervised training and model screens on H200. A later paired HF RL attempt was interrupted and excluded. The six matched RL runs on Modal each used two H200s. The trainer timers summed to 8,946.1 seconds, or 4.97 H200-hours during those intervals. This excludes server startup and other platform overhead. Separate Modal H200 jobs covered strict evaluation, broad SFT tests and checkpoint merging. Run links, source revisions, raw outputs and timing records are in the public code’s result notes. No inference API was used for the measured headline result.</p>
-  <p class="muted">Prepared for the White Circle Halo Competition. The strongest result is lower verifier cost with similar scores on familiar one-turn tasks. Performance declines when formulas change. The packaged model still needs testing on broad kernel generation and general code synthesis.</p>
+  <p class="muted">White Circle Halo Competition · ft-hf · <a href="https://x.com/Infopulsed/status/2131813799242121451">Research thread</a> · <a href="https://x.com/Infopulsed/status/2131812847902654726">Five Rows</a></p>
 </main>
 </body>
 </html>
