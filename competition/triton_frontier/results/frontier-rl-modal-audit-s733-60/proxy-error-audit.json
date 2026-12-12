@@ -1,0 +1,99 @@
+{
+  "checked": 4,
+  "false_negative_count": 0,
+  "rows": [
+    {
+      "case": "swiglu_s1p5_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None",
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None",
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 2.5328252849999995,
+      "index": 1,
+      "proxy_error": "AttributeError: 'tuple' object has no attribute 'shape'",
+      "source_sha256": "2d2a552f4118ea2e8e256b459ce57a008e35fe67569ffb3c20374af8630f3b42",
+      "step": 0
+    },
+    {
+      "case": "swiglu_s0p5_r1p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None",
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None",
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.719704736999999,
+      "index": 3,
+      "proxy_error": "InterpreterError: AttributeError(\"'tuple' object has no attribute 'type'\")",
+      "source_sha256": "cc8a65fe53fef358776af20851df7891667edbc4f13f2ac6ef5971768692fa92",
+      "step": 8
+    },
+    {
+      "case": "softmax_b0p0_t1p0_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 10:27:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    score = tl.where(mask, tl.full(valid, -1e4, dtype=tl.float32), score)\n                           ^\nDid you forget to add @triton.jit ? (`_semantic` argument must be provided outside of JIT functions.); stderr=None",
+          "CompilationError: at 10:27:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    score = tl.where(mask, tl.full(valid, -1e4, dtype=tl.float32), score)\n                           ^\nDid you forget to add @triton.jit ? (`_semantic` argument must be provided outside of JIT functions.); stderr=None",
+          "CompilationError: at 10:27:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    score = tl.where(mask, tl.full(valid, -1e4, dtype=tl.float32), score)\n                           ^\nDid you forget to add @triton.jit ? (`_semantic` argument must be provided outside of JIT functions.); stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.726064531999999,
+      "index": 1,
+      "proxy_error": "InterpreterError: TypeError(\"'int' object is not iterable\")",
+      "source_sha256": "004cd4047fe24f64574bd6ba722c08d9a692bfa642b685ccc3797a189f464692",
+      "step": 46
+    },
+    {
+      "case": "swiglu_s1p0_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "RuntimeError: returned CUDA output was not passed to a Triton launch; stderr=None",
+          "RuntimeError: returned CUDA output was not passed to a Triton launch; stderr=None",
+          "RuntimeError: returned CUDA output was not passed to a Triton launch; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.527611731,
+      "index": 2,
+      "proxy_error": "ValueError: returned tensor was not passed to a Triton interpreter launch",
+      "source_sha256": "13ded8eb4bbe3ea2154bb53ecdd413e55d15aa982c43061171cd7c48e915b9ec",
+      "step": 49
+    }
+  ],
+  "seed": 733
+}

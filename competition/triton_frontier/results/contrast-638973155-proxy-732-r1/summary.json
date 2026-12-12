@@ -1,0 +1,98 @@
+{
+  "adapter": "/mnt/checkpoints/frontier-rl-modal-compiled2-proxy-s732-60/adapter/checkpoint-60",
+  "base": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "base_skipped": true,
+  "benchmark_baseline": "compiled",
+  "panel": "contrast",
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "results": {
+    "adapter": {
+      "cases": 32,
+      "contrast": {
+        "by_family": {
+          "masked_softmax_fusion": {
+            "both_correct": 7,
+            "both_fast": 7,
+            "changed_correct": 7,
+            "changed_fast": 7,
+            "control_correct": 9,
+            "control_fast": 9,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_layernorm_gate": {
+            "both_correct": 5,
+            "both_fast": 5,
+            "changed_correct": 7,
+            "changed_fast": 7,
+            "control_correct": 5,
+            "control_fast": 5,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_norm_gate": {
+            "both_correct": 6,
+            "both_fast": 6,
+            "changed_correct": 6,
+            "changed_fast": 6,
+            "control_correct": 12,
+            "control_fast": 12,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "swiglu_residual": {
+            "both_correct": 6,
+            "both_fast": 6,
+            "changed_correct": 6,
+            "changed_fast": 6,
+            "control_correct": 12,
+            "control_fast": 12,
+            "draw_pairs": 12,
+            "identical_code": 0
+          }
+        },
+        "pairs": 16,
+        "total": {
+          "both_correct": 24,
+          "both_fast": 24,
+          "changed_correct": 26,
+          "changed_fast": 26,
+          "control_correct": 38,
+          "control_fast": 38,
+          "draw_pairs": 48,
+          "identical_code": 0
+        }
+      },
+      "per_seed": {
+        "731": {
+          "correct": 22,
+          "fast_105": 22,
+          "median_correct_speedup": 1.595739467617834
+        },
+        "732": {
+          "correct": 21,
+          "fast_105": 21,
+          "median_correct_speedup": 1.5554499979624419
+        },
+        "733": {
+          "correct": 21,
+          "fast_105": 21,
+          "median_correct_speedup": 1.6012796000312761
+        }
+      },
+      "resumed_rows": 0,
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "resume": false,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "trained_model": null,
+  "turns": 1,
+  "wall_s": 2834.036865092
+}

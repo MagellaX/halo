@@ -1,0 +1,72 @@
+{
+  "by_dataset": {
+    "all": {
+      "correct": {
+        "broad": 4,
+        "gain": 4,
+        "gain_rate_ci95_task_bootstrap": [
+          0.01282051282051282,
+          0.10256410256410256
+        ],
+        "warm": 0
+      },
+      "correct_faster_105": {
+        "broad": 0,
+        "gain": 0,
+        "gain_rate_ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "warm": 0
+      },
+      "n_samples": 78,
+      "n_tasks": 26
+    },
+    "drt": {
+      "correct": {
+        "broad": 0,
+        "gain": 0,
+        "gain_rate_ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "warm": 0
+      },
+      "correct_faster_105": {
+        "broad": 0,
+        "gain": 0,
+        "gain_rate_ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "warm": 0
+      },
+      "n_samples": 24,
+      "n_tasks": 8
+    },
+    "kbv": {
+      "correct": {
+        "broad": 4,
+        "gain": 4,
+        "gain_rate_ci95_task_bootstrap": [
+          0.018518518518518517,
+          0.14814814814814814
+        ],
+        "warm": 0
+      },
+      "correct_faster_105": {
+        "broad": 0,
+        "gain": 0,
+        "gain_rate_ci95_task_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "warm": 0
+      },
+      "n_samples": 54,
+      "n_tasks": 18
+    }
+  },
+  "n_samples": 78,
+  "n_tasks": 26
+}

@@ -1,0 +1,1191 @@
+{
+  "joint_sensitivity": {
+    "full_to_audit": {
+      "by_training_seed": {
+        "731": {
+          "gained": 2,
+          "lost": 3,
+          "n": 48,
+          "net": -1
+        },
+        "732": {
+          "gained": 3,
+          "lost": 3,
+          "n": 48,
+          "net": 0
+        },
+        "733": {
+          "gained": 2,
+          "lost": 4,
+          "n": 48,
+          "net": -2
+        }
+      },
+      "excluding_family": {
+        "masked_softmax_fusion": {
+          "gained": 4,
+          "lost": 6,
+          "n": 108,
+          "net": -2
+        },
+        "residual_layernorm_gate": {
+          "gained": 4,
+          "lost": 5,
+          "n": 108,
+          "net": -1
+        },
+        "residual_norm_gate": {
+          "gained": 6,
+          "lost": 10,
+          "n": 108,
+          "net": -4
+        },
+        "swiglu_residual": {
+          "gained": 7,
+          "lost": 9,
+          "n": 108,
+          "net": -2
+        }
+      }
+    },
+    "proxy_to_audit": {
+      "by_training_seed": {
+        "731": {
+          "gained": 2,
+          "lost": 3,
+          "n": 48,
+          "net": -1
+        },
+        "732": {
+          "gained": 3,
+          "lost": 7,
+          "n": 48,
+          "net": -4
+        },
+        "733": {
+          "gained": 0,
+          "lost": 4,
+          "n": 48,
+          "net": -4
+        }
+      },
+      "excluding_family": {
+        "masked_softmax_fusion": {
+          "gained": 2,
+          "lost": 12,
+          "n": 108,
+          "net": -10
+        },
+        "residual_layernorm_gate": {
+          "gained": 5,
+          "lost": 8,
+          "n": 108,
+          "net": -3
+        },
+        "residual_norm_gate": {
+          "gained": 5,
+          "lost": 12,
+          "n": 108,
+          "net": -7
+        },
+        "swiglu_residual": {
+          "gained": 3,
+          "lost": 10,
+          "n": 108,
+          "net": -7
+        }
+      }
+    },
+    "proxy_to_full": {
+      "by_training_seed": {
+        "731": {
+          "gained": 2,
+          "lost": 2,
+          "n": 48,
+          "net": 0
+        },
+        "732": {
+          "gained": 3,
+          "lost": 7,
+          "n": 48,
+          "net": -4
+        },
+        "733": {
+          "gained": 3,
+          "lost": 5,
+          "n": 48,
+          "net": -2
+        }
+      },
+      "excluding_family": {
+        "masked_softmax_fusion": {
+          "gained": 5,
+          "lost": 13,
+          "n": 108,
+          "net": -8
+        },
+        "residual_layernorm_gate": {
+          "gained": 6,
+          "lost": 8,
+          "n": 108,
+          "net": -2
+        },
+        "residual_norm_gate": {
+          "gained": 8,
+          "lost": 11,
+          "n": 108,
+          "net": -3
+        },
+        "swiglu_residual": {
+          "gained": 5,
+          "lost": 10,
+          "n": 108,
+          "net": -5
+        }
+      }
+    },
+    "warm_to_merged": {
+      "excluding_family": {
+        "masked_softmax_fusion": {
+          "gained": 3,
+          "lost": 2,
+          "n": 36,
+          "net": 1
+        },
+        "residual_layernorm_gate": {
+          "gained": 5,
+          "lost": 1,
+          "n": 36,
+          "net": 4
+        },
+        "residual_norm_gate": {
+          "gained": 6,
+          "lost": 1,
+          "n": 36,
+          "net": 5
+        },
+        "swiglu_residual": {
+          "gained": 4,
+          "lost": 2,
+          "n": 36,
+          "net": 2
+        }
+      }
+    }
+  },
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "policy_comparisons": {
+    "full_to_audit": {
+      "both": {
+        "gained": 7,
+        "lost": 10,
+        "n": 144,
+        "net": -3
+      },
+      "both_fast": {
+        "gained": 7,
+        "lost": 10,
+        "n": 144,
+        "net": -3
+      },
+      "changed": {
+        "gained": 6,
+        "lost": 10,
+        "n": 144,
+        "net": -4
+      },
+      "control": {
+        "gained": 5,
+        "lost": 10,
+        "n": 144,
+        "net": -5
+      }
+    },
+    "proxy_to_audit": {
+      "both": {
+        "gained": 5,
+        "lost": 14,
+        "n": 144,
+        "net": -9
+      },
+      "both_fast": {
+        "gained": 5,
+        "lost": 14,
+        "n": 144,
+        "net": -9
+      },
+      "changed": {
+        "gained": 6,
+        "lost": 11,
+        "n": 144,
+        "net": -5
+      },
+      "control": {
+        "gained": 4,
+        "lost": 10,
+        "n": 144,
+        "net": -6
+      }
+    },
+    "proxy_to_full": {
+      "both": {
+        "gained": 8,
+        "lost": 14,
+        "n": 144,
+        "net": -6
+      },
+      "both_fast": {
+        "gained": 8,
+        "lost": 14,
+        "n": 144,
+        "net": -6
+      },
+      "changed": {
+        "gained": 10,
+        "lost": 11,
+        "n": 144,
+        "net": -1
+      },
+      "control": {
+        "gained": 6,
+        "lost": 7,
+        "n": 144,
+        "net": -1
+      }
+    }
+  },
+  "pooled_counts": {
+    "audit": {
+      "both_correct": 58,
+      "both_fast": 58,
+      "changed_correct": 67,
+      "changed_fast": 67,
+      "control_correct": 107,
+      "control_fast": 106,
+      "draw_pairs": 144,
+      "identical_code": 0
+    },
+    "full": {
+      "both_correct": 61,
+      "both_fast": 61,
+      "changed_correct": 71,
+      "changed_fast": 71,
+      "control_correct": 112,
+      "control_fast": 112,
+      "draw_pairs": 144,
+      "identical_code": 0
+    },
+    "proxy": {
+      "both_correct": 67,
+      "both_fast": 67,
+      "changed_correct": 72,
+      "changed_fast": 72,
+      "control_correct": 113,
+      "control_fast": 113,
+      "draw_pairs": 144,
+      "identical_code": 0
+    }
+  },
+  "runs": {
+    "audit-731": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 8,
+          "changed_fast": 8,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 4,
+          "control_fast": 4,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 11,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGCS783CAMGP4RNWPS3W7",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 21,
+        "both_fast": 21,
+        "changed_correct": 23,
+        "changed_fast": 23,
+        "control_correct": 37,
+        "control_fast": 36,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 13,
+      "outputs_sha256": "4ab4d75f4675b089d5e0f5fa60e24c21e4dddf9b593e067edb83f5d262358ec9",
+      "pairs_by_joint_successes": [
+        3,
+        6,
+        6,
+        1
+      ],
+      "wall_s": 2825.4116898290004
+    },
+    "audit-732": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 8,
+          "both_fast": 8,
+          "changed_correct": 8,
+          "changed_fast": 8,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 3,
+          "control_fast": 3,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXJ0KSEWE2XRCEVD3BPDY",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 20,
+        "both_fast": 20,
+        "changed_correct": 22,
+        "changed_fast": 22,
+        "control_correct": 36,
+        "control_fast": 36,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 12,
+      "outputs_sha256": "9e9fa9629680f129d99683ecc24e4e5cec63888d88bd1178eb7eaf28072c85dd",
+      "pairs_by_joint_successes": [
+        4,
+        6,
+        4,
+        2
+      ],
+      "wall_s": 2785.6428842170003
+    },
+    "audit-733": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 9,
+          "changed_fast": 9,
+          "control_correct": 8,
+          "control_fast": 8,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 2,
+          "both_fast": 2,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 2,
+          "control_fast": 2,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 3,
+          "changed_fast": 3,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXKF91XJ39WGMGK95DHSK",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 17,
+        "both_fast": 17,
+        "changed_correct": 22,
+        "changed_fast": 22,
+        "control_correct": 34,
+        "control_fast": 34,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 12,
+      "outputs_sha256": "73e46ca6b7f2072713fc7041a2f6a310c96dc25c0d26d6bd73125f2b05276cfe",
+      "pairs_by_joint_successes": [
+        4,
+        8,
+        3,
+        1
+      ],
+      "wall_s": 2470.5734247170003
+    },
+    "full-731": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 8,
+          "both_fast": 8,
+          "changed_correct": 8,
+          "changed_fast": 8,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 5,
+          "control_fast": 5,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGC9YHX9NPY2PP5931EB0",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 22,
+        "both_fast": 22,
+        "changed_correct": 25,
+        "changed_fast": 25,
+        "control_correct": 38,
+        "control_fast": 38,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 13,
+      "outputs_sha256": "a46c90e6a8da790da127fc1c772dbaf50377307b6e4c3204485af22aeea29c01",
+      "pairs_by_joint_successes": [
+        3,
+        5,
+        7,
+        1
+      ],
+      "wall_s": 2475.625830554
+    },
+    "full-732": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 8,
+          "both_fast": 8,
+          "changed_correct": 9,
+          "changed_fast": 9,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 3,
+          "control_fast": 3,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXHH87MS95H4V69C4ZW14",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 20,
+        "both_fast": 20,
+        "changed_correct": 25,
+        "changed_fast": 25,
+        "control_correct": 36,
+        "control_fast": 36,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 14,
+      "outputs_sha256": "0b22cbaf078caebb09a1ed77d861c158fc5278845cbbf9cff791f8bf7b48cc7d",
+      "pairs_by_joint_successes": [
+        2,
+        9,
+        4,
+        1
+      ],
+      "wall_s": 2366.870365881
+    },
+    "full-733": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 10,
+          "control_fast": 10,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 4,
+          "control_fast": 4,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXJZC96546PZ9SZ79NNR3",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 19,
+        "both_fast": 19,
+        "changed_correct": 21,
+        "changed_fast": 21,
+        "control_correct": 38,
+        "control_fast": 38,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 11,
+      "outputs_sha256": "905bd895712b0a17db340af25a92459c736e9295e03a107e9bafc0672071f6c8",
+      "pairs_by_joint_successes": [
+        5,
+        5,
+        4,
+        2
+      ],
+      "wall_s": 3362.909626814
+    },
+    "merged": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 10,
+          "control_fast": 10,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 4,
+          "control_fast": 4,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGBX0EHEH98SRKEJWPJJ8",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 20,
+        "both_fast": 20,
+        "changed_correct": 22,
+        "changed_fast": 22,
+        "control_correct": 38,
+        "control_fast": 38,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 13,
+      "outputs_sha256": "867d65cb48d51e1e25008a1abb2a551b83886ff21cf9673203ef73e1fadc5ff1",
+      "pairs_by_joint_successes": [
+        3,
+        7,
+        5,
+        1
+      ],
+      "wall_s": 2363.80433149
+    },
+    "original": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGA8320X4CTS8D7GX788C",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 0,
+        "both_fast": 0,
+        "changed_correct": 0,
+        "changed_fast": 0,
+        "control_correct": 0,
+        "control_fast": 0,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 0,
+      "outputs_sha256": "12e8c10b9c63d92a2211e5f9697b39db0d935e4b3be62a0c66b5af368ed2260c",
+      "pairs_by_joint_successes": [
+        16,
+        0,
+        0,
+        0
+      ],
+      "wall_s": 2861.087051705
+    },
+    "proxy-731": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 8,
+          "changed_fast": 8,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 6,
+          "control_fast": 6,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGD51HEXB8EA7EN2DKK7N",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 22,
+        "both_fast": 22,
+        "changed_correct": 24,
+        "changed_fast": 24,
+        "control_correct": 39,
+        "control_fast": 39,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 12,
+      "outputs_sha256": "e445d100851f214a5e30fb181dda6c0634419448cf79328636a57969fb1bcdff",
+      "pairs_by_joint_successes": [
+        4,
+        4,
+        6,
+        2
+      ],
+      "wall_s": 2814.728899737
+    },
+    "proxy-732": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 9,
+          "control_fast": 9,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 5,
+          "control_fast": 5,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXJG312AT346NNQPG6A2H",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 24,
+        "both_fast": 24,
+        "changed_correct": 26,
+        "changed_fast": 26,
+        "control_correct": 38,
+        "control_fast": 38,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 14,
+      "outputs_sha256": "3a7e91997bfa0b3c103758c4d345261d48e112c72236f48b176eba58017c32ac",
+      "pairs_by_joint_successes": [
+        2,
+        7,
+        4,
+        3
+      ],
+      "wall_s": 2834.036865092
+    },
+    "proxy-733": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 7,
+          "both_fast": 7,
+          "changed_correct": 7,
+          "changed_fast": 7,
+          "control_correct": 7,
+          "control_fast": 7,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 5,
+          "control_fast": 5,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJXKYJDCT3T34T15X0YX8A",
+      "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 21,
+        "both_fast": 21,
+        "changed_correct": 22,
+        "changed_fast": 22,
+        "control_correct": 36,
+        "control_fast": 36,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 13,
+      "outputs_sha256": "62148dfa4a2b5a698852f4f6927f37f3992c743c13689f22ae1b88978b1b4050",
+      "pairs_by_joint_successes": [
+        3,
+        6,
+        6,
+        1
+      ],
+      "wall_s": 2427.302433565
+    },
+    "warm": {
+      "attempt": 1,
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 6,
+          "control_fast": 6,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 4,
+          "changed_fast": 4,
+          "control_correct": 3,
+          "control_fast": 3,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 6,
+          "both_fast": 6,
+          "changed_correct": 6,
+          "changed_fast": 6,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 3,
+          "both_fast": 3,
+          "changed_correct": 3,
+          "changed_fast": 3,
+          "control_correct": 11,
+          "control_fast": 11,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "call_id": "fc-01M9KJGBCP5ZZZ9AJZFKQA7SYA",
+      "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+      "control_only_identical_source": 0,
+      "counts": {
+        "both_correct": 16,
+        "both_fast": 16,
+        "changed_correct": 19,
+        "changed_fast": 19,
+        "control_correct": 32,
+        "control_fast": 32,
+        "draw_pairs": 48,
+        "identical_code": 0
+      },
+      "distinct_pairs_with_joint_success": 11,
+      "outputs_sha256": "ba123185455c3881c10e37eab0a8935f0b07ecc507579e48826f20ee42748cc2",
+      "pairs_by_joint_successes": [
+        5,
+        6,
+        5,
+        0
+      ],
+      "wall_s": 1975.400230317
+    }
+  },
+  "scope": "16 matched task pairs from four familiar families, three decoding seeds per pair. Training replicates share the task panel. Both-correct is primary. Both-fast requires correctness and >1.05x compiled speed on both variants.",
+  "stage_comparisons": {
+    "original_to_merged": {
+      "both": {
+        "gained": 20,
+        "lost": 0,
+        "n": 48,
+        "net": 20
+      },
+      "both_fast": {
+        "gained": 20,
+        "lost": 0,
+        "n": 48,
+        "net": 20
+      },
+      "changed": {
+        "gained": 22,
+        "lost": 0,
+        "n": 48,
+        "net": 22
+      },
+      "control": {
+        "gained": 38,
+        "lost": 0,
+        "n": 48,
+        "net": 38
+      }
+    },
+    "original_to_warm": {
+      "both": {
+        "gained": 16,
+        "lost": 0,
+        "n": 48,
+        "net": 16
+      },
+      "both_fast": {
+        "gained": 16,
+        "lost": 0,
+        "n": 48,
+        "net": 16
+      },
+      "changed": {
+        "gained": 19,
+        "lost": 0,
+        "n": 48,
+        "net": 19
+      },
+      "control": {
+        "gained": 32,
+        "lost": 0,
+        "n": 48,
+        "net": 32
+      }
+    },
+    "warm_to_merged": {
+      "both": {
+        "gained": 6,
+        "lost": 2,
+        "n": 48,
+        "net": 4
+      },
+      "both_fast": {
+        "gained": 6,
+        "lost": 2,
+        "n": 48,
+        "net": 4
+      },
+      "changed": {
+        "gained": 6,
+        "lost": 3,
+        "n": 48,
+        "net": 3
+      },
+      "control": {
+        "gained": 7,
+        "lost": 1,
+        "n": 48,
+        "net": 6
+      }
+    }
+  },
+  "training_overlap": {
+    "changed": {
+      "cases": 16,
+      "same_numeric_template": 0,
+      "same_prompt": 0,
+      "same_reference_ast": 0
+    },
+    "control": {
+      "cases": 16,
+      "same_numeric_template": 16,
+      "same_prompt": 0,
+      "same_reference_ast": 0
+    }
+  }
+}

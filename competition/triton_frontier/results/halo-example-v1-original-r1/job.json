@@ -1,0 +1,23 @@
+{
+  "call_id": "fc-01M9KNTPCAR7ASFEVFH5NHFAF4",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.math_example",
+    "--model",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--tokenizer",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--panel",
+    "/mnt/checkpoints/halo-example-v1/panel.jsonl",
+    "--output",
+    "/mnt/checkpoints/halo-example-v1-original-r1"
+  ],
+  "device": "NVIDIA H200",
+  "elapsed": 845.2710603,
+  "panel_sha256": "e1eadd4cb928ea805d80507d7cc50c8df83b8a2ec1b273b02c39e77ead6450a8",
+  "results_sha256": "edbd629c022e6e46bac8302dc56107ae06c8841e72872c340b7617a69801f2e7",
+  "revision": "4486abe41b1ab9c15198bc4329e4820ef6716877",
+  "variant": "original"
+}

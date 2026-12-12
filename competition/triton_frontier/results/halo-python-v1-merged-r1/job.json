@@ -1,0 +1,23 @@
+{
+  "call_id": "fc-01M9KMBVASQHC4JFTQWFY65HH1",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.python_output",
+    "--model",
+    "/mnt/checkpoints/frontier-rl-modal-compiled2-audit-s731-60-merged",
+    "--tokenizer",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--panel",
+    "/mnt/checkpoints/halo-python-v1/panel.jsonl",
+    "--output",
+    "/mnt/checkpoints/halo-python-v1-merged-r1"
+  ],
+  "device": "NVIDIA H200",
+  "elapsed": 76.04602905,
+  "panel_sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+  "results_sha256": "befc13019333499f039fcdc65e884c06766e1bbaa6b2827e56896a65ed54e91c",
+  "revision": "ab57ad8c44df36bdffdd0735792c380a0d6499c2",
+  "variant": "merged"
+}

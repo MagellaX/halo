@@ -1,0 +1,16 @@
+{
+  "max_new_tokens": 2048,
+  "outputs": 36,
+  "panel": "composition",
+  "seeds": [
+    731,
+    732,
+    733
+  ],
+  "selection_sha256": "f5df54af250b34cd897abf4565238fd3f6ced3464c868359b2bb30d24de8dbd5",
+  "source_sha": "2d1dbf64f5c369183537dcff06abd4ae2b185205",
+  "tasks": 12,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "variant": "fast"
+}

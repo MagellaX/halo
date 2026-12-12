@@ -1,0 +1,8 @@
+{
+  "arm": "audit",
+  "checkpoint": "/mnt/checkpoints/frontier-rl-modal-compiled2-audit-s733-60/adapter/checkpoint-60",
+  "seed": 733,
+  "selection": 31,
+  "steps": 60,
+  "wall_s": 575.646761318
+}

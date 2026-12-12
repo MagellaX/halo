@@ -1,0 +1,23 @@
+{
+  "call_id": "fc-01M9KMBTC5FDV6PA7PFYE1G6G4",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.python_output",
+    "--model",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--tokenizer",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--panel",
+    "/mnt/checkpoints/halo-python-v1/panel.jsonl",
+    "--output",
+    "/mnt/checkpoints/halo-python-v1-original-r1"
+  ],
+  "device": "NVIDIA H200",
+  "elapsed": 90.802735883,
+  "panel_sha256": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96",
+  "results_sha256": "d5ac5698a79eab9c1ab6b0ad89c4c19287478620fdcaab5d57ceee3036918aa3",
+  "revision": "ab57ad8c44df36bdffdd0735792c380a0d6499c2",
+  "variant": "original"
+}

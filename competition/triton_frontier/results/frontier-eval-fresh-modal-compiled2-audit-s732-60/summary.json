@@ -1,0 +1,38 @@
+{
+  "adapter": "/mnt/checkpoints/frontier-rl-modal-compiled2-audit-s732-60/adapter/checkpoint-60",
+  "base": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "base_skipped": true,
+  "benchmark_baseline": "compiled",
+  "panel": "fresh",
+  "panel_sha256": "013dfc1bf33dd736aac2c9cacce9bf5a8f2a2650464f6a0ce78a11719960b1fb",
+  "results": {
+    "adapter": {
+      "cases": 16,
+      "per_seed": {
+        "731": {
+          "correct": 10,
+          "fast_105": 10,
+          "median_correct_speedup": 1.6387091660066724
+        },
+        "732": {
+          "correct": 13,
+          "fast_105": 13,
+          "median_correct_speedup": 1.6291133599954317
+        },
+        "733": {
+          "correct": 13,
+          "fast_105": 13,
+          "median_correct_speedup": 1.639150825281793
+        }
+      },
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "wall_s": 1372.295141192
+}

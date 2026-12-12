@@ -1,0 +1,8 @@
+{
+  "arm": "targeted",
+  "checkpoint": "/mnt/checkpoints/frontier-rl-modal-compiled2-targeted-s731-60/adapter/checkpoint-60",
+  "seed": 731,
+  "selection": 31,
+  "steps": 60,
+  "wall_s": 898.1914898269999
+}

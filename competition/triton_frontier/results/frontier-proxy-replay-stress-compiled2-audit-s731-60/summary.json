@@ -1,0 +1,25 @@
+{
+  "cases": 16,
+  "counts": {
+    "agree": 43,
+    "false_fail": 5
+  },
+  "eval_dir": "/mnt/checkpoints/frontier-eval-stress-modal-compiled2-audit-s731-60",
+  "per_family": {
+    "masked_softmax_fusion": {
+      "agree": 12
+    },
+    "residual_layernorm_gate": {
+      "agree": 7,
+      "false_fail": 5
+    },
+    "residual_norm_gate": {
+      "agree": 12
+    },
+    "swiglu_residual": {
+      "agree": 12
+    }
+  },
+  "proxy_wall_s": 96.06489986700007,
+  "samples": 48
+}

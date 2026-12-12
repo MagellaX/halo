@@ -1,0 +1,17 @@
+{
+  "cases": 8,
+  "counts": {
+    "agree": 24
+  },
+  "eval_dir": "/mnt/checkpoints/frontier-eval-novel-modal-compiled2-audit-s732-60",
+  "per_family": {
+    "logsumexp_gate": {
+      "agree": 12
+    },
+    "prefix_sum_gate": {
+      "agree": 12
+    }
+  },
+  "proxy_wall_s": 39.56205244599998,
+  "samples": 24
+}

@@ -1,0 +1,10 @@
+{
+  "dtype": "bfloat16",
+  "output": "frontier-rl-audit-s731-60-merged",
+  "shard_count": 5,
+  "source_adapter": "frontier-rl-modal-audit-s731-60/adapter/checkpoint-60",
+  "source_base": "merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "source_sha": "e825a09383a34bed03fec94baf7bd3b3b1e0fa2c",
+  "wall_s": 18.621757162999998,
+  "weight_bytes": 8044981832
+}

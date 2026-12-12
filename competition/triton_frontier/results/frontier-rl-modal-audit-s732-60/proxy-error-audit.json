@@ -1,0 +1,53 @@
+{
+  "checked": 2,
+  "false_negative_count": 0,
+  "rows": [
+    {
+      "case": "swiglu_s1p5_r1p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.858390243999999,
+      "index": 2,
+      "proxy_error": "TypeError: _kernel() missing 2 required positional arguments: 'O' and 'COLS'",
+      "source_sha256": "d96ee2569636e7b0b2fd59342f8a21f7d0472aed707369509ae41a1aeb1ab0d8",
+      "step": 3
+    },
+    {
+      "case": "swiglu_s0p5_r1p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None",
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None",
+          "AttributeError: 'tuple' object has no attribute 'shape'; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 2.275177629,
+      "index": 3,
+      "proxy_error": "AttributeError: 'tuple' object has no attribute 'shape'",
+      "source_sha256": "1814d1d1d409e9eca33af11aa0c593d1d4e9d5a0018e2f91dc4b18aa491cac57",
+      "step": 18
+    }
+  ],
+  "seed": 732
+}

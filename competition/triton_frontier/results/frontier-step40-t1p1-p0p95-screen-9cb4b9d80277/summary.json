@@ -1,0 +1,20 @@
+{
+  "adapter": "/mnt/checkpoints/frontier-sft-de886c604d31/adapter/checkpoint-40",
+  "base_path": "/mnt/checkpoints/merged-curriculum-a9877a9ca256-v2",
+  "base_revision": null,
+  "correct": 135,
+  "correct_faster_105": 135,
+  "estimated_gpu_usd": 2.3562731181430636,
+  "full_verifier_s": 668.6597950462019,
+  "generation_s": 672.8258135369397,
+  "groups": 40,
+  "meaningful_reward_groups": 13,
+  "nonflat_groups": 13,
+  "panel": "frontier",
+  "panel_sha256": "7938f79473050fae0398d2bcbd2553c0ec156d823274ca2557df5e90d568c80b",
+  "quoted_usd_per_hour": 5.0,
+  "samples": 160,
+  "temperature": 1.1,
+  "top_p": 0.95,
+  "wall_s": 1696.5166450630059
+}

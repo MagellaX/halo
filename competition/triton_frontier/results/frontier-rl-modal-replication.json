@@ -1,0 +1,238 @@
+{
+  "evaluation_samples_per_arm_per_training_seed": 48,
+  "interpretation": "Descriptive independent training-seed replication; three seeds do not establish general noninferiority, and all eval cases share four templates.",
+  "mean_audit_minus_full": 0.041666666666666664,
+  "mean_verifier_reduction": 0.5711764898333064,
+  "runs": [
+    {
+      "audit_gain": {
+        "case_bootstrap_95pct": [
+          0.125,
+          0.5
+        ],
+        "left_only": 2,
+        "right_minus_left": 0.3125,
+        "right_only": 17
+      },
+      "audit_minus_full": {
+        "case_bootstrap_95pct": [
+          -0.041666666666666664,
+          0.14583333333333334
+        ],
+        "left_only": 1,
+        "right_minus_left": 0.041666666666666664,
+        "right_only": 3
+      },
+      "audit_pass": 37,
+      "audited_groups": 12,
+      "audited_outputs": 48,
+      "base_pass": 22,
+      "family_pass": {
+        "audit": {
+          "masked_softmax_fusion": 11,
+          "residual_layernorm_gate": 4,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 10
+        },
+        "base": {
+          "masked_softmax_fusion": 6,
+          "residual_layernorm_gate": 3,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 1
+        },
+        "full": {
+          "masked_softmax_fusion": 10,
+          "residual_layernorm_gate": 2,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 11
+        }
+      },
+      "full_calls": {
+        "audit": 42,
+        "full": 209
+      },
+      "full_gain": {
+        "case_bootstrap_95pct": [
+          0.0625,
+          0.4791666666666667
+        ],
+        "left_only": 3,
+        "right_minus_left": 0.2708333333333333,
+        "right_only": 16
+      },
+      "full_pass": 35,
+      "nonzero_advantage_groups": {
+        "audit": 38,
+        "full": 41
+      },
+      "proxy_error_outputs": 11,
+      "proxy_false_fails_in_audits": 0,
+      "proxy_false_passes_in_audits": 0,
+      "training_seed": 731,
+      "training_wall_seconds": {
+        "audit": 596.62939507,
+        "full": 1249.4420640590001
+      },
+      "verifier_reduction": 0.6534894173700287,
+      "verifier_seconds": {
+        "audit": 349.95420207900054,
+        "full": 1009.9379921470008
+      }
+    },
+    {
+      "audit_gain": {
+        "case_bootstrap_95pct": [
+          0.125,
+          0.5208333333333334
+        ],
+        "left_only": 2,
+        "right_minus_left": 0.3125,
+        "right_only": 17
+      },
+      "audit_minus_full": {
+        "case_bootstrap_95pct": [
+          -0.0625,
+          0.10416666666666667
+        ],
+        "left_only": 3,
+        "right_minus_left": 0.020833333333333332,
+        "right_only": 4
+      },
+      "audit_pass": 37,
+      "audited_groups": 22,
+      "audited_outputs": 88,
+      "base_pass": 22,
+      "family_pass": {
+        "audit": {
+          "masked_softmax_fusion": 9,
+          "residual_layernorm_gate": 4,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 12
+        },
+        "base": {
+          "masked_softmax_fusion": 6,
+          "residual_layernorm_gate": 3,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 1
+        },
+        "full": {
+          "masked_softmax_fusion": 11,
+          "residual_layernorm_gate": 3,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 10
+        }
+      },
+      "full_calls": {
+        "audit": 76,
+        "full": 201
+      },
+      "full_gain": {
+        "case_bootstrap_95pct": [
+          0.10416666666666667,
+          0.4791666666666667
+        ],
+        "left_only": 2,
+        "right_minus_left": 0.2916666666666667,
+        "right_only": 16
+      },
+      "full_pass": 36,
+      "nonzero_advantage_groups": {
+        "audit": 41,
+        "full": 36
+      },
+      "proxy_error_outputs": 3,
+      "proxy_false_fails_in_audits": 0,
+      "proxy_false_passes_in_audits": 0,
+      "training_seed": 732,
+      "training_wall_seconds": {
+        "audit": 778.979795922,
+        "full": 1221.514528327
+      },
+      "verifier_reduction": 0.44884501268136434,
+      "verifier_seconds": {
+        "audit": 541.4967302470001,
+        "full": 982.4763318960009
+      }
+    },
+    {
+      "audit_gain": {
+        "case_bootstrap_95pct": [
+          0.1875,
+          0.5416666666666666
+        ],
+        "left_only": 1,
+        "right_minus_left": 0.3541666666666667,
+        "right_only": 18
+      },
+      "audit_minus_full": {
+        "case_bootstrap_95pct": [
+          -0.020833333333333332,
+          0.14583333333333334
+        ],
+        "left_only": 1,
+        "right_minus_left": 0.0625,
+        "right_only": 4
+      },
+      "audit_pass": 39,
+      "audited_groups": 12,
+      "audited_outputs": 48,
+      "base_pass": 22,
+      "family_pass": {
+        "audit": {
+          "masked_softmax_fusion": 11,
+          "residual_layernorm_gate": 5,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 11
+        },
+        "base": {
+          "masked_softmax_fusion": 6,
+          "residual_layernorm_gate": 3,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 1
+        },
+        "full": {
+          "masked_softmax_fusion": 9,
+          "residual_layernorm_gate": 3,
+          "residual_norm_gate": 12,
+          "swiglu_residual": 12
+        }
+      },
+      "full_calls": {
+        "audit": 44,
+        "full": 200
+      },
+      "full_gain": {
+        "case_bootstrap_95pct": [
+          0.10416666666666667,
+          0.5208333333333334
+        ],
+        "left_only": 3,
+        "right_minus_left": 0.2916666666666667,
+        "right_only": 17
+      },
+      "full_pass": 36,
+      "nonzero_advantage_groups": {
+        "audit": 40,
+        "full": 38
+      },
+      "proxy_error_outputs": 8,
+      "proxy_false_fails_in_audits": 0,
+      "proxy_false_passes_in_audits": 0,
+      "training_seed": 733,
+      "training_wall_seconds": {
+        "audit": 610.010592695,
+        "full": 1202.837275507
+      },
+      "verifier_reduction": 0.6111950394485262,
+      "verifier_seconds": {
+        "audit": 375.8764092240001,
+        "full": 966.7479774199996
+      }
+    }
+  ],
+  "training_seeds": [
+    731,
+    732,
+    733
+  ]
+}

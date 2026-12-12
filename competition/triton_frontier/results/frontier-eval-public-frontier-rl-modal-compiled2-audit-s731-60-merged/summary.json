@@ -1,0 +1,42 @@
+{
+  "adapter": null,
+  "base": "/__modal/volumes/vo-ON7KcowUidXD0YoxYRT2OD/frontier-rl-modal-compiled2-audit-s731-60-merged",
+  "base_skipped": false,
+  "benchmark_baseline": "compiled",
+  "panel": "fresh",
+  "panel_sha256": "013dfc1bf33dd736aac2c9cacce9bf5a8f2a2650464f6a0ce78a11719960b1fb",
+  "results": {
+    "base": {
+      "cases": 16,
+      "per_seed": {
+        "731": {
+          "correct": 9,
+          "fast_105": 9,
+          "median_correct_speedup": 1.6416341058705135
+        },
+        "732": {
+          "correct": 15,
+          "fast_105": 15,
+          "median_correct_speedup": 1.5237418781477736
+        },
+        "733": {
+          "correct": 13,
+          "fast_105": 13,
+          "median_correct_speedup": 1.630555939863199
+        }
+      },
+      "resumed_rows": 0,
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "resume": false,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "trained_model": null,
+  "turns": 1,
+  "wall_s": 1017.0217077550001
+}

@@ -1,0 +1,1573 @@
+{
+  "combined_distinct_pairs": 622,
+  "disagreements": [
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_triple-00",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.18,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 3,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        1.874625074985003,
+        -0.624875024995001,
+        -0.624875024995001,
+        -0.624875024995001
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 6,
+      "truth": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -0.624875024995001,
+        1.874625074985003,
+        -0.624875024995001,
+        -0.624875024995001
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 8,
+      "truth": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 10,
+      "truth": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.18,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 18,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-prob_triple-00",
+      "changed_advantage": true,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 3,
+      "truth": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.249750049990002,
+        -1.249750049990002,
+        3.749250149970006,
+        -1.249750049990002
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 6,
+      "truth": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.249750049990002,
+        -1.249750049990002,
+        3.749250149970006,
+        -1.249750049990002
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 8,
+      "truth": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 10,
+      "truth": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 841,
+      "step": 18,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        1.082344287200877,
+        1.082344287200877,
+        -1.082344287200877,
+        -1.082344287200877
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 1,
+      "truth": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.4997000599880024,
+        0.4999000199960008,
+        0.4999000199960008,
+        0.4999000199960008
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_triple-00",
+      "changed_advantage": true,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.18,
+      "proxy": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 1,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        1.4997000599880024,
+        -0.4999000199960008,
+        -0.4999000199960008,
+        -0.4999000199960008
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_gate_skip-00",
+      "changed_advantage": true,
+      "family": "prob_gate_skip",
+      "group": 0,
+      "probability": 0.18,
+      "proxy": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "seed": 842,
+      "step": 7,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": false,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 10,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.082344287200877,
+        1.082344287200877,
+        1.082344287200877,
+        -1.082344287200877
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 11,
+      "truth": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 0,
+      "probability": 0.18,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 13,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": false,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 23,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.249750049990002,
+        -1.249750049990002,
+        -1.249750049990002,
+        3.749250149970006
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 1,
+      "truth": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "applied": [
+        0.4999000199960008,
+        0.4999000199960008,
+        0.4999000199960008,
+        -1.4997000599880024
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-prob_triple-00",
+      "changed_advantage": true,
+      "family": "prob_triple",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "seed": 842,
+      "step": 1,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.4999000199960008,
+        0.4999000199960008,
+        -1.4997000599880024,
+        0.4999000199960008
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "seed": 842,
+      "step": 10,
+      "truth": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 11,
+      "truth": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -0.7498500299940012,
+        2.249550089982004,
+        -0.7498500299940012,
+        -0.7498500299940012
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": true,
+      "family": "prob_triple",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 13,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": false,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 842,
+      "step": 23,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -0.624875024995001,
+        -0.624875024995001,
+        -0.624875024995001,
+        1.874625074985003
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 5,
+      "truth": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "applied": [
+        -0.624875024995001,
+        1.874625074985003,
+        -0.624875024995001,
+        -0.624875024995001
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 6,
+      "truth": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 0,
+      "probability": 0.18,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 12,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "center",
+      "audited": true,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": false,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.8,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 12,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -0.4999000199960008,
+        -0.4999000199960008,
+        -0.4999000199960008,
+        1.4997000599880024
+      ],
+      "arm": "center",
+      "audited": false,
+      "case": "failure-prob_product-07",
+      "changed_advantage": true,
+      "family": "prob_product",
+      "group": 0,
+      "probability": 0.18,
+      "proxy": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "seed": 843,
+      "step": 22,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-center_scaled-04",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 5,
+      "truth": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "applied": [
+        -1.9996000799840032,
+        0.9998000399920013,
+        2.9994001199760043,
+        -1.9996000799840032
+      ],
+      "arm": "uniform",
+      "audited": true,
+      "case": "failure-center_scaled-00",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 6,
+      "truth": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-prob_triple-01",
+      "changed_advantage": false,
+      "family": "prob_triple",
+      "group": 0,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 12,
+      "truth": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "applied": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm": "uniform",
+      "audited": false,
+      "case": "failure-center_scaled-06",
+      "changed_advantage": true,
+      "family": "center_scaled",
+      "group": 1,
+      "probability": 0.4,
+      "proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seed": 843,
+      "step": 12,
+      "truth": [
+        false,
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "metric": "Per-completion mean squared error against replayed full group advantages on nonidentical groups. used_vs_proxy_mse compares applied and cheap advantages. coin_expected_error redraws only the audit coin on the observed groups. Each arm follows its own training trajectory.",
+  "panel": "ab0e26f5ddfb0202ecb24a1a9ceebab68b8ccef67914c6f7b83d3494b626bbc9",
+  "replay": {
+    "841": {
+      "distinct_case_source": 275,
+      "fresh_case_source": 120,
+      "reused_case_source": 155,
+      "reused_from": {
+        "allocation-v1/replay-842": 6,
+        "failure-v1/replay-841": 120,
+        "failure-v1/replay-842": 20,
+        "failure-v1/replay-843": 9
+      },
+      "verifier_s": 249.84884886099994
+    },
+    "842": {
+      "distinct_case_source": 271,
+      "fresh_case_source": 119,
+      "reused_case_source": 152,
+      "reused_from": {
+        "failure-v1/replay-841": 95,
+        "failure-v1/replay-842": 48,
+        "failure-v1/replay-843": 9
+      },
+      "verifier_s": 257.3311665139999
+    },
+    "843": {
+      "distinct_case_source": 271,
+      "fresh_case_source": 120,
+      "reused_case_source": 151,
+      "reused_from": {
+        "allocation-v1/replay-842": 4,
+        "failure-v1/replay-841": 101,
+        "failure-v1/replay-842": 20,
+        "failure-v1/replay-843": 26
+      },
+      "verifier_s": 260.407933861
+    }
+  },
+  "seeds": [
+    841,
+    842,
+    843
+  ],
+  "stats": {
+    "center": {
+      "actual_audits": 57,
+      "caught": 6,
+      "coin_expected_error": 0.08026323968434408,
+      "different_advantages": 10,
+      "different_labels": 17,
+      "distinct_pairs": 383,
+      "draws": 576,
+      "expected_audits": 56.91999999999993,
+      "false_accepts": 51,
+      "false_rejects": 0,
+      "full_calls": 199,
+      "full_pass": 107,
+      "groups": 144,
+      "missed": 4,
+      "mixed": 38,
+      "proxy_error": 0.05206334312098529,
+      "proxy_pass": 158,
+      "used_error": 0.022777660310890346,
+      "used_vs_proxy_mse": 0.04880947135015824,
+      "wrong": 51
+    },
+    "center-841": {
+      "actual_audits": 20,
+      "caught": 2,
+      "coin_expected_error": 0.011714273124037977,
+      "different_advantages": 3,
+      "different_labels": 5,
+      "distinct_pairs": 167,
+      "draws": 192,
+      "expected_audits": 19.180000000000003,
+      "false_accepts": 16,
+      "false_rejects": 0,
+      "full_calls": 70,
+      "full_pass": 36,
+      "groups": 48,
+      "missed": 1,
+      "mixed": 11,
+      "proxy_error": 0.046857092496151914,
+      "proxy_pass": 52,
+      "used_error": 0.017571932731464176,
+      "used_vs_proxy_mse": 0.0488085996078129,
+      "wrong": 16
+    },
+    "center-842": {
+      "actual_audits": 20,
+      "caught": 2,
+      "coin_expected_error": 0.15011397811902144,
+      "different_advantages": 4,
+      "different_labels": 7,
+      "distinct_pairs": 160,
+      "draws": 192,
+      "expected_audits": 19.180000000000003,
+      "false_accepts": 20,
+      "false_rejects": 0,
+      "full_calls": 67,
+      "full_pass": 36,
+      "groups": 48,
+      "missed": 2,
+      "mixed": 13,
+      "proxy_error": 0.06247668124330358,
+      "proxy_pass": 56,
+      "used_error": 0.03318995234239421,
+      "used_vs_proxy_mse": 0.04881121483484894,
+      "wrong": 20
+    },
+    "center-843": {
+      "actual_audits": 17,
+      "caught": 2,
+      "coin_expected_error": 0.07896146780997286,
+      "different_advantages": 3,
+      "different_labels": 5,
+      "distinct_pairs": 167,
+      "draws": 192,
+      "expected_audits": 18.56,
+      "false_accepts": 15,
+      "false_rejects": 0,
+      "full_calls": 62,
+      "full_pass": 35,
+      "groups": 48,
+      "missed": 1,
+      "mixed": 14,
+      "proxy_error": 0.046856255623500376,
+      "proxy_pass": 50,
+      "used_error": 0.01757109585881264,
+      "used_vs_proxy_mse": 0.0488085996078129,
+      "wrong": 15
+    },
+    "center-center": {
+      "actual_audits": 44,
+      "caught": 6,
+      "coin_expected_error": 0.02624010569746931,
+      "different_advantages": 7,
+      "different_labels": 10,
+      "distinct_pairs": 147,
+      "draws": 200,
+      "expected_audits": 39.999999999999986,
+      "false_accepts": 30,
+      "false_rejects": 0,
+      "full_calls": 153,
+      "full_pass": 97,
+      "groups": 50,
+      "missed": 1,
+      "mixed": 28,
+      "proxy_error": 0.10496042278987726,
+      "proxy_pass": 127,
+      "used_error": 0.02061765629680383,
+      "used_vs_proxy_mse": 0.14057127748845574,
+      "wrong": 30
+    },
+    "center-center_scaled": {
+      "actual_audits": 22,
+      "caught": 6,
+      "coin_expected_error": 0.05046174172590252,
+      "different_advantages": 7,
+      "different_labels": 10,
+      "distinct_pairs": 73,
+      "draws": 104,
+      "expected_audits": 20.800000000000008,
+      "false_accepts": 30,
+      "false_rejects": 0,
+      "full_calls": 75,
+      "full_pass": 23,
+      "groups": 26,
+      "missed": 1,
+      "mixed": 17,
+      "proxy_error": 0.20184696690361012,
+      "proxy_pass": 53,
+      "used_error": 0.03964933903231505,
+      "used_vs_proxy_mse": 0.2703293797854918,
+      "wrong": 30
+    },
+    "center-center_triple": {
+      "actual_audits": 22,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 74,
+      "draws": 96,
+      "expected_audits": 19.200000000000006,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 78,
+      "full_pass": 74,
+      "groups": 24,
+      "missed": 0,
+      "mixed": 11,
+      "proxy_error": 0.0,
+      "proxy_pass": 74,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "center-p0.18": {
+      "actual_audits": 13,
+      "caught": 0,
+      "coin_expected_error": 0.10899894925183068,
+      "different_advantages": 3,
+      "different_labels": 7,
+      "distinct_pairs": 236,
+      "draws": 376,
+      "expected_audits": 16.919999999999984,
+      "false_accepts": 21,
+      "false_rejects": 0,
+      "full_calls": 46,
+      "full_pass": 10,
+      "groups": 94,
+      "missed": 3,
+      "mixed": 10,
+      "proxy_error": 0.023926598616255512,
+      "proxy_pass": 31,
+      "used_error": 0.023926598616255512,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 21
+    },
+    "center-p0.8": {
+      "actual_audits": 44,
+      "caught": 6,
+      "coin_expected_error": 0.02624010569746931,
+      "different_advantages": 7,
+      "different_labels": 10,
+      "distinct_pairs": 147,
+      "draws": 200,
+      "expected_audits": 39.999999999999986,
+      "false_accepts": 30,
+      "false_rejects": 0,
+      "full_calls": 153,
+      "full_pass": 97,
+      "groups": 50,
+      "missed": 1,
+      "mixed": 28,
+      "proxy_error": 0.10496042278987726,
+      "proxy_pass": 127,
+      "used_error": 0.02061765629680383,
+      "used_vs_proxy_mse": 0.14057127748845574,
+      "wrong": 30
+    },
+    "center-prob_gate_skip": {
+      "actual_audits": 5,
+      "caught": 0,
+      "coin_expected_error": 0.1423041837454456,
+      "different_advantages": 1,
+      "different_labels": 1,
+      "distinct_pairs": 72,
+      "draws": 96,
+      "expected_audits": 4.320000000000001,
+      "false_accepts": 1,
+      "false_rejects": 0,
+      "full_calls": 20,
+      "full_pass": 4,
+      "groups": 24,
+      "missed": 1,
+      "mixed": 4,
+      "proxy_error": 0.03123750374900025,
+      "proxy_pass": 5,
+      "used_error": 0.03123750374900025,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 1
+    },
+    "center-prob_product": {
+      "actual_audits": 0,
+      "caught": 0,
+      "coin_expected_error": 0.13661201639562778,
+      "different_advantages": 1,
+      "different_labels": 1,
+      "distinct_pairs": 58,
+      "draws": 100,
+      "expected_audits": 4.500000000000001,
+      "false_accepts": 1,
+      "false_rejects": 0,
+      "full_calls": 0,
+      "full_pass": 2,
+      "groups": 25,
+      "missed": 1,
+      "mixed": 2,
+      "proxy_error": 0.02998800359904024,
+      "proxy_pass": 3,
+      "used_error": 0.02998800359904024,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 1
+    },
+    "center-prob_scaled": {
+      "actual_audits": 6,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 54,
+      "draws": 92,
+      "expected_audits": 4.1400000000000015,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 20,
+      "full_pass": 2,
+      "groups": 23,
+      "missed": 0,
+      "mixed": 2,
+      "proxy_error": 0.0,
+      "proxy_pass": 2,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "center-prob_triple": {
+      "actual_audits": 2,
+      "caught": 0,
+      "coin_expected_error": 0.1552409277223043,
+      "different_advantages": 1,
+      "different_labels": 5,
+      "distinct_pairs": 52,
+      "draws": 88,
+      "expected_audits": 3.9600000000000013,
+      "false_accepts": 19,
+      "false_rejects": 0,
+      "full_calls": 6,
+      "full_pass": 2,
+      "groups": 22,
+      "missed": 1,
+      "mixed": 2,
+      "proxy_error": 0.03407727681709118,
+      "proxy_pass": 21,
+      "used_error": 0.03407727681709118,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 19
+    },
+    "center-softmax": {
+      "actual_audits": 13,
+      "caught": 0,
+      "coin_expected_error": 0.10899894925183068,
+      "different_advantages": 3,
+      "different_labels": 7,
+      "distinct_pairs": 236,
+      "draws": 376,
+      "expected_audits": 16.919999999999984,
+      "false_accepts": 21,
+      "false_rejects": 0,
+      "full_calls": 46,
+      "full_pass": 10,
+      "groups": 94,
+      "missed": 3,
+      "mixed": 10,
+      "proxy_error": 0.023926598616255512,
+      "proxy_pass": 31,
+      "used_error": 0.023926598616255512,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 21
+    },
+    "uniform": {
+      "actual_audits": 67,
+      "caught": 5,
+      "coin_expected_error": 0.09510811718908112,
+      "different_advantages": 12,
+      "different_labels": 15,
+      "distinct_pairs": 375,
+      "draws": 576,
+      "expected_audits": 57.59999999999986,
+      "false_accepts": 44,
+      "false_rejects": 0,
+      "full_calls": 228,
+      "full_pass": 110,
+      "groups": 144,
+      "missed": 7,
+      "mixed": 41,
+      "proxy_error": 0.06340541145938741,
+      "proxy_pass": 154,
+      "used_error": 0.09811374895827657,
+      "used_vs_proxy_mse": 0.17354168749444587,
+      "wrong": 44
+    },
+    "uniform-841": {
+      "actual_audits": 25,
+      "caught": 2,
+      "coin_expected_error": 0.09371376655597806,
+      "different_advantages": 4,
+      "different_labels": 5,
+      "distinct_pairs": 163,
+      "draws": 192,
+      "expected_audits": 19.199999999999996,
+      "false_accepts": 15,
+      "false_rejects": 0,
+      "full_calls": 84,
+      "full_pass": 38,
+      "groups": 48,
+      "missed": 2,
+      "mixed": 16,
+      "proxy_error": 0.06247584437065204,
+      "proxy_pass": 53,
+      "used_error": 0.10152272405690234,
+      "used_vs_proxy_mse": 0.1952343984312516,
+      "wrong": 15
+    },
+    "uniform-842": {
+      "actual_audits": 21,
+      "caught": 2,
+      "coin_expected_error": 0.11351682563876464,
+      "different_advantages": 5,
+      "different_labels": 6,
+      "distinct_pairs": 160,
+      "draws": 192,
+      "expected_audits": 19.199999999999996,
+      "false_accepts": 17,
+      "false_rejects": 0,
+      "full_calls": 72,
+      "full_pass": 38,
+      "groups": 48,
+      "missed": 3,
+      "mixed": 11,
+      "proxy_error": 0.07567788375917643,
+      "proxy_pass": 55,
+      "used_error": 0.11472476344542676,
+      "used_vs_proxy_mse": 0.1952343984312516,
+      "wrong": 17
+    },
+    "uniform-843": {
+      "actual_audits": 21,
+      "caught": 1,
+      "coin_expected_error": 0.07809375937250063,
+      "different_advantages": 3,
+      "different_labels": 4,
+      "distinct_pairs": 165,
+      "draws": 192,
+      "expected_audits": 19.199999999999996,
+      "false_accepts": 12,
+      "false_rejects": 0,
+      "full_calls": 72,
+      "full_pass": 34,
+      "groups": 48,
+      "missed": 2,
+      "mixed": 14,
+      "proxy_error": 0.05206250624833375,
+      "proxy_pass": 46,
+      "used_error": 0.07809375937250061,
+      "used_vs_proxy_mse": 0.13015626562083435,
+      "wrong": 12
+    },
+    "uniform-center": {
+      "actual_audits": 24,
+      "caught": 4,
+      "coin_expected_error": 0.20643836940671306,
+      "different_advantages": 9,
+      "different_labels": 10,
+      "distinct_pairs": 152,
+      "draws": 200,
+      "expected_audits": 19.999999999999993,
+      "false_accepts": 27,
+      "false_rejects": 0,
+      "full_calls": 89,
+      "full_pass": 97,
+      "groups": 50,
+      "missed": 5,
+      "mixed": 28,
+      "proxy_error": 0.13762557960447538,
+      "proxy_pass": 124,
+      "used_error": 0.21884308935187602,
+      "used_vs_proxy_mse": 0.40608754873700326,
+      "wrong": 27
+    },
+    "uniform-center_scaled": {
+      "actual_audits": 12,
+      "caught": 4,
+      "coin_expected_error": 0.39699686424367897,
+      "different_advantages": 9,
+      "different_labels": 10,
+      "distinct_pairs": 68,
+      "draws": 104,
+      "expected_audits": 10.400000000000004,
+      "false_accepts": 27,
+      "false_rejects": 0,
+      "full_calls": 42,
+      "full_pass": 30,
+      "groups": 26,
+      "missed": 5,
+      "mixed": 20,
+      "proxy_error": 0.26466457616245265,
+      "proxy_pass": 57,
+      "used_error": 0.42085209490745384,
+      "used_vs_proxy_mse": 0.7809375937250063,
+      "wrong": 27
+    },
+    "uniform-center_triple": {
+      "actual_audits": 12,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 84,
+      "draws": 96,
+      "expected_audits": 9.600000000000003,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 47,
+      "full_pass": 67,
+      "groups": 24,
+      "missed": 0,
+      "mixed": 8,
+      "proxy_error": 0.0,
+      "proxy_pass": 67,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "uniform-p0.4": {
+      "actual_audits": 67,
+      "caught": 5,
+      "coin_expected_error": 0.09510811718908112,
+      "different_advantages": 12,
+      "different_labels": 15,
+      "distinct_pairs": 375,
+      "draws": 576,
+      "expected_audits": 57.59999999999986,
+      "false_accepts": 44,
+      "false_rejects": 0,
+      "full_calls": 228,
+      "full_pass": 110,
+      "groups": 144,
+      "missed": 7,
+      "mixed": 41,
+      "proxy_error": 0.06340541145938741,
+      "proxy_pass": 154,
+      "used_error": 0.09811374895827657,
+      "used_vs_proxy_mse": 0.17354168749444587,
+      "wrong": 44
+    },
+    "uniform-prob_gate_skip": {
+      "actual_audits": 11,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 60,
+      "draws": 96,
+      "expected_audits": 9.600000000000003,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 34,
+      "full_pass": 4,
+      "groups": 24,
+      "missed": 0,
+      "mixed": 4,
+      "proxy_error": 0.0,
+      "proxy_pass": 4,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "uniform-prob_product": {
+      "actual_audits": 10,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 52,
+      "draws": 100,
+      "expected_audits": 10.000000000000004,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 31,
+      "full_pass": 3,
+      "groups": 25,
+      "missed": 0,
+      "mixed": 3,
+      "proxy_error": 0.0,
+      "proxy_pass": 3,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "uniform-prob_scaled": {
+      "actual_audits": 15,
+      "caught": 0,
+      "coin_expected_error": 0.0,
+      "different_advantages": 0,
+      "different_labels": 0,
+      "distinct_pairs": 55,
+      "draws": 92,
+      "expected_audits": 9.200000000000003,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "full_calls": 52,
+      "full_pass": 5,
+      "groups": 23,
+      "missed": 0,
+      "mixed": 5,
+      "proxy_error": 0.0,
+      "proxy_pass": 5,
+      "used_error": 0.0,
+      "used_vs_proxy_mse": 0.0,
+      "wrong": 0
+    },
+    "uniform-prob_triple": {
+      "actual_audits": 7,
+      "caught": 1,
+      "coin_expected_error": 0.1533477456769103,
+      "different_advantages": 3,
+      "different_labels": 5,
+      "distinct_pairs": 56,
+      "draws": 88,
+      "expected_audits": 8.800000000000002,
+      "false_accepts": 17,
+      "false_rejects": 0,
+      "full_calls": 22,
+      "full_pass": 1,
+      "groups": 22,
+      "missed": 2,
+      "mixed": 1,
+      "proxy_error": 0.10223183045127354,
+      "proxy_pass": 18,
+      "used_error": 0.14482842647263752,
+      "used_vs_proxy_mse": 0.21298298010681993,
+      "wrong": 17
+    },
+    "uniform-softmax": {
+      "actual_audits": 43,
+      "caught": 1,
+      "coin_expected_error": 0.03588989792438327,
+      "different_advantages": 3,
+      "different_labels": 5,
+      "distinct_pairs": 223,
+      "draws": 376,
+      "expected_audits": 37.59999999999993,
+      "false_accepts": 17,
+      "false_rejects": 0,
+      "full_calls": 139,
+      "full_pass": 13,
+      "groups": 94,
+      "missed": 2,
+      "mixed": 13,
+      "proxy_error": 0.023926598616255512,
+      "proxy_pass": 30,
+      "used_error": 0.03389601470636197,
+      "used_vs_proxy_mse": 0.04984708045053232,
+      "wrong": 17
+    }
+  }
+}

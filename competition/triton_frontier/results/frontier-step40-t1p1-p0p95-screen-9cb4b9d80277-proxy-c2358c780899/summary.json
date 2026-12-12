@@ -1,0 +1,28 @@
+{
+  "all_full_pass_groups": 26,
+  "expected_advantage_mse": {
+    "0.25": {
+      "audit_only": 0.730963613209697,
+      "proxy_plus_audit": 2.5262754624398826e-07
+    },
+    "0.5": {
+      "audit_only": 0.24365453773656567,
+      "proxy_plus_audit": 8.420918208132941e-08
+    },
+    "0.75": {
+      "audit_only": 0.08121817924552188,
+      "proxy_plus_audit": 2.8069727360443136e-08
+    }
+  },
+  "groups": 40,
+  "known_groups": 40,
+  "mean_full_advantage_sq": 0.24365453773656567,
+  "mean_proxy_error_sq": 8.420918208132941e-08,
+  "panel": "frontier",
+  "proxy_fail_full_pass": 0,
+  "proxy_pass_full_fail": 0,
+  "proxy_wall_s": 131.67785818316042,
+  "screen": "/mnt/checkpoints/frontier-step40-t1p1-p0p95-screen-9cb4b9d80277",
+  "unknown_groups": 0,
+  "wall_s": 140.95559518504888
+}

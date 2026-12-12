@@ -1,0 +1,408 @@
+{
+  "conditions": {
+    "batch_size": 16,
+    "device": "NVIDIA H200",
+    "eos_token_id": 151645,
+    "limits": {
+      "instruction": 96,
+      "knowledge": 16,
+      "math": 384,
+      "tools": 128
+    },
+    "pad_token_id": 151643,
+    "sampling": "greedy",
+    "tokenizer": "qwen3-4b-instruct-2507-cdbee75",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.24.1"
+  },
+  "domains": {
+    "instruction": {
+      "pairs": {
+        "original_to_merged": {
+          "both_fail": 33,
+          "both_pass": 62,
+          "delta": 1,
+          "delta_percentage_points": 1.0417,
+          "gained": 1,
+          "gained_ids": [
+            "instruction-00084"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        },
+        "original_to_warm": {
+          "both_fail": 33,
+          "both_pass": 62,
+          "delta": 1,
+          "delta_percentage_points": 1.0417,
+          "gained": 1,
+          "gained_ids": [
+            "instruction-00084"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        },
+        "warm_to_merged": {
+          "both_fail": 33,
+          "both_pass": 63,
+          "delta": 0,
+          "delta_percentage_points": 0.0,
+          "gained": 0,
+          "gained_ids": [],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        }
+      },
+      "transitions": {
+        "000": 33,
+        "011": 1,
+        "111": 62
+      }
+    },
+    "knowledge": {
+      "pairs": {
+        "original_to_merged": {
+          "both_fail": 37,
+          "both_pass": 74,
+          "delta": 1,
+          "delta_percentage_points": 0.8772,
+          "gained": 2,
+          "gained_ids": [
+            "knowledge-03298",
+            "knowledge-05688"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 1,
+          "lost_ids": [
+            "knowledge-02654"
+          ],
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 114
+        },
+        "original_to_warm": {
+          "both_fail": 36,
+          "both_pass": 74,
+          "delta": 2,
+          "delta_percentage_points": 1.7544,
+          "gained": 3,
+          "gained_ids": [
+            "knowledge-03298",
+            "knowledge-05688",
+            "knowledge-09197"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 1,
+          "lost_ids": [
+            "knowledge-02654"
+          ],
+          "mcnemar_exact_descriptive_p": 0.625,
+          "n": 114
+        },
+        "warm_to_merged": {
+          "both_fail": 37,
+          "both_pass": 76,
+          "delta": -1,
+          "delta_percentage_points": -0.8772,
+          "gained": 0,
+          "gained_ids": [],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 1,
+          "lost_ids": [
+            "knowledge-09197"
+          ],
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 114
+        }
+      },
+      "transitions": {
+        "000": 36,
+        "010": 1,
+        "011": 2,
+        "100": 1,
+        "111": 74
+      }
+    },
+    "math": {
+      "pairs": {
+        "original_to_merged": {
+          "both_fail": 11,
+          "both_pass": 69,
+          "delta": -12,
+          "delta_percentage_points": -12.5,
+          "gained": 2,
+          "gained_ids": [
+            "math-00093",
+            "math-00534"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 1,
+          "lost": 14,
+          "lost_ids": [
+            "math-00052",
+            "math-00103",
+            "math-00183",
+            "math-00343",
+            "math-00634",
+            "math-00695",
+            "math-00716",
+            "math-00724",
+            "math-00734",
+            "math-00810",
+            "math-01000",
+            "math-01074",
+            "math-01175",
+            "math-01201"
+          ],
+          "mcnemar_exact_descriptive_p": 0.004180908203125,
+          "n": 96
+        },
+        "original_to_warm": {
+          "both_fail": 11,
+          "both_pass": 70,
+          "delta": -11,
+          "delta_percentage_points": -11.4583,
+          "gained": 2,
+          "gained_ids": [
+            "math-00093",
+            "math-00534"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 13,
+          "lost_ids": [
+            "math-00008",
+            "math-00052",
+            "math-00103",
+            "math-00182",
+            "math-00183",
+            "math-00301",
+            "math-00343",
+            "math-00634",
+            "math-00695",
+            "math-00724",
+            "math-01000",
+            "math-01175",
+            "math-01201"
+          ],
+          "mcnemar_exact_descriptive_p": 0.00738525390625,
+          "n": 96
+        },
+        "warm_to_merged": {
+          "both_fail": 21,
+          "both_pass": 68,
+          "delta": -1,
+          "delta_percentage_points": -1.0417,
+          "gained": 3,
+          "gained_ids": [
+            "math-00008",
+            "math-00182",
+            "math-00301"
+          ],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 4,
+          "lost_ids": [
+            "math-00716",
+            "math-00734",
+            "math-00810",
+            "math-01074"
+          ],
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 96
+        }
+      },
+      "transitions": {
+        "000": 11,
+        "011": 2,
+        "100": 10,
+        "101": 3,
+        "110": 4,
+        "111": 66
+      }
+    },
+    "tools": {
+      "pairs": {
+        "original_to_merged": {
+          "both_fail": 0,
+          "both_pass": 96,
+          "delta": 0,
+          "delta_percentage_points": 0.0,
+          "gained": 0,
+          "gained_ids": [],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        },
+        "original_to_warm": {
+          "both_fail": 0,
+          "both_pass": 96,
+          "delta": 0,
+          "delta_percentage_points": 0.0,
+          "gained": 0,
+          "gained_ids": [],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        },
+        "warm_to_merged": {
+          "both_fail": 0,
+          "both_pass": 96,
+          "delta": 0,
+          "delta_percentage_points": 0.0,
+          "gained": 0,
+          "gained_ids": [],
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 0,
+          "lost_ids": [],
+          "mcnemar_exact_descriptive_p": null,
+          "n": 96
+        }
+      },
+      "transitions": {
+        "111": 96
+      }
+    }
+  },
+  "notes": "1 means passed. Counts include strict formatting and truncation failures. McNemar p values are unadjusted descriptive references for public subsets only. Repeated instruction and tool templates do not supply independent draws. This screen cannot establish equivalence or reproduce the judges' private suite.",
+  "panel_sha256": "f56c3df08479407d7bf3a9289cab3079469834deb5df6e4be98fff06b156f08b",
+  "stages": {
+    "merged": {
+      "by_domain": {
+        "instruction": {
+          "n": 96,
+          "passed": 63,
+          "truncated": 0
+        },
+        "knowledge": {
+          "n": 114,
+          "passed": 76,
+          "truncated": 5
+        },
+        "math": {
+          "n": 96,
+          "passed": 71,
+          "truncated": 3
+        },
+        "tools": {
+          "n": 96,
+          "passed": 96,
+          "truncated": 0
+        }
+      },
+      "call_id": "fc-01M9KJKCWWANPEJXA4Y4WJ8YAN",
+      "results_sha256": "90018ad0bc65c2c60b19db3bf1b9ce71234b5db66f3474ded8236afd1d21733d",
+      "revision": "37af95a819bab50640aa691ec32036a779675276",
+      "truncated_ids": [
+        "knowledge-00027",
+        "knowledge-01169",
+        "knowledge-04262",
+        "knowledge-04349",
+        "knowledge-12879",
+        "math-01201",
+        "math-00901",
+        "math-00852"
+      ]
+    },
+    "original": {
+      "by_domain": {
+        "instruction": {
+          "n": 96,
+          "passed": 62,
+          "truncated": 0
+        },
+        "knowledge": {
+          "n": 114,
+          "passed": 75,
+          "truncated": 6
+        },
+        "math": {
+          "n": 96,
+          "passed": 83,
+          "truncated": 3
+        },
+        "tools": {
+          "n": 96,
+          "passed": 96,
+          "truncated": 0
+        }
+      },
+      "call_id": "fc-01M9KJKC0KS8MEPY7DNM97KVNQ",
+      "results_sha256": "b1500a3d55690da1c06bc20ff08ac40d5d50cd19b0ac509737c5f26f7e836c0a",
+      "revision": "37af95a819bab50640aa691ec32036a779675276",
+      "truncated_ids": [
+        "knowledge-00027",
+        "knowledge-01169",
+        "knowledge-02078",
+        "knowledge-04262",
+        "knowledge-04349",
+        "knowledge-12879",
+        "math-00783",
+        "math-00901",
+        "math-00852"
+      ]
+    },
+    "warm": {
+      "by_domain": {
+        "instruction": {
+          "n": 96,
+          "passed": 63,
+          "truncated": 0
+        },
+        "knowledge": {
+          "n": 114,
+          "passed": 77,
+          "truncated": 4
+        },
+        "math": {
+          "n": 96,
+          "passed": 72,
+          "truncated": 2
+        },
+        "tools": {
+          "n": 96,
+          "passed": 96,
+          "truncated": 0
+        }
+      },
+      "call_id": "fc-01M9KJKCETCA4QQ41J772YT3DE",
+      "results_sha256": "9ca71663fc0c24e0d5df1855bc8f6170ad7adcf3e5ac113b927384e3400283a1",
+      "revision": "37af95a819bab50640aa691ec32036a779675276",
+      "truncated_ids": [
+        "knowledge-01169",
+        "knowledge-04262",
+        "knowledge-04349",
+        "knowledge-12879",
+        "math-00901",
+        "math-00852"
+      ]
+    }
+  },
+  "suite_sha256": "00f7b3fed64a17227f75b289ce810d2d35cef613974effc634b3ed8f5f2335e3",
+  "transition_order": [
+    "original",
+    "warm",
+    "merged"
+  ]
+}

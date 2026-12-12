@@ -1,0 +1,15 @@
+{
+  "max_new_tokens": 2048,
+  "outputs": 78,
+  "seeds": [
+    731,
+    732,
+    733
+  ],
+  "selection_sha256": "51f01786bfcd02052b1f938201cd10e53cf310aee45b2c9dfe51a2bd3890d370",
+  "source_sha": "21f72dfbce005edc4a33938d0e661bfb97f6d507",
+  "tasks": 26,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "variant": "broad"
+}

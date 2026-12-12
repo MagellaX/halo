@@ -1,0 +1,37 @@
+{
+  "adapter": null,
+  "base": "/mnt/checkpoints/frontier-rl-audit-s731-60-merged",
+  "base_skipped": false,
+  "panel": "fresh",
+  "panel_sha256": "013dfc1bf33dd736aac2c9cacce9bf5a8f2a2650464f6a0ce78a11719960b1fb",
+  "results": {
+    "base": {
+      "cases": 16,
+      "per_seed": {
+        "731": {
+          "correct": 9,
+          "fast_105": 9,
+          "median_correct_speedup": 9.952259306946555
+        },
+        "732": {
+          "correct": 14,
+          "fast_105": 14,
+          "median_correct_speedup": 7.666751518244469
+        },
+        "733": {
+          "correct": 14,
+          "fast_105": 14,
+          "median_correct_speedup": 7.664038428801358
+        }
+      },
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "wall_s": 671.007288045
+}

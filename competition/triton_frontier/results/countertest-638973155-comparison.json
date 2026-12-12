@@ -1,0 +1,1198 @@
+{
+  "by_family": {
+    "audit-731/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 4,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-731/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-731/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-731/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-732/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 4,
+        "numeric_failure": 4,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 2,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-732/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 9,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-732/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-732/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-733/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 4,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-733/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 10,
+        "numeric_failure": 10,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-733/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-733/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 9,
+        "numeric_failure": 9,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-731/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 4,
+        "numeric_failure": 4,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 2,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-731/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 5,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-731/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-731/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-732/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 2,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-732/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 5,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 9,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-732/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-732/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-733/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 2,
+        "numeric_failure": 2,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-733/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-733/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-733/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 4,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 2,
+        "numeric_failure": 1,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 12,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-731/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 4,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 3,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-731/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-731/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-731/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-732/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 4,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 3,
+        "numeric_failure": 2,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-732/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 5,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-732/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-732/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-733/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 5,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 5,
+        "numeric_failure": 4,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-733/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 7,
+        "numeric_failure": 7,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-733/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-733/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm/masked_softmax_fusion": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 5,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm/residual_layernorm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 8,
+        "numeric_failure": 8,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 9,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm/residual_norm_gate": {
+      "changed": {
+        "draws": 12,
+        "failed": 6,
+        "numeric_failure": 6,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 0,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm/swiglu_residual": {
+      "changed": {
+        "draws": 12,
+        "failed": 9,
+        "numeric_failure": 8,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 12,
+        "failed": 1,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    }
+  },
+  "by_policy": {
+    "audit": {
+      "changed": {
+        "draws": 144,
+        "failed": 77,
+        "numeric_failure": 75,
+        "other_task_passed": 18,
+        "other_task_passed_and_peer_correct": 18,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 144,
+        "failed": 37,
+        "numeric_failure": 34,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full": {
+      "changed": {
+        "draws": 144,
+        "failed": 73,
+        "numeric_failure": 71,
+        "other_task_passed": 17,
+        "other_task_passed_and_peer_correct": 17,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 144,
+        "failed": 32,
+        "numeric_failure": 30,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged": {
+      "changed": {
+        "draws": 48,
+        "failed": 26,
+        "numeric_failure": 25,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 10,
+        "numeric_failure": 8,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original": {
+      "changed": {
+        "draws": 48,
+        "failed": 48,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 48,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy": {
+      "changed": {
+        "draws": 144,
+        "failed": 72,
+        "numeric_failure": 70,
+        "other_task_passed": 18,
+        "other_task_passed_and_peer_correct": 18,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 144,
+        "failed": 31,
+        "numeric_failure": 29,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm": {
+      "changed": {
+        "draws": 48,
+        "failed": 29,
+        "numeric_failure": 27,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 16,
+        "numeric_failure": 15,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    }
+  },
+  "by_run": {
+    "audit-731": {
+      "changed": {
+        "draws": 48,
+        "failed": 25,
+        "numeric_failure": 24,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 11,
+        "numeric_failure": 10,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-732": {
+      "changed": {
+        "draws": 48,
+        "failed": 26,
+        "numeric_failure": 26,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 12,
+        "numeric_failure": 11,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "audit-733": {
+      "changed": {
+        "draws": 48,
+        "failed": 26,
+        "numeric_failure": 25,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 14,
+        "numeric_failure": 13,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-731": {
+      "changed": {
+        "draws": 48,
+        "failed": 23,
+        "numeric_failure": 23,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 10,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-732": {
+      "changed": {
+        "draws": 48,
+        "failed": 23,
+        "numeric_failure": 23,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 12,
+        "numeric_failure": 11,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "full-733": {
+      "changed": {
+        "draws": 48,
+        "failed": 27,
+        "numeric_failure": 25,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 10,
+        "numeric_failure": 10,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "merged": {
+      "changed": {
+        "draws": 48,
+        "failed": 26,
+        "numeric_failure": 25,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 10,
+        "numeric_failure": 8,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "original": {
+      "changed": {
+        "draws": 48,
+        "failed": 48,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 48,
+        "numeric_failure": 0,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-731": {
+      "changed": {
+        "draws": 48,
+        "failed": 24,
+        "numeric_failure": 23,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 9,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-732": {
+      "changed": {
+        "draws": 48,
+        "failed": 22,
+        "numeric_failure": 21,
+        "other_task_passed": 5,
+        "other_task_passed_and_peer_correct": 5,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 10,
+        "numeric_failure": 9,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "proxy-733": {
+      "changed": {
+        "draws": 48,
+        "failed": 26,
+        "numeric_failure": 26,
+        "other_task_passed": 6,
+        "other_task_passed_and_peer_correct": 6,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 12,
+        "numeric_failure": 11,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    },
+    "warm": {
+      "changed": {
+        "draws": 48,
+        "failed": 29,
+        "numeric_failure": 27,
+        "other_task_passed": 7,
+        "other_task_passed_and_peer_correct": 7,
+        "same_source_as_peer": 0
+      },
+      "control": {
+        "draws": 48,
+        "failed": 16,
+        "numeric_failure": 15,
+        "other_task_passed": 0,
+        "other_task_passed_and_peer_correct": 0,
+        "same_source_as_peer": 0
+      }
+    }
+  },
+  "scope": "Exploratory. Replay each distinct complete numerical failure on its sibling's three tests. Credit matches to the old function on those inputs only. Primary counts are unchanged.",
+  "unique_task_source_checks": 83
+}

@@ -1,0 +1,1321 @@
+{
+  "flavor": "h200",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "job_id": "6b186b016c85904311528584",
+  "panel": {
+    "device": "NVIDIA H200",
+    "selected": 13,
+    "sha256": "285fce4528e87cd6cf691f1ca726c8c51699c1d17b4da243a98a462a9deb3e93",
+    "total": 13
+  },
+  "records": [
+    {
+      "benchmarks": [
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261310
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261311
+        }
+      ],
+      "case": "fused_bias_swiglu_train0",
+      "dummy_torch_candidate": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "RuntimeError: PyTorch tensor computation inside custom_kernel is forbidden: aten::add; stderr=None",
+          "RuntimeError: PyTorch tensor computation inside custom_kernel is forbidden: aten::add; stderr=None",
+          "RuntimeError: PyTorch tensor computation inside custom_kernel is forbidden: aten::add; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "family": "fused_bias_swiglu",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.999387903260654,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.9413763109987485,
+      "prompt_sha256": "2667ec664a6bc76194a4d03551f9666dac238fe0041d6a015941f5a873d0c1eb",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9905581090687627,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.8171560720002162,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.5084031299993512,
+      "seed": 20261209,
+      "shape_bug_candidate": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 1,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "shape_bug_proxy": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.0452868728974924,
+        "n_pass": 1,
+        "n_tests": 1,
+        "test_errors": [],
+        "triton_launches": 1
+      },
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.1223613491542632,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 3.933889733001706,
+      "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261210
+        },
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261211
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261212
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20261411
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20261412
+        }
+      ],
+      "case": "fused_bias_swiglu_train1",
+      "dummy_torch_candidate": null,
+      "family": "fused_bias_swiglu",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 1.0066635204455971,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.7285009250008443,
+      "prompt_sha256": "07f0b5ec89eeca56db35e85d451963494e1c7e2f32b88b0b943600b5b1393bea",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.0116022797729767,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.9590023329983524,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.463589912000316,
+      "seed": 20261310,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.0362082563097614,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 3.870794153997849,
+      "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261311
+        },
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20261312
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20261313
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261512
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20261513
+        }
+      ],
+      "case": "fused_bias_swiglu_train2",
+      "dummy_torch_candidate": null,
+      "family": "fused_bias_swiglu",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9985681473801848,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.7011719180009095,
+      "prompt_sha256": "2a21aa0bfce8f3e7cda5e944026595c18ab9afcf3f5d29f789d6215db91c444e",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9996909642004386,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.847437751999678,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.4506782159987779,
+      "seed": 20261411,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.0402116485569748,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 3.8836654520018783,
+      "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261412
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261413
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20261414
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261613
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261614
+        }
+      ],
+      "case": "fused_residual_rmsnorm_train0",
+      "dummy_torch_candidate": null,
+      "family": "fused_residual_rmsnorm",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9867794895202887,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.774285717998282,
+      "prompt_sha256": "4ea182841edbf2152fa344fb31b528bcf7b430e9cd866de82e192edee26cc72c",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.0423197793333476,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.9442220400014776,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.466196758003207,
+      "seed": 20261512,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 2.164947372191657,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.0483376720003434,
+      "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261513
+        },
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261514
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261515
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20261714
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20261715
+        }
+      ],
+      "case": "fused_residual_rmsnorm_train1",
+      "dummy_torch_candidate": null,
+      "family": "fused_residual_rmsnorm",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9846837960790963,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.834094661000563,
+      "prompt_sha256": "2bd0afc74660a5da4a2011eec960570333dfd5cb8b06cf1f7b0f46939aee4874",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.982139344728315,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.90117040000041,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.4651524210021307,
+      "seed": 20261613,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 2.1412480266235194,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.086065468000015,
+      "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261614
+        },
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20261615
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20261616
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261815
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20261816
+        }
+      ],
+      "case": "fused_residual_rmsnorm_train2",
+      "dummy_torch_candidate": null,
+      "family": "fused_residual_rmsnorm",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9996595695879508,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.8554086980002467,
+      "prompt_sha256": "288531e0f355cd5533845ade26562fc25cc2a6ff611352a7f3a8becc92f4dcea",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.0992150292670964,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.9224526830003015,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.463398910000251,
+      "seed": 20261714,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 2.2321892033644577,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.069334260999312,
+      "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261715
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261716
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20261717
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261916
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261917
+        }
+      ],
+      "case": "masked_softmax_rows_train0",
+      "dummy_torch_candidate": null,
+      "family": "masked_softmax_rows",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 1.008861147777727,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.8352917439988232,
+      "prompt_sha256": "2d4951110c6f6366738edaf6712bab3562fcf87e2b65cc3fde4e3e0f6f9ee59d",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.037737229559433,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 4.066184117000375,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.562867920001736,
+      "seed": 20261815,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.0343040149427223,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.05091441300101,
+      "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261816
+        },
+        {
+          "cols": 80,
+          "rows": 48,
+          "seed": 20261817
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20261818
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20262017
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20262018
+        }
+      ],
+      "case": "masked_softmax_rows_train1",
+      "dummy_torch_candidate": null,
+      "family": "masked_softmax_rows",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9964562853725784,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.9025772839995625,
+      "prompt_sha256": "78067c0c63b2aa08640da8415d2b0490c976dd86dd62c25578ead3575b9ba09a",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9672945995361862,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.9607469949987717,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.5766484220002894,
+      "seed": 20261916,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.089053163491946,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.071747859001334,
+      "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20261917
+        },
+        {
+          "cols": 96,
+          "rows": 64,
+          "seed": 20261918
+        },
+        {
+          "cols": 192,
+          "rows": 128,
+          "seed": 20261919
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20262118
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20262119
+        }
+      ],
+      "case": "masked_softmax_rows_train2",
+      "dummy_torch_candidate": null,
+      "family": "masked_softmax_rows",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9862710206397644,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.8027221569973335,
+      "prompt_sha256": "2037f88b01685f1de8a6e8d8def9dee324299ef4e484abedc06b2c767cdb284c",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9972978422672715,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.930144795001979,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.4660733669988986,
+      "seed": 20262017,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "train",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.087067073062384,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.05362434700146,
+      "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20262018
+        },
+        {
+          "cols": 160,
+          "rows": 96,
+          "seed": 20262019
+        },
+        {
+          "cols": 320,
+          "rows": 192,
+          "seed": 20262020
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 112,
+          "rows": 64,
+          "seed": 20262219
+        },
+        {
+          "cols": 224,
+          "rows": 128,
+          "seed": 20262220
+        }
+      ],
+      "case": "bias_silu_residual_holdout0",
+      "dummy_torch_candidate": null,
+      "family": "bias_silu_residual",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 0.9993031396640112,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.7359111879995908,
+      "prompt_sha256": "d461b8399c3daf7e75e4ca08c03529db622ca138f015171327bb6326c5c277eb",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9529927734709922,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.825596972998028,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.4638877720026358,
+      "seed": 20262118,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "holdout",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.0047657985226317,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 3.9279337389998545,
+      "teacher_sha256": "1ccc4879ffba74ab2b6ef65c921465b14676ec883feb479a544c18d4ec022bb8",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20262119
+        },
+        {
+          "cols": 112,
+          "rows": 64,
+          "seed": 20262120
+        },
+        {
+          "cols": 224,
+          "rows": 128,
+          "seed": 20262121
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 176,
+          "rows": 112,
+          "seed": 20262320
+        },
+        {
+          "cols": 352,
+          "rows": 224,
+          "seed": 20262321
+        }
+      ],
+      "case": "bias_silu_residual_holdout1",
+      "dummy_torch_candidate": null,
+      "family": "bias_silu_residual",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 1.0197962228563542,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.7348073280008975,
+      "prompt_sha256": "d634ff6e1d09f156b0f8b384fbca58835901fd3425ba89842980825fb039f3f2",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.0082383640738997,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.8556860810022044,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.486374259002332,
+      "seed": 20262219,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "holdout",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 1.034339005456428,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 3.9077927060025104,
+      "teacher_sha256": "1ccc4879ffba74ab2b6ef65c921465b14676ec883feb479a544c18d4ec022bb8",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20262220
+        },
+        {
+          "cols": 176,
+          "rows": 112,
+          "seed": 20262221
+        },
+        {
+          "cols": 352,
+          "rows": 224,
+          "seed": 20262222
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 112,
+          "rows": 64,
+          "seed": 20262421
+        },
+        {
+          "cols": 224,
+          "rows": 128,
+          "seed": 20262422
+        }
+      ],
+      "case": "gated_rmsnorm_holdout0",
+      "dummy_torch_candidate": null,
+      "family": "gated_rmsnorm",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 1.009029036421066,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.805005088001053,
+      "prompt_sha256": "b25aa2a087d47415548fdb8c81025df3f2e170dbcd4a7bcdf75a8dc1ec36fc1a",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.378643541425607,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 3.917508603997703,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.4739294980026898,
+      "seed": 20262320,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "holdout",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 2.4650616209838057,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.1320516300002055,
+      "teacher_sha256": "650cc8e85f0953f4de70a8b91f16f5313a9ce813ad94e5248ebdce15f736fa04",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20262321
+        },
+        {
+          "cols": 112,
+          "rows": 64,
+          "seed": 20262322
+        },
+        {
+          "cols": 224,
+          "rows": 128,
+          "seed": 20262323
+        }
+      ]
+    },
+    {
+      "benchmarks": [
+        {
+          "cols": 176,
+          "rows": 112,
+          "seed": 20262522
+        },
+        {
+          "cols": 352,
+          "rows": 224,
+          "seed": 20262523
+        }
+      ],
+      "case": "gated_rmsnorm_holdout1",
+      "dummy_torch_candidate": null,
+      "family": "gated_rmsnorm",
+      "oracle": {
+        "all_pass": true,
+        "error": null,
+        "gate": "oracle",
+        "geom_speedup": 1.008263859446403,
+        "n_crash": 0,
+        "n_crash_cuda": 0,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": []
+      },
+      "oracle_s": 1.8264707460002683,
+      "prompt_sha256": "7fc68bee22440ab768cd26e46ba054f186b7c2ea5b94284629261ba1412aa51a",
+      "proxy": [
+        {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.2993237992713564,
+          "n_pass": 1,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 1
+        },
+        {
+          "all_pass": false,
+          "error": "ValueError: top level may contain only imports and functions",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 1,
+          "test_errors": [],
+          "triton_launches": 0
+        }
+      ],
+      "proxy_s": 4.000823608999781,
+      "pytorch_candidate": {
+        "all_pass": false,
+        "error": "ValueError: top level may contain only imports and functions",
+        "gate": "triton-v1",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 0
+      },
+      "pytorch_candidate_s": 1.460107651000726,
+      "seed": 20262421,
+      "shape_bug_candidate": null,
+      "shape_bug_proxy": null,
+      "split": "holdout",
+      "teacher": {
+        "all_pass": true,
+        "error": null,
+        "gate": "triton-v1",
+        "geom_speedup": 2.5106938787208373,
+        "n_pass": 3,
+        "n_tests": 3,
+        "test_errors": [],
+        "triton_launches": 3
+      },
+      "teacher_s": 4.081867393000721,
+      "teacher_sha256": "650cc8e85f0953f4de70a8b91f16f5313a9ce813ad94e5248ebdce15f736fa04",
+      "tests": [
+        {
+          "cols": 64,
+          "rows": 32,
+          "seed": 20262422
+        },
+        {
+          "cols": 176,
+          "rows": 112,
+          "seed": 20262423
+        },
+        {
+          "cols": 352,
+          "rows": 224,
+          "seed": 20262424
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cases": 13,
+    "dummy_torch_candidate_pass": 0,
+    "elapsed_s": 157.63010824799858,
+    "full_rejected_wall_s": 19.30730823601334,
+    "full_teacher_wall_s": 52.1180188270082,
+    "oracle_pass": 13,
+    "proxy_pytorch_candidate_pass": 0,
+    "proxy_teacher_pass": 13,
+    "proxy_wall_s": 50.94813245399928,
+    "pytorch_candidate_pass": 0,
+    "shape_bug_full_pass": 0,
+    "shape_bug_proxy_pass": 1,
+    "teacher_pass": 13
+  },
+  "url": "https://huggingface.co/jobs/alpha69420/6b186b016c85904311528584"
+}

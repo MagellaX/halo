@@ -1,0 +1,313 @@
+{
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "curriculum": {
+    "adapter_correct": 22,
+    "adapter_correct_faster_105": 22,
+    "base_correct": 0,
+    "base_correct_faster_105": 0,
+    "cases": 22
+  },
+  "estimated_gpu_usd": 1.8481178528929982,
+  "holdout_programs": 26,
+  "optimizer_steps": 558,
+  "original": {
+    "adapter_correct": 2,
+    "adapter_correct_faster_105": 2,
+    "base_correct": 0,
+    "base_correct_faster_105": 0,
+    "cases": 4
+  },
+  "paired": [
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.1558022627615645,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_identity_add_y_0p5",
+      "family": "pointwise_identity",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.153194755298452,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_identity_mul_y_1p0",
+      "family": "pointwise_identity",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.6539712100604675,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_identity_add_yb_1p5",
+      "family": "pointwise_identity",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.4744769224645222,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_relu_add_y_0p5",
+      "family": "pointwise_relu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.5469534332074557,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_relu_mul_y_1p0",
+      "family": "pointwise_relu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.6518464325730677,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_relu_add_yb_1p5",
+      "family": "pointwise_relu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.4650291136254523,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_sigmoid_add_y_0p5",
+      "family": "pointwise_sigmoid",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.3541863909113228,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_sigmoid_mul_y_1p0",
+      "family": "pointwise_sigmoid",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.7532136003395138,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_sigmoid_add_yb_1p5",
+      "family": "pointwise_sigmoid",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.5090469536029631,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_silu_add_y_0p5",
+      "family": "pointwise_silu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.4193176213913827,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_silu_add_y_1p0",
+      "family": "pointwise_silu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.3944764362729454,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_silu_mul_y_1p0",
+      "family": "pointwise_silu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.7037146138137613,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_silu_add_yb_1p5",
+      "family": "pointwise_silu",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.4370240514549038,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_tanh_add_y_0p5",
+      "family": "pointwise_tanh",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.4277883896806143,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_tanh_mul_y_1p0",
+      "family": "pointwise_tanh",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.610262037542934,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "pointwise_tanh_add_yb_1p5",
+      "family": "pointwise_tanh",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.701651563199826,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_center_add_y_1p0",
+      "family": "reduction_center",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 2.57008822368875,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_rmsnorm_add_y_1p0",
+      "family": "reduction_rmsnorm",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 3.6209130058562233,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_layernorm_add_y_1p0",
+      "family": "reduction_layernorm",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.3286301541190648,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_softmax_add_y_1p0",
+      "family": "reduction_softmax",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 3.3262163414395665,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_logsumexp_add_y_1p0",
+      "family": "reduction_logsumexp",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.6725351080604804,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "reduction_max_center_add_y_1p0",
+      "family": "reduction_max_center",
+      "split": "curriculum"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.1070880454880225,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "bias_silu_residual_holdout0",
+      "family": "bias_silu_residual",
+      "split": "original"
+    },
+    {
+      "adapter_pass": true,
+      "adapter_speedup": 1.2052873704833367,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "bias_silu_residual_holdout1",
+      "family": "bias_silu_residual",
+      "split": "original"
+    },
+    {
+      "adapter_pass": false,
+      "adapter_speedup": null,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "gated_rmsnorm_holdout0",
+      "family": "gated_rmsnorm",
+      "split": "original"
+    },
+    {
+      "adapter_pass": false,
+      "adapter_speedup": null,
+      "adapter_triton_launches": 3,
+      "base_pass": false,
+      "base_speedup": null,
+      "base_triton_launches": 0,
+      "case": "gated_rmsnorm_holdout1",
+      "family": "gated_rmsnorm",
+      "split": "original"
+    }
+  ],
+  "quoted_usd_per_hour": 5.0,
+  "train_programs": 62,
+  "train_rows": 186,
+  "train_s": 225.7872459681239,
+  "wall_s": 1330.6448540829588
+}

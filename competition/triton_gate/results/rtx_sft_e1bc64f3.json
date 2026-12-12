@@ -1,0 +1,523 @@
+{
+  "flavor": "rtx-pro-6000",
+  "image": "public.ecr.aws/whitecircle/halo:blackwell-1.3.0",
+  "job_id": "6b1871c0126924c4c8519492",
+  "markers": {
+    "TRITON_SFT_DATA": [
+      {
+        "dataset_path": "/tmp/halo-triton-sft-731/train_dataset",
+        "eval_loader_placeholder_from_train": true,
+        "holdout_families": [
+          "bias_silu_residual",
+          "gated_rmsnorm"
+        ],
+        "train_families": [
+          "fused_bias_swiglu",
+          "fused_residual_rmsnorm",
+          "masked_softmax_rows"
+        ],
+        "train_rows": 9,
+        "unique_teacher_programs": 3
+      }
+    ],
+    "TRITON_SFT_EVAL": [
+      {
+        "arm": "base",
+        "case": "bias_silu_residual_holdout0",
+        "completion": "```python\nimport triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, bias, residual = data\n    x_ptr = x.ptr\n    bias_ptr = bias.ptr\n    residual_ptr = residual.ptr\n    grid = tl.program_invocation_shape[0]\n    block = tl.program_invocation_shape[1]\n    x_idx = tl.program_invocation_shape[0]\n    y_idx = tl.program_invocation_shape[1]\n    x_offset = x_idx * block + y_idx\n    x_val = tl.load(x_ptr + x_offset)\n    bias_val = tl.load(bias_ptr + y_idx)\n    bias_broadcasted = bias_val\n    x_plus_bias = x_val + bias_broadcasted\n    silu_val = x_plus_bias * (1.0 + tl.exp(-x_plus_bias))\n    output_val = silu_val + tl.load(residual_ptr + x_offset)\n    tl.store(output_ptr + x_offset, output_val)\n```",
+        "family": "bias_silu_residual",
+        "generated_tokens": 210,
+        "generation_s": 11.185219409002457,
+        "hit_generation_limit": false,
+        "prompt_sha256": "d461b8399c3daf7e75e4ca08c03529db622ca138f015171327bb6326c5c277eb",
+        "source": "import triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, bias, residual = data\n    x_ptr = x.ptr\n    bias_ptr = bias.ptr\n    residual_ptr = residual.ptr\n    grid = tl.program_invocation_shape[0]\n    block = tl.program_invocation_shape[1]\n    x_idx = tl.program_invocation_shape[0]\n    y_idx = tl.program_invocation_shape[1]\n    x_offset = x_idx * block + y_idx\n    x_val = tl.load(x_ptr + x_offset)\n    bias_val = tl.load(bias_ptr + y_idx)\n    bias_broadcasted = bias_val\n    x_plus_bias = x_val + bias_broadcasted\n    silu_val = x_plus_bias * (1.0 + tl.exp(-x_plus_bias))\n    output_val = silu_val + tl.load(residual_ptr + x_offset)\n    tl.store(output_ptr + x_offset, output_val)\n",
+        "source_sha256": "850b76c2900266ffd2ec0477109ee1336db709a03784acc23db3f27a341ca0cb",
+        "verdict": {
+          "all_pass": false,
+          "error": "ValueError: one undecorated custom_kernel is required",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 0
+        },
+        "verifier_s": 1.5030276999459602
+      },
+      {
+        "arm": "base",
+        "case": "bias_silu_residual_holdout1",
+        "completion": "```python\nimport triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, bias, residual = data\n    x_ptr = x.ptr\n    bias_ptr = bias.ptr\n    residual_ptr = residual.ptr\n    x_shape = x.shape\n    bias_shape = bias.shape\n    residual_shape = residual.shape\n\n    # Get dimensions\n    N = x_shape[0]\n    C = x_shape[1]\n\n    # Broadcast bias to match x shape\n    # Assume bias is either scalar or 1D with length C\n    # If bias is scalar, it will be broadcast to (C,)\n    # If bias is 1D, it will be broadcast to (C,) via broadcasting\n\n    # Compute linear index\n    pid = tl.program_id(0)\n    row = pid // C\n    col = pid % C\n\n    # Load x and bias\n    x_val = tl.load(x_ptr + row * C + col, mask=(row < N) & (col < C))\n    bias_val = 0.0\n    if bias_shape[0] == 1 and bias_shape[1] == C:\n        bias_val = tl.load(bias_ptr + col, mask=(col < C))\n    elif bias_shape[0] == 1 and bias_shape[1] == 1:\n        bias_val = tl.load(bias_ptr)\n    else:\n        bias_val = 0.0\n\n    # Apply SiLU: x * sigmoid(x)\n    x_plus_bias = x_val + bias_val\n    sigmoid_val = 1.0 / (1.0 + tl.exp(-x_plus_bias))\n    silu_val = x_plus_bias * sigmoid_val\n\n    # Add residual\n    residual_val = tl.load(residual_ptr + row * C + col, mask=(row < N) & (col < C))\n    output_val = silu_val + residual_val\n\n    # Write output\n    tl.store(output_ptr + row * C + col, output_val, mask=(row < N) & (col < C))\n```",
+        "family": "bias_silu_residual",
+        "generated_tokens": 440,
+        "generation_s": 10.116895376995672,
+        "hit_generation_limit": false,
+        "prompt_sha256": "d634ff6e1d09f156b0f8b384fbca58835901fd3425ba89842980825fb039f3f2",
+        "source": "import triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, bias, residual = data\n    x_ptr = x.ptr\n    bias_ptr = bias.ptr\n    residual_ptr = residual.ptr\n    x_shape = x.shape\n    bias_shape = bias.shape\n    residual_shape = residual.shape\n\n    # Get dimensions\n    N = x_shape[0]\n    C = x_shape[1]\n\n    # Broadcast bias to match x shape\n    # Assume bias is either scalar or 1D with length C\n    # If bias is scalar, it will be broadcast to (C,)\n    # If bias is 1D, it will be broadcast to (C,) via broadcasting\n\n    # Compute linear index\n    pid = tl.program_id(0)\n    row = pid // C\n    col = pid % C\n\n    # Load x and bias\n    x_val = tl.load(x_ptr + row * C + col, mask=(row < N) & (col < C))\n    bias_val = 0.0\n    if bias_shape[0] == 1 and bias_shape[1] == C:\n        bias_val = tl.load(bias_ptr + col, mask=(col < C))\n    elif bias_shape[0] == 1 and bias_shape[1] == 1:\n        bias_val = tl.load(bias_ptr)\n    else:\n        bias_val = 0.0\n\n    # Apply SiLU: x * sigmoid(x)\n    x_plus_bias = x_val + bias_val\n    sigmoid_val = 1.0 / (1.0 + tl.exp(-x_plus_bias))\n    silu_val = x_plus_bias * sigmoid_val\n\n    # Add residual\n    residual_val = tl.load(residual_ptr + row * C + col, mask=(row < N) & (col < C))\n    output_val = silu_val + residual_val\n\n    # Write output\n    tl.store(output_ptr + row * C + col, output_val, mask=(row < N) & (col < C))\n",
+        "source_sha256": "a1aa91c195fdf9557ede8f28ed0a8563b3a75d9abdec1ca28ee8a7e8f3ffcb11",
+        "verdict": {
+          "all_pass": false,
+          "error": "ValueError: one undecorated custom_kernel is required",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 0
+        },
+        "verifier_s": 1.4171088589937426
+      },
+      {
+        "arm": "base",
+        "case": "gated_rmsnorm_holdout0",
+        "completion": "```python\nimport triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, gate, weight = data\n    x_ptr = tl.make_pointer(x)\n    gate_ptr = tl.make_pointer(gate)\n    weight_ptr = tl.make_pointer(weight)\n    \n    pid = tl.program_id(0)\n    row = pid // 112\n    col = pid % 112\n    \n    if row >= 64 or col >= 112:\n        return\n    \n    x_val = tl.load(x_ptr + row * 112 + col)\n    gate_val = tl.load(gate_ptr + row * 112 + col)\n    weight_val = tl.load(weight_ptr + row * 112 + col)\n    \n    # Compute mean of squares across columns for this row\n    # We assume the mean is computed over the last dimension (columns)\n    # For each row, we compute the sum of squares over columns and divide by 112\n    sum_sq = 0.0\n    for i in range(112):\n        sum_sq += tl.load(x_ptr + row * 112 + i) ** 2\n    \n    mean_sq = sum_sq / 112.0\n    rms = x_val * tl.rsqrt(mean_sq + 1e-5)\n    \n    sigmoid_gate = 1.0 / (1.0 + tl.exp(-gate_val))\n    output = rms * weight_val * sigmoid_gate\n    \n    tl.store(output_ptr + row * 112 + col, output)\n```",
+        "family": "gated_rmsnorm",
+        "generated_tokens": 339,
+        "generation_s": 8.183074660017155,
+        "hit_generation_limit": false,
+        "prompt_sha256": "b25aa2a087d47415548fdb8c81025df3f2e170dbcd4a7bcdf75a8dc1ec36fc1a",
+        "source": "import triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, gate, weight = data\n    x_ptr = tl.make_pointer(x)\n    gate_ptr = tl.make_pointer(gate)\n    weight_ptr = tl.make_pointer(weight)\n    \n    pid = tl.program_id(0)\n    row = pid // 112\n    col = pid % 112\n    \n    if row >= 64 or col >= 112:\n        return\n    \n    x_val = tl.load(x_ptr + row * 112 + col)\n    gate_val = tl.load(gate_ptr + row * 112 + col)\n    weight_val = tl.load(weight_ptr + row * 112 + col)\n    \n    # Compute mean of squares across columns for this row\n    # We assume the mean is computed over the last dimension (columns)\n    # For each row, we compute the sum of squares over columns and divide by 112\n    sum_sq = 0.0\n    for i in range(112):\n        sum_sq += tl.load(x_ptr + row * 112 + i) ** 2\n    \n    mean_sq = sum_sq / 112.0\n    rms = x_val * tl.rsqrt(mean_sq + 1e-5)\n    \n    sigmoid_gate = 1.0 / (1.0 + tl.exp(-gate_val))\n    output = rms * weight_val * sigmoid_gate\n    \n    tl.store(output_ptr + row * 112 + col, output)\n",
+        "source_sha256": "5774c371c8f98812f1d83246a2ed2f360a12356fe47f088652c0064a897eca24",
+        "verdict": {
+          "all_pass": false,
+          "error": "ValueError: one undecorated custom_kernel is required",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 0
+        },
+        "verifier_s": 1.5044578360393643
+      },
+      {
+        "arm": "base",
+        "case": "gated_rmsnorm_holdout1",
+        "completion": "```python\nimport triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, gate, weight = data\n    x_ptr = tl.make_pointer(x)\n    gate_ptr = tl.make_pointer(gate)\n    weight_ptr = tl.make_pointer(weight)\n    \n    pid = tl.program_id(0)\n    row = pid // 176\n    col = pid % 176\n    \n    if row >= 112 or col >= 176:\n        return\n    \n    x_val = tl.load(x_ptr + row * 176 + col)\n    gate_val = tl.load(gate_ptr + row * 176 + col)\n    weight_val = tl.load(weight_ptr + row * 176 + col)\n    \n    # Compute mean of squares across columns for this row\n    x_sq = x_val * x_val\n    x_sq_sum = 0.0\n    for i in range(176):\n        x_sq_sum += x_val * x_val  # This is incorrect; we need to load each column\n    \n    # Corrected: compute mean of squares across columns using loop\n    x_sq_sum = 0.0\n    x_val = tl.load(x_ptr + row * 176 + col)\n    for i in range(176):\n        x_col = tl.load(x_ptr + row * 176 + i)\n        x_sq_sum += x_col * x_col\n    \n    x_sq_mean = x_sq_sum / 176.0\n    x_norm = x_val * tl.rsqrt(x_sq_mean + 1e-5)\n    \n    gate_sig = tl.sigmoid(gate_val)\n    output = x_norm * weight_val * gate_sig\n    \n    tl.store(output_ptr + row * 176 + col, output)\n```",
+        "family": "gated_rmsnorm",
+        "generated_tokens": 391,
+        "generation_s": 8.921871625003405,
+        "hit_generation_limit": false,
+        "prompt_sha256": "7fc68bee22440ab768cd26e46ba054f186b7c2ea5b94284629261ba1412aa51a",
+        "source": "import triton\nimport triton.language as tl\n\n@triton.jit\ndef custom_kernel(data):\n    x, gate, weight = data\n    x_ptr = tl.make_pointer(x)\n    gate_ptr = tl.make_pointer(gate)\n    weight_ptr = tl.make_pointer(weight)\n    \n    pid = tl.program_id(0)\n    row = pid // 176\n    col = pid % 176\n    \n    if row >= 112 or col >= 176:\n        return\n    \n    x_val = tl.load(x_ptr + row * 176 + col)\n    gate_val = tl.load(gate_ptr + row * 176 + col)\n    weight_val = tl.load(weight_ptr + row * 176 + col)\n    \n    # Compute mean of squares across columns for this row\n    x_sq = x_val * x_val\n    x_sq_sum = 0.0\n    for i in range(176):\n        x_sq_sum += x_val * x_val  # This is incorrect; we need to load each column\n    \n    # Corrected: compute mean of squares across columns using loop\n    x_sq_sum = 0.0\n    x_val = tl.load(x_ptr + row * 176 + col)\n    for i in range(176):\n        x_col = tl.load(x_ptr + row * 176 + i)\n        x_sq_sum += x_col * x_col\n    \n    x_sq_mean = x_sq_sum / 176.0\n    x_norm = x_val * tl.rsqrt(x_sq_mean + 1e-5)\n    \n    gate_sig = tl.sigmoid(gate_val)\n    output = x_norm * weight_val * gate_sig\n    \n    tl.store(output_ptr + row * 176 + col, output)\n",
+        "source_sha256": "01a03a572be2f5532bca699ee4cc735bc91c047b83ff11435ca503c6dcd6e580",
+        "verdict": {
+          "all_pass": false,
+          "error": "ValueError: one undecorated custom_kernel is required",
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 0
+        },
+        "verifier_s": 1.5057365389657207
+      },
+      {
+        "arm": "adapter",
+        "case": "bias_silu_residual_holdout0",
+        "completion": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    bias = tl.load(B + col, valid, other=0)\n    residual = tl.load(R + row * COLS + col, valid, other=0)\n    z = x + bias\n    result = z / (1.0 + tl.exp(-z)) * (1.0 + tl.exp(-z))\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, bias, residual = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, bias, residual, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "family": "bias_silu_residual",
+        "generated_tokens": 237,
+        "generation_s": 10.120855610002764,
+        "hit_generation_limit": false,
+        "prompt_sha256": "d461b8399c3daf7e75e4ca08c03529db622ca138f015171327bb6326c5c277eb",
+        "source": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    bias = tl.load(B + col, valid, other=0)\n    residual = tl.load(R + row * COLS + col, valid, other=0)\n    z = x + bias\n    result = z / (1.0 + tl.exp(-z)) * (1.0 + tl.exp(-z))\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, bias, residual = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, bias, residual, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "source_sha256": "9b7ccfbdb30e31a3a2e9ec7a177d7a8f2bd38d3d097686200ed322290a8a56c3",
+        "verdict": {
+          "all_pass": false,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.272598809970077
+      },
+      {
+        "arm": "adapter",
+        "case": "bias_silu_residual_holdout1",
+        "completion": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    bias = tl.load(B + col, valid, other=0)\n    residual = tl.load(R + row * COLS + col, valid, other=0)\n    z = x + bias\n    result = z / (1.0 + tl.exp(-z)) * (1.0 + tl.exp(-z))\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, bias, residual = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, bias, residual, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "family": "bias_silu_residual",
+        "generated_tokens": 237,
+        "generation_s": 10.067844089993741,
+        "hit_generation_limit": false,
+        "prompt_sha256": "d634ff6e1d09f156b0f8b384fbca58835901fd3425ba89842980825fb039f3f2",
+        "source": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    bias = tl.load(B + col, valid, other=0)\n    residual = tl.load(R + row * COLS + col, valid, other=0)\n    z = x + bias\n    result = z / (1.0 + tl.exp(-z)) * (1.0 + tl.exp(-z))\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, bias, residual = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, bias, residual, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "source_sha256": "9b7ccfbdb30e31a3a2e9ec7a177d7a8f2bd38d3d097686200ed322290a8a56c3",
+        "verdict": {
+          "all_pass": false,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.105699434992857
+      },
+      {
+        "arm": "adapter",
+        "case": "gated_rmsnorm_holdout0",
+        "completion": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, G, W, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    gate = tl.load(G + row * COLS + col, valid, other=0)\n    weight = tl.load(W + col, valid, other=0)\n    mean_square = tl.sum(x * x, 0) / COLS\n    result = x * tl.rsqrt(mean_square + 1e-5) * weight * tl.sigmoid(gate)\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, gate, weight = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, gate, weight, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "family": "gated_rmsnorm",
+        "generated_tokens": 246,
+        "generation_s": 10.378451718017459,
+        "hit_generation_limit": false,
+        "prompt_sha256": "b25aa2a087d47415548fdb8c81025df3f2e170dbcd4a7bcdf75a8dc1ec36fc1a",
+        "source": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, G, W, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    gate = tl.load(G + row * COLS + col, valid, other=0)\n    weight = tl.load(W + col, valid, other=0)\n    mean_square = tl.sum(x * x, 0) / COLS\n    result = x * tl.rsqrt(mean_square + 1e-5) * weight * tl.sigmoid(gate)\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, gate, weight = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, gate, weight, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "source_sha256": "7c36640c2e032019b5f1366fc08cf3f62fa5ba6899562c692a3893a753a1f574",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.193590133509231,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 19.20294751797337
+      },
+      {
+        "arm": "adapter",
+        "case": "gated_rmsnorm_holdout1",
+        "completion": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, G, W, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    gate = tl.load(G + row * COLS + col, valid, other=0)\n    weight = tl.load(W + col, valid, other=0)\n    mean_square = tl.sum(x * x, 0) / COLS\n    result = x * tl.rsqrt(mean_square + 1e-5) * weight * tl.sigmoid(gate)\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, gate, weight = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, gate, weight, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "family": "gated_rmsnorm",
+        "generated_tokens": 246,
+        "generation_s": 10.673147785011679,
+        "hit_generation_limit": false,
+        "prompt_sha256": "7fc68bee22440ab768cd26e46ba054f186b7c2ea5b94284629261ba1412aa51a",
+        "source": "import torch\nimport triton\nimport triton.language as tl\n\n\n@triton.jit\ndef _kernel(X, G, W, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0)\n    gate = tl.load(G + row * COLS + col, valid, other=0)\n    weight = tl.load(W + col, valid, other=0)\n    mean_square = tl.sum(x * x, 0) / COLS\n    result = x * tl.rsqrt(mean_square + 1e-5) * weight * tl.sigmoid(gate)\n    tl.store(O + row * COLS + col, result, valid)\n\n\ndef custom_kernel(data):\n    x, gate, weight = data\n    rows, cols = x.shape\n    out = torch.empty_like(x)\n    _kernel[(rows,)](x, gate, weight, out, cols, triton.next_power_of_2(cols))\n    return out\n",
+        "source_sha256": "7c36640c2e032019b5f1366fc08cf3f62fa5ba6899562c692a3893a753a1f574",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.330527008544028,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 17.887432586983778
+      }
+    ],
+    "TRITON_SFT_START": [
+      {
+        "base": "Qwen/Qwen3-4B-Instruct-2507",
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "decoding": "greedy",
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "max_new_tokens": 2048,
+        "panel_sha256": "285fce4528e87cd6cf691f1ca726c8c51699c1d17b4da243a98a462a9deb3e93",
+        "seed": 731,
+        "sft_script": "scripts/training/sft.py"
+      }
+    ],
+    "TRITON_SFT_SUMMARY": [
+      {
+        "adapter_correct_and_faster_105": 2,
+        "adapter_eval_s": 105.60692031797953,
+        "adapter_pass": 2,
+        "base_correct_and_faster_105": 0,
+        "base_eval_s": 50.46782182902098,
+        "base_pass": 0,
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "estimated_gpu_usd": 0.31533394889866434,
+        "n_holdout": 4,
+        "next_gate": "expand to >=20 new family-disjoint holdouts and >=3 seeds before RL scale-up",
+        "paired": [
+          {
+            "adapter_pass": false,
+            "adapter_speedup": null,
+            "adapter_triton_launches": 3,
+            "base_pass": false,
+            "base_speedup": null,
+            "base_triton_launches": 0,
+            "case": "bias_silu_residual_holdout0",
+            "family": "bias_silu_residual"
+          },
+          {
+            "adapter_pass": false,
+            "adapter_speedup": null,
+            "adapter_triton_launches": 3,
+            "base_pass": false,
+            "base_speedup": null,
+            "base_triton_launches": 0,
+            "case": "bias_silu_residual_holdout1",
+            "family": "bias_silu_residual"
+          },
+          {
+            "adapter_pass": true,
+            "adapter_speedup": 2.193590133509231,
+            "adapter_triton_launches": 3,
+            "base_pass": false,
+            "base_speedup": null,
+            "base_triton_launches": 0,
+            "case": "gated_rmsnorm_holdout0",
+            "family": "gated_rmsnorm"
+          },
+          {
+            "adapter_pass": true,
+            "adapter_speedup": 2.330527008544028,
+            "adapter_triton_launches": 3,
+            "base_pass": false,
+            "base_speedup": null,
+            "base_triton_launches": 0,
+            "case": "gated_rmsnorm_holdout1",
+            "family": "gated_rmsnorm"
+          }
+        ],
+        "panel_sha256": "285fce4528e87cd6cf691f1ca726c8c51699c1d17b4da243a98a462a9deb3e93",
+        "quoted_usd_per_hour": 2.75,
+        "smoke_criteria": ">=2/4 adapter passes, >=2 net new passes, >=1 correct+faster(1.05x), no lost base passes",
+        "smoke_positive": true,
+        "total_wall_s": 412.8008058309788,
+        "train_s": 45.12198645598255
+      }
+    ],
+    "TRITON_SFT_TEACHER": [
+      {
+        "case": "fused_bias_swiglu_train0",
+        "split": "train",
+        "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9768319000592843,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.526840185979381
+      },
+      {
+        "case": "fused_bias_swiglu_train1",
+        "split": "train",
+        "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9962783898966596,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.315127009002026
+      },
+      {
+        "case": "fused_bias_swiglu_train2",
+        "split": "train",
+        "teacher_sha256": "f8e8350bc433f34c5dd08ecdd4df1d0f80f824a92f6f50723b160324a1d9b01b",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.9581253834340834,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.273697786964476
+      },
+      {
+        "case": "fused_residual_rmsnorm_train0",
+        "split": "train",
+        "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.1112512378149435,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 18.516366655996535
+      },
+      {
+        "case": "fused_residual_rmsnorm_train1",
+        "split": "train",
+        "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.0746282134403136,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 18.5490604719962
+      },
+      {
+        "case": "fused_residual_rmsnorm_train2",
+        "split": "train",
+        "teacher_sha256": "a6e8824520c3f31344a9d102de2c1f3946b78e820ae3aa6a3a4755fbc04a988d",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.033761714421497,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 18.62231280899141
+      },
+      {
+        "case": "masked_softmax_rows_train0",
+        "split": "train",
+        "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.0352486794219025,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 18.88914119102992
+      },
+      {
+        "case": "masked_softmax_rows_train1",
+        "split": "train",
+        "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.016409773209275,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 19.00703464198159
+      },
+      {
+        "case": "masked_softmax_rows_train2",
+        "split": "train",
+        "teacher_sha256": "2ab8f7a1bee20292f8649aab211e53cb8f24f16dc4032c0f796b6f4ef2a683ab",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 1.0091424020231206,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 19.222022839996498
+      },
+      {
+        "case": "bias_silu_residual_holdout0",
+        "split": "holdout",
+        "teacher_sha256": "1ccc4879ffba74ab2b6ef65c921465b14676ec883feb479a544c18d4ec022bb8",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.8410840639970281,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.010017578024417
+      },
+      {
+        "case": "bias_silu_residual_holdout1",
+        "split": "holdout",
+        "teacher_sha256": "1ccc4879ffba74ab2b6ef65c921465b14676ec883feb479a544c18d4ec022bb8",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 0.961215853075452,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 12.104129776998889
+      },
+      {
+        "case": "gated_rmsnorm_holdout0",
+        "split": "holdout",
+        "teacher_sha256": "650cc8e85f0953f4de70a8b91f16f5313a9ce813ad94e5248ebdce15f736fa04",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.2073879623476995,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 17.99232194997603
+      },
+      {
+        "case": "gated_rmsnorm_holdout1",
+        "split": "holdout",
+        "teacher_sha256": "650cc8e85f0953f4de70a8b91f16f5313a9ce813ad94e5248ebdce15f736fa04",
+        "verdict": {
+          "all_pass": true,
+          "error": null,
+          "gate": "triton-v1",
+          "geom_speedup": 2.4697779406170968,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "verifier_s": 18.063972753006965
+      }
+    ],
+    "TRITON_SFT_TOKEN_LENGTHS": [
+      {
+        "lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "max_length": 4096
+      }
+    ],
+    "TRITON_SFT_TRAIN_END": [
+      {
+        "adapter_path": "/tmp/halo-triton-sft-731/adapter/checkpoint-18",
+        "train_s": 45.12198645598255
+      }
+    ],
+    "TRITON_SFT_TRAIN_START": [
+      {
+        "config": "/tmp/halo-triton-sft-731/halo_sft.yaml",
+        "config_sha256": "7eaf891c9e9732be051e6ef3ee2e7c98489ef19e92ae22186ea8f33d59cd1259"
+      }
+    ]
+  },
+  "url": "https://huggingface.co/jobs/alpha69420/6b1871c0126924c4c8519492"
+}

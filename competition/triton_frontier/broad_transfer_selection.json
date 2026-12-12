@@ -1,0 +1,14 @@
+{
+  "selection_time": "2026-12-11",
+  "rule": "Reference-only preflight: bounded intermediates and a runnable torch.compile baseline. Frozen before broad-SFT model generation.",
+  "kernelbench_verified": {
+    "manifest_sha256": "0d9c4a830640bd7ba1672c84b4d49275ceaf10e4744f5c3b35f6f9dfddd6720a",
+    "problem_ids": [1, 2, 3, 6, 8, 10, 12, 13, 14, 15, 16, 17, 18, 88, 95, 97, 98, 100],
+    "note": "These 18 compiled references were scorable in the earlier external audit run; the other 23 of 41 reference tasks failed preflight."
+  },
+  "drtriton": {
+    "manifest_sha256": "1abbccf563681a312b465621fd53ddbaf07791f7375fe0b2545198feec4bfa71",
+    "case_ids": ["test_v4_l0-020", "test_v4_l0-036", "test_v4_l0-037", "test_v4_l0-059", "test_v4_l0-119", "test_v4_l0-162", "test_v4_l0-198", "test_v4_l1b2-038"],
+    "note": "Eight separate-test-file cases passed the cloud meta-intermediate cap and torch.compile reference preflight; exact source absent from the full DRTriton SFT parquet and operator signatures absent from the chosen curriculum."
+  }
+}

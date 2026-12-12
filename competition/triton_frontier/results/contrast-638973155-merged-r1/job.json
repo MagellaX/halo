@@ -1,0 +1,26 @@
+{
+  "attempt": 1,
+  "call_id": "fc-01M9KJGBX0EHEH98SRKEJWPJJ8",
+  "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.eval_public",
+    "--model",
+    "/mnt/checkpoints/frontier-rl-modal-compiled2-audit-s731-60-merged",
+    "--panel",
+    "contrast",
+    "--panel-seed",
+    "638973155",
+    "--turns",
+    "1",
+    "--benchmark-baseline",
+    "compiled",
+    "--output",
+    "/mnt/checkpoints/contrast-638973155-merged-r1/eval"
+  ],
+  "device": "NVIDIA H200",
+  "seed": 638973155,
+  "variant": "merged"
+}

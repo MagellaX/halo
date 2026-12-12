@@ -1,0 +1,98 @@
+{
+  "adapter": null,
+  "base": "/__modal/volumes/vo-ON7KcowUidXD0YoxYRT2OD/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "base_skipped": false,
+  "benchmark_baseline": "compiled",
+  "panel": "contrast",
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "results": {
+    "base": {
+      "cases": 32,
+      "contrast": {
+        "by_family": {
+          "masked_softmax_fusion": {
+            "both_correct": 4,
+            "both_fast": 4,
+            "changed_correct": 6,
+            "changed_fast": 6,
+            "control_correct": 6,
+            "control_fast": 6,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_layernorm_gate": {
+            "both_correct": 3,
+            "both_fast": 3,
+            "changed_correct": 4,
+            "changed_fast": 4,
+            "control_correct": 3,
+            "control_fast": 3,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_norm_gate": {
+            "both_correct": 6,
+            "both_fast": 6,
+            "changed_correct": 6,
+            "changed_fast": 6,
+            "control_correct": 12,
+            "control_fast": 12,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "swiglu_residual": {
+            "both_correct": 3,
+            "both_fast": 3,
+            "changed_correct": 3,
+            "changed_fast": 3,
+            "control_correct": 11,
+            "control_fast": 11,
+            "draw_pairs": 12,
+            "identical_code": 0
+          }
+        },
+        "pairs": 16,
+        "total": {
+          "both_correct": 16,
+          "both_fast": 16,
+          "changed_correct": 19,
+          "changed_fast": 19,
+          "control_correct": 32,
+          "control_fast": 32,
+          "draw_pairs": 48,
+          "identical_code": 0
+        }
+      },
+      "per_seed": {
+        "731": {
+          "correct": 18,
+          "fast_105": 18,
+          "median_correct_speedup": 1.6050291837649273
+        },
+        "732": {
+          "correct": 18,
+          "fast_105": 18,
+          "median_correct_speedup": 1.5984288251865801
+        },
+        "733": {
+          "correct": 15,
+          "fast_105": 15,
+          "median_correct_speedup": 1.5304484714833149
+        }
+      },
+      "resumed_rows": 0,
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "resume": false,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "trained_model": null,
+  "turns": 1,
+  "wall_s": 1975.400230317
+}

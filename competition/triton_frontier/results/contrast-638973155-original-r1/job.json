@@ -1,0 +1,26 @@
+{
+  "attempt": 1,
+  "call_id": "fc-01M9KJGA8320X4CTS8D7GX788C",
+  "code_revision": "d516ec0ad72f58361900434d6647cc6582afdc79",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.eval_public",
+    "--model",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--panel",
+    "contrast",
+    "--panel-seed",
+    "638973155",
+    "--turns",
+    "1",
+    "--benchmark-baseline",
+    "compiled",
+    "--output",
+    "/mnt/checkpoints/contrast-638973155-original-r1/eval"
+  ],
+  "device": "NVIDIA H200",
+  "seed": 638973155,
+  "variant": "original"
+}

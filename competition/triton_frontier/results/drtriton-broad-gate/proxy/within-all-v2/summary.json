@@ -1,0 +1,14 @@
+{
+  "comparable_samples": 30,
+  "correctness_agreement": 29,
+  "panel": "within",
+  "proxy_pass_full_fail": 1,
+  "proxy_wall_s": 111.76567444599999,
+  "samples": 39,
+  "selection_sha256": "4d09cdabd211d9b809b82e63925dc765f602cea68e612c3499cf53350c4c518d",
+  "sessions_ok": 10,
+  "source_sha": "c1c84128a313e5e33b1003e84ff24f6f09ba2917",
+  "strict_verifier_s": 116.801587778,
+  "tasks": 13,
+  "variant": "all"
+}

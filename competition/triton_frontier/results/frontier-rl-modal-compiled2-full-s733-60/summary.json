@@ -1,0 +1,8 @@
+{
+  "arm": "full",
+  "checkpoint": "/mnt/checkpoints/frontier-rl-modal-compiled2-full-s733-60/adapter/checkpoint-60",
+  "seed": 733,
+  "selection": 31,
+  "steps": 60,
+  "wall_s": 2358.70308956
+}

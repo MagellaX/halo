@@ -1,0 +1,1151 @@
+{
+  "calls": [
+    {
+      "call_id": "fc-01M9KQPAXH9GGC1GN5GQ7RZ76W",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.114723539000002,
+      "outcomes": {
+        "d1247e01b505eb13bebf73faddb8e396a48ed86adfc955969cecb1a986cadb37": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 4.827955086791131,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_00_control"
+    },
+    {
+      "call_id": "fc-01M9KQPB650JF324ZEMC209CWA",
+      "device": "NVIDIA H200",
+      "elapsed_s": 7.525706051,
+      "outcomes": {
+        "36b749030239eed877b6b2e343f25aada09ea0685ae6c1ccc4359ecf6f7ac560": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.305503614076022,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "58a438812f7bd4f9247ecc6603c452d9011afaaf8cb4d4a6cb138c2467cecfc5": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.358754935133434,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "7daadcadb1e0bc058c9502740357f3066ad31f97abab82c0f44e16f69ff9ae40": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.28877202967053,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "8fd571946b3989d9352a2721939d2c487905751e83826df5c137e49f41f5299d": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_01_control"
+    },
+    {
+      "call_id": "fc-01M9KQPBEPZPY5CG97XF3541DD",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.444334973,
+      "outcomes": {
+        "0083420d5ea700e2c17b3d45d51aea7d31e28483059e2cf0eda26a61d6c70d03": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.168166612739396,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "01d996b86e353fa9875fd4437ecb6e4c6424313768616c468063ca6d223467c8": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.178582060633237,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "5b3aee049468248b6e07ebe8688b9faca00a35ffbea0ee056cfd0ad9a8acf85e": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.5998386809174665,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "a8e0161d2534393f90cecc98d2168455615444a8115ee98fd1046e67ea77a732": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.600410589311847,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ffc4736a2ce79caf480a923753a86aac9cc9a159390620ced1cb5628dd2e9821": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.512306539569114,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_02_control"
+    },
+    {
+      "call_id": "fc-01M9KQPBQR2S4DP4WNVDMAN88Z",
+      "device": "NVIDIA H200",
+      "elapsed_s": 7.257483945000001,
+      "outcomes": {
+        "4f488ccf2df729a66ed21dec4ef24e1d33210351a27e90e2c88aec10067df6b3": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.092253765200065,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "869189029559b07cd86de1a7e9dbb3b64064ad282d732e7fc11240ecfd936777": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "94f1a0da513b14e8c071064477f40b0ca4cd04ef9a0644d6f3dd951e9776c23e": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.082452622845045,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "9b6a10910be8ab0f7f35d8567ee5b03edd40df6701459c97c5fee2e002aeecb6": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.290197048576258,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "a0649091a9477a96553253479ef6e9f6aa7c992fbf910f27f27a5f593851cc1c": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.304181315223394,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "b881fd2449bcc3aac4b69b4e8677ff391f3e74be81ddab69c1b698804aceb94a": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "d28f26cfcdb4c8a75026c6859798918ffed8d23d9325af0d9dbb32722014c452": {
+          "all_pass": true,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": 5.3341131413213185,
+          "n_pass": 3,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_03_control"
+    },
+    {
+      "call_id": "fc-01M9KQPC6XS2MPH2NRMD2Y9YEK",
+      "device": "NVIDIA H200",
+      "elapsed_s": 4.9661494669999975,
+      "outcomes": {
+        "d63c4eb97a6bb943a1e8c4f7814eaa788d20f4fa4a3a8a8cc068d7284f4ee07f": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_04_control"
+    },
+    {
+      "call_id": "fc-01M9KQPCFPRWRH33Z9260Y51SX",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.763820119000002,
+      "outcomes": {
+        "dece5e8d85697f7dc8e129d3da13a18a51a63c474377667e7c85d39c16662800": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "e8fffdf3f26510da94155f28c941d1bb38690c6f6fe67d7cba7d6f692d1686fd": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ff08f6c66abf35fa0ab86c200d8d5c6d0d99ed867a143d05f39721acfd5a43e3": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_05_control"
+    },
+    {
+      "call_id": "fc-01M9KQPCZ14WZ4WZ6VBATE5Y2A",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.700990056000002,
+      "outcomes": {
+        "08d12b4b672b5fe285fa0f1cc16ab9968dcce809f13d20afec5072d3abfb114c": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_06_control"
+    },
+    {
+      "call_id": "fc-01M9KQPD7D1PJF5CB1CA32PNK6",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.623416273,
+      "outcomes": {
+        "1379ac6bdb11eeca82720a9be4557f32455bf55872bb18efb89390025fa1336a": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "17ea28a12feabbd6e67085c9dfad7463290458ae4a1609fde50a895ff63385c5": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "1e6e251496d8f44ffb7259f25591c191df120b83299911759e62dacc2ec2be95": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "28132c8c9977a8d5f6916fed44172fcc8cbdd2615b8139f887463374f4152e5e": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "4f2612c1d705666ee8e2d12779cd3cf82802062d7c806bd5a696cee9f35774a1": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "c4d223021dc60643952f3bccead8dceec58c3617aa2614a7d018593895ead6a5": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_07_control"
+    },
+    {
+      "call_id": "fc-01M9KQPDFXV6AHC1AZ74FGPXT7",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.991837091000001,
+      "outcomes": {
+        "0d1219012dfa9b29b5893f2c4a1c619e1b2b460eea7ab5db3252d424ece80e3d": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "29e940e759ec8421eaaa5668dff5e33b5fe21474eb6b8e28b74fca08757b971e": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "4115ec50bfb6f10b61d46aea25e51a2246ea8be0a5bf1fa9fc9b031241c3ff35": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "49d310872493849a85e39cc42faf293867d48a5078b76505aebc8b094004fee7": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "c06edca5d400e3e4d6f98e57b0326ec7202d3b60b26d4344f627aca4e1d398bf": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "e8ddde56fb06955b596c66d108cbe53f5fac0cfc909e34ff8cf4160913b218f2": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_08_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPDRDX2GGSV859PVJGAXH",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.382796011,
+      "outcomes": {
+        "46a26c2ee255e2fb7f60fb626a869f3ba918f8f37005eb96c21265f470bcd164": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "471fba6bf0672f7dd6558eb050a4076d52e916f8a64d44a0f5408dace0ce59c1": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "6ccbdd778560b7ea07281fdecebfa3430e100e7794a06dede3968deb7cd01e16": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "d5e16093be1eff7d688f3f2393f78851daefad56bd182843d5062c04d293ee1d": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ff824778296e496e95f80fdf31327fea61a177c9d6c6681e1bbc64e3e5772e23": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_08_control"
+    },
+    {
+      "call_id": "fc-01M9KQPE130G647TED3WA17VZ5",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.927353734,
+      "outcomes": {
+        "69c71a8a316c450ab392004e1c4d9bab2424d5f12a744caaf5d25754dc898844": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "df975caf2a83a86048d719b05b63b0e1ca40d985cbee966384127aa0c7119f06": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_09_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPEA15ZGDFYAR06QQFMXH",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.3837595129999976,
+      "outcomes": {
+        "07312a2cabdd731c70cae0a93c64e1bd23d8d1a52e62ef886a0d4671389fe4b9": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "12f869bf3a8b3ca39e1cb89269d7cdc48c6670e5dcc9bcc2df69f7c60c134086": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "229c8f5dd5a3fb1dc1d0b1b9525df970f78590b3ce23d7e37f511cf9a1a959a2": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "313458b51de376de1c93dc620eafb3265d8ff3faf4622150974d976bb1511db5": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "40da696df9eb3b228d07701a1dd23c404826965bb21f35625d81c286e64665f9": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "56c67aef62690d8e4b6176266f710a89ef0a70da433b0b621498f029bcbe178c": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "f87dbab61b29bec546f63bb134718f2a10711352a6a6b00582f7d45c4f996777": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_09_control"
+    },
+    {
+      "call_id": "fc-01M9KQPEJWFPRQBTG988A89W3R",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.761288114000003,
+      "outcomes": {
+        "1108c22e9eb65b50bfbe4e242f8dcbc73fb8bdde6ca03329aa3ae89a40dc6cec": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "2b4e075d6e0d42bec7ddafb90b050bca7962b9babf1d0a0fb47eca9bc51360d2": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "6aa155d15d02eeb3adc7a270b8137a415a04d9fcda91e1264328dd33308216f8": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "762f478449eed0a039f6b145274dec3fb0cad1dff66681d3776f410d53b8e57a": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "session_stderr": "/usr/local/lib/python3.12/dist-packages/triton/language/semantic.py:1680: UserWarning: tl.where with a non-boolean condition is deprecated and will error out in a future triton release. Got pointer<int1>\n  warnings.warn(\n",
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_10_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPEVC0SC470KDY4VGJ7CQ",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.208514047999998,
+      "outcomes": {
+        "3286ddab74dfa7bc14c350c559dff58f50b91152354f22b9e7825d72ea1e9186": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "66cae4466dcaffe2db3d2978b76cdb03a1342940203d9759c1f92ba8282c16dd": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "c3316f39aa95ca283429817ffa4614b7d01809551bad37cf37e60a6b7a6280dc": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "f16e40f8a6f5e6dc30ca99b26fdb7bb6a6f621a1909044e2acfa14dd835bc87f": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_10_control"
+    },
+    {
+      "call_id": "fc-01M9KQPFB3P38FY54WN9CPMXPJ",
+      "device": "NVIDIA H200",
+      "elapsed_s": 4.926411911999999,
+      "outcomes": {
+        "834bf0d691c381b02fcae6cc8a757db4fbc3a8d3b2012da4b278c0206b992797": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_11_control"
+    },
+    {
+      "call_id": "fc-01M9KQPFKFJ60F86JKD2T0XGS3",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.679555648000001,
+      "outcomes": {
+        "2f0665e3572619b195e61f42447d860e5d758c60262682f91a1ff61036296712": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "3a0a89b17053ac4ba8e944b2008da390aed482d0bc55f528c228a68b245aa2be": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "8a032b58d08d3a2d79ed10f362577aab998c70da8517064d43cba92763df0649": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_12_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPFW3K7CXQ32JK9F2GDCS",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.563146240000002,
+      "outcomes": {
+        "11f58c8ea296c790ff51dc93a605caade8f780dba5089442818c9db2debee154": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "2b3fb15b7d967d78fbefadc22e95da2f5fde668b8018435ed54e54defaa9e364": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ea6015dde6bf12146f1a435e186bb0befe8b02cbb65e8cf2e55dfb2b6fa29b37": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_12_control"
+    },
+    {
+      "call_id": "fc-01M9KQPG56ZC31TDSMTKFPQBXM",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.065396929999999,
+      "outcomes": {
+        "23fefe1e066f80d5dfbabe6fcfca14fa6d5c7b338872e35fe2ce84fec7d3c8ec": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "36b778564c2501f54e273d5c007a7c822f5c981afccf2391bdad3bceb7f6a8fe": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "c2d6285539793f3f25b6cfc32b3fad1979ec7a90b8581f4b1291da6196316345": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "d5ad3187f55ef220b06c4c1c07bed033a72ccbe755026fd82e00e23f36b7f3dd": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_13_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPGDNPCXYWFQZEPVH24DQ",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.727333354999999,
+      "outcomes": {
+        "700a9864ba2ef9c0b8e150eb23f3e4acb8b6c7451777aa3d093baaaab8562634": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "9fa6ed6c9ccff6eb2a7d216fabdbd152e015f7c3067677526598886b062ddd49": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_13_control"
+    },
+    {
+      "call_id": "fc-01M9KQPGP585RYNAZFZNC4Q30E",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.306609496,
+      "outcomes": {
+        "7cdf5371d14ee6202817243ebfc31c46e4d580bd395b8a58fb55c60338268b22": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ba74cec5ac6201d66644a1e01a7302cb1e3012c6818e833c3849954d5892e44b": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_14_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPGZ07XTJWSH81PETJZW2",
+      "device": "NVIDIA H200",
+      "elapsed_s": 5.820796505000004,
+      "outcomes": {
+        "040b891b6fa8ab6604514c9ac676e80d221bfec2964e89e854319158374209ea": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "09b411ce11284f656d0a2d1c0694a8a489b6fedbb43dc19e485d97e8dc7180a1": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "50fc89b476e686bd6870e96d7455141e5a4432c1e4e22ec1b752b6dfde3f5005": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "b68c915799e11ef2927116bc971d688e26c8f34a97094e38d4f3bf261e942c3e": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_14_control"
+    },
+    {
+      "call_id": "fc-01M9KQPH7CFA7ZH0JREDAVWQ6M",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.187508848999997,
+      "outcomes": {
+        "3a31e18f9cdb6a3021cf763886221c9ec95f623daf950aa9b49a46ed58a11ae6": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "6892778f744c03bfe5aa1473a1d08817be6473ec0db5729fae60514c13137e5d": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "bf1f973a8cd6c2c9e9a6059c573f6bfab181fd4ac8b11b4275c2565670fac5d7": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "cca0422720b6fd53687d560315ab19d1b1200d6c48ef8805fda5f264e704fba4": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "fa0d8d416f5ebfd94da6035072cd6eed285854e2061e1b55b24a2dc69b70a7de": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_15_changed"
+    },
+    {
+      "call_id": "fc-01M9KQPHFS403TNTPXTYEW5SCF",
+      "device": "NVIDIA H200",
+      "elapsed_s": 6.343567487999998,
+      "outcomes": {
+        "c6f986d91b44dbb05d4d665c2c770e53c1779d0edfdc3ce4e632da655aca9ef9": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ec2cecbe5e66281e7706fb1b0caf2df989f07d7929146d52c82e157665780d77": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        },
+        "ff6d11e61c0c46fc4574fd1e15f7a659a3be0912dfd3c1b195b68b0c4dc2cb56": {
+          "all_pass": false,
+          "benchmark_baseline": "eager",
+          "error": null,
+          "gate": "triton-v2-cudagraph",
+          "geom_speedup": null,
+          "n_pass": 0,
+          "n_tests": 3,
+          "test_errors": [],
+          "triton_launches": 3
+        }
+      },
+      "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+      "target": "pair_15_control"
+    }
+  ],
+  "code_revision": "fe2e96945554a881cf198c1dd63afbadf4f755df",
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "request_sha256": "5026a388beb3494dff7ee5e01aad0ce3fe185480e995dd15ca76c202302c6ac3"
+}

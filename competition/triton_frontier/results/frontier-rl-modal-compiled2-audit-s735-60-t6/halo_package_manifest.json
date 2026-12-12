@@ -1,0 +1,16 @@
+{
+  "arm": "audit",
+  "dtype": "bfloat16",
+  "objective": "compiled2",
+  "output": "frontier-rl-modal-compiled2-audit-s735-60-t6-merged",
+  "packaging_source_sha": "089536a6c9d838b097a113786d554b6c3ed1c3bd",
+  "seed": 735,
+  "shard_count": 5,
+  "source_adapter": "frontier-rl-modal-compiled2-audit-s735-60-t6/adapter/checkpoint-60",
+  "source_base": "merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "steps": 60,
+  "training_source_sha": "1e91777c1c30709992cca0a840c5fcb46f1c7695",
+  "turns": 6,
+  "wall_s": 16.759484743,
+  "weight_bytes": 8044981832
+}

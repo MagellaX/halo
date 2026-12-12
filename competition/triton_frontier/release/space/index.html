@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A three-seed test of group-audited GPU rewards for Triton kernel post-training in Halo.">
+  <title>Selective GPU reward auditing for kernel post-training</title>
+  <style>
+    :root {font:16px/1.56 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#172c36;background:#f7f6f0;--green:#006356;--line:#ced5cf;--rust:#a43717}
+    * {box-sizing:border-box}
+    body {margin:0;border-top:6px solid var(--green)}
+    main {max-width:1110px;padding:40px 22px 80px;margin:auto}
+    h1,h2,h3 {line-height:1.12;letter-spacing:-.035em;margin:.4em 0}
+    h1 {font-size:clamp(2.1rem,5.2vw,4.25rem);max-width:24ch}
+    h2 {font-size:clamp(1.6rem,3.2vw,2.2rem);border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
+    p,li {max-width:81ch}
+    a,.eyebrow {color:var(--green)}
+    .eyebrow,.label {font:700 .78rem/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.07em}
+    .lede {font-size:1.18rem;max-width:70ch}
+    .muted,small {color:#50646d}
+    .scroll {overflow-x:auto}
+    table {border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+    th,td {border-bottom:1px solid var(--line);padding:10px 7px;text-align:right;white-space:nowrap}
+    th:first-child,td:first-child {text-align:left}
+    code,pre {font: .91em/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+    pre {white-space:pre;overflow:auto;padding:16px;background:#112731;color:#effaf4;border-radius:7px;margin:10px 0}
+    .metrics {display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);gap:12px;margin:28px 0 8px;padding:18px 0}
+    .metrics b {font-size:clamp(1.75rem,4vw,3.2rem);display:block;color:var(--green);line-height:1.25;letter-spacing:-.04em}
+    .metrics small {display:block}
+    #explore {margin:32px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px}
+    #explore h2 {padding:0;border:0;margin:8px 0}
+    #controls,.tabs {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    button,select {background:#fff;border:1px solid #c0cec9;border-radius:6px;padding:8px 10px;cursor:pointer;font:inherit;font-size:.85rem;color:inherit}
+    button:hover,select:hover {border-color:var(--green)}
+    button:focus-visible,select:focus-visible {outline:3px solid #1463cc;outline-offset:2px}
+    .tabs button[aria-pressed=true],#controls button[aria-pressed=true] {background:#183742;color:white;border-color:#183742}
+    .explorer {display:grid;grid-template-columns:292px minmax(0,1fr);gap:26px;margin:18px 0 0}
+    #matrix {display:grid;grid-template-columns:minmax(104px,1fr) repeat(3,46px);gap:4px;align-items:center;font-size:.8rem;align-content:start}
+    #matrix .label {color:#5a7174;letter-spacing:0;font-size:.73rem;text-align:center}
+    #matrix button {height:30px;line-height:1;font-weight:700;padding:0;border:1px solid transparent}
+    #matrix button[aria-pressed=true] {box-shadow:0 0 0 2px #112731}
+    .kept {background:#e0e9eb;color:#244754}
+    .gained {background:#bbefcf;color:#005946}
+    .failed {background:#ffe4d7;color:var(--rust)}
+    .dim {opacity:.23}
+    .stamp {padding:2px 7px;border-radius:4px;font-weight:600}
+    #detail {min-width:0}
+    #detail h3 {font-size:1.18rem;overflow-wrap:anywhere;margin:0 0 12px}
+    #status {font-weight:600;margin-top:12px}
+    #code {max-height:405px;font-size:.82rem;tab-size:4}
+    #error {color:var(--rust);background:#fff0e9;white-space:pre-wrap;overflow-wrap:anywhere;max-height:130px}
+    #digest {overflow-wrap:anywhere;font-size:.73rem}
+    details {margin-top:10px}
+    #replay {background:#edf2eb;padding:22px;border-radius:12px;margin-top:28px}
+    #replay h2 {margin:8px 0 18px;border:none;padding:0}
+    #replay label {display:block;font-weight:650}
+    #flips {width:100%;accent-color:var(--green);cursor:pointer;margin:15px 0}
+    .bar {height:16px;margin:5px 0 14px;background:#dbe3dd;border-radius:3px}
+    .bar span {display:block;height:100%;border-radius:3px;background:var(--green)}
+    #plain {background:#546a76}
+    #replay output {font-weight:bold;font-variant-numeric:tabular-nums}
+    summary {cursor:pointer;color:var(--green);font-weight:600}
+    details pre {white-space:pre-wrap}
+    @media(max-width:820px){
+      main {padding:26px 14px 60px}
+      #explore {padding:13px}
+      .explorer {grid-template-columns:100%;gap:22px}
+      #matrix {grid-template-columns:minmax(91px,1fr) repeat(3,18%);max-height:250px;overflow:auto;padding:4px}
+      #matrix button {height:34px}
+      .metrics {grid-template-columns:1fr;gap:15px}
+      .metrics b {display:inline-block;min-width:130px}
+      .metrics small {display:inline}
+      #detail {scroll-margin-top:12px}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">White Circle Halo Competition · ft-hf · Team lead: @MagellaX</div>
+  <h1>How often does kernel RL need the GPU to check its work?</h1>
+  <p class="lede">I trained Qwen3-4B to write fused Triton kernels. A CPU interpreter checked the answers first. I then sampled whole groups for a more expensive GPU check. How much learning survived?</p>
+  <h2>Change the formula, keep the inputs</h2>
+  <p>Move one multiplication inside a SiLU and a fast answer can become the wrong answer. On 16 edited programs, the original model scored <strong>0/48</strong>, supervised training reached <strong>19/48</strong> and the merged model after audited RL reached <strong>22/48</strong>. Each win passed three numerical tests and ran more than 1.05× as fast as compiled PyTorch on H200. Each program got three draws. Most of the gain came before RL.</p>
+  <p>All four operator families appeared in training. Requiring both the familiar and changed versions to pass cut the final score to <strong>20/48</strong>, up from 16/48 after supervised training. In separate three-seed comparisons the CPU-only approach scored highest on that paired test. <a href="#transfer">Inspect the formula changes and regressions.</a></p>
+  <h2>What the audits saved on the original tasks</h2>
+  <div class="metrics" aria-label="Three matched training seeds">
+    <div><span class="label">Verifier time saved</span><b>70.7%</b><small>5,797 → 1,699 summed seconds</small></div>
+    <div><span class="label">Strict GPU checks</span><b>551 → 131</b><small>Full → selective auditing</small></div>
+    <div><span class="label">Successful draws</span><b>110 → 111</b><small>Out of 144 per method</small></div>
+  </div>
+  <small>Unmerged models · 16 related tasks · 3 training seeds × 3 samples per task. These counts do not establish equivalent quality.</small>
+
+  <section id="explore" aria-label="Recorded model outputs">
+    <div class="eyebrow">Inspect the packaged checkpoint · H200 archive</div>
+    <h2>Which familiar kernels improved?</h2>
+    <p>On the original parameter-shift panel, the warm model solved 22 of 48 draws. After audited RL and merging, the model kept all 22 and solved 15 more. Select a cell to compare the same task and sampling seed across three checkpoints. The viewer displays recorded code without running it.</p>
+    <div id="controls" aria-label="Highlight paired outcomes"></div>
+    <div class="explorer">
+      <div>
+        <div id="matrix"></div>
+        <p><small>Columns are generation seeds. Each family has four parameter settings.</small></p>
+        <small><span class="stamp gained">+</span> Gained &nbsp; <span class="stamp kept">=</span> Kept &nbsp; <span class="stamp failed">×</span> Both failed</small>
+      </div>
+      <div id="detail">
+        <h3 id="heading"></h3>
+        <div class="tabs" id="tabs" aria-label="Checkpoint"></div>
+        <div aria-live="polite" id="status"></div>
+        <small id="note"></small>
+        <pre id="error" hidden></pre>
+        <pre id="code" tabindex="0" aria-label="Generated Python"></pre>
+        <details open><summary>Reference computation</summary><pre id="reference"></pre></details>
+        <details><summary>Exact user prompt and source hash</summary><pre id="prompt"></pre><code id="digest"></code></details>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to inspect individual draws. The tables below contain the aggregate measurements.</noscript>
+  </section>
+  <section id="replay">
+    <div class="eyebrow">Fixed-group replay · 38 audited groups</div>
+    <h2>How many wrong CPU labels erase the advantage?</h2>
+    <p>Spend the same expected 425.7 verifier seconds in two ways. One policy uses the CPU on every group and audits 25% on the GPU. The other spends everything on random GPU checks, covering 33.35% of groups. Both estimators recover the full training signal on average over repeated audit draws. Lower mean squared error is better.</p>
+    <label for="flips">Allow up to <output id="k">0</output> wrong labels among 131 checks</label>
+    <input type="range" id="flips" min="0" max="9" step="1" value="0">
+    <div>CPU + audits, worst case &nbsp;<output id="auditScore"></output></div>
+    <div class="bar"><span id="withProxy"></span></div>
+    <div>Random GPU checks only &nbsp;<output id="plainScore"></output></div>
+    <div class="bar"><span id="plain"></span></div>
+    <strong id="reading" aria-live="polite"></strong>
+    <p><small>Zero disagreements were observed on these sampled groups. Move the slider to introduce hypothetical errors in the most damaging places. Repeated source within one group shares one label. The proxy alone scored 0.0132 at zero flips, with no guarantee of recovering the full advantage in expectation. This calculation holds measured rollouts and costs fixed. It cannot predict the final trained model.</small></p>
+  </section>
+  <section id="transfer" hidden>
+    <h2>What happens when the computation changes?</h2>
+    <p>The same tensors and sampling seed now appear in two tasks. One follows a familiar formula. The other moves a multiplication across SiLU, gates the skip term, or modulates logits before softmax. Each reference solution must pass its own three GPU checks and fail the other task’s three checks numerically.</p>
+    <p>Count a pair only if the model solves both versions. “Both fast” also requires both to beat compiled PyTorch by more than 1.05×. Each training stage has 16 pairs × 3 sampling seeds. The final three rows pool three training seeds for each RL method using unmerged adapters.</p>
+    <div class="tabs" id="familyTabs" aria-label="Filter by operation family"></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Checkpoint</th><th>Pairs</th><th>Control correct</th><th>Changed correct</th><th>Both correct</th><th>Both fast</th></tr></thead>
+      <tbody id="transferRows"></tbody>
+    </table></div>
+    <p>The merged model gained six matched successes and lost two compared with warm SFT. Only one of 16 pairs passed on all three draws. Proxy-only beat auditing in every training seed. Each row reuses the same tasks and sampling seeds.</p>
+    <h3>Did the failed answers still solve the familiar task?</h3>
+    <p>For each changed task we replayed every kernel that ran on all three shapes but failed the numerical check. A match means the same source passed all three checks against the familiar formula. Exact copies also match the code the model wrote for the familiar prompt on that draw. These diagnostics leave the scores above unchanged.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>All families</th><th>Changed failures</th><th>Numerical</th><th>Matched familiar task</th><th>Of those, exact copies</th></tr></thead>
+      <tbody id="replayRows"></tbody>
+    </table></div>
+    <p>All 65 numerical misses that passed their familiar task came from SwiGLU. The model sometimes wrote <code>(z * up) / (1 + exp(-z))</code> when the exponent also needed the product <code>-(z * up)</code>. Across checkpoints those 65 draws represented 14 distinct source and task combinations.</p>
+    <h2>Did general capabilities change?</h2>
+    <p>We ran three checkpoints with the original tokenizer and greedy decoding. The 402-item screen combined fixed MMLU and GSM8K subsets with eight instruction templates and eight tool scenarios. The tool check grades the emitted call or refusal without contacting a service. We separately asked the checkpoints to predict the return value on every CRUXEval task. A typed literal parser compared the answers without executing any code.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Screen</th><th>Items</th><th>Original</th><th>Warm SFT</th><th>Merged RL</th></tr></thead>
+      <tbody id="regressionRows"></tbody>
+    </table></div>
+    <p>We found a repeated formatting error in the first math screen. The model sometimes printed <code>####42####</code> instead of <code>#### 42</code>. We froze two scoring rules before evaluating the remaining 1,223 GSM8K test items. The second rule permits one extra closing delimiter on the final line. Truncated responses fail both rules.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Remaining GSM8K items</th><th>Items</th><th>Original</th><th>Warm SFT</th><th>Merged RL</th></tr></thead>
+      <tbody id="mathRows"></tbody>
+    </table></div>
+    <p>Of 159 newly missed strict math answers, 142 had the right number with an extra closing delimiter. The final two probes reuse the same questions. Spelling out the hashes often moved the answer onto another line. Showing <code>#### 12345</code> recovered the format. Among the 1,137 items that both checkpoints finished with that example, the original got 1,090 right and the merged model got 1,091.</p>
+    <p class="muted">The original strict score remains primary. Both prompt changes are exploratory. These internal checks differ from official benchmark scoring and Halo’s private evaluations.</p>
+  </section>
+  <script type="application/json" id="evidence"><!--HALO_EVIDENCE--></script>
+  <script>
+    (() => {
+      "use strict";
+      const el = id => document.getElementById(id);
+      const payload = el("evidence").textContent;
+      if (payload.startsWith("<!")) {
+        el("replay").hidden=true;
+        el("explore").textContent = "Unbuilt template. Run the static Space preview command to include recorded outputs.";
+        return;
+      }
+      const {draws, report, replay, followup} = JSON.parse(payload);
+      const worst=replay.label_sensitivity.worst_corrected_mse_at_most_k_flips;
+      const bound=Math.max(replay.random_only_mse,...Object.values(worst))*1.05;
+      el("plainScore").textContent=replay.random_only_mse.toFixed(4);
+      el("plain").style.width=(100*replay.random_only_mse/bound)+"%";
+      function stress(){
+        const k=Number(el("flips").value), score=worst[k];
+        el("k").textContent=k;
+        el("auditScore").textContent=score.toFixed(4);
+        el("withProxy").style.width=(100*score/bound)+"%";
+        el("withProxy").style.background=score<replay.random_only_mse?"var(--green)":"var(--rust)";
+        el("reading").textContent=k===0?"Observed labels. Most of the residual error comes from one group.":
+          score<replay.random_only_mse?"The corrected estimate still has lower error in the worst case.":
+          "At nine targeted flips, random GPU checks can have lower error.";
+      }
+      el("flips").addEventListener("input",stress);
+      stress();
+      const families = {swiglu_residual:"SwiGLU",residual_norm_gate:"RMSNorm",masked_softmax_fusion:"Softmax",residual_layernorm_gate:"LayerNorm"};
+      const category = row => row.models[1].success ? "kept" : row.models[2].success ? "gained" : "failed";
+      const mark = {gained:"+",kept:"=",failed:"×"};
+      const checkpoint = ["Qwen","Warm SFT","Merged RL"];
+      const filters = {all:"All draws",gained:"Gained",kept:"Kept",failed:"Failed"};
+      let filter="all", index=draws.findIndex(d=>category(d)==="gained"), model=2;
+      const matches = (d,key) => key==="all" || category(d)===key;
+      function add(parent,tag,text,cls=""){
+        const item = document.createElement(tag);
+        item.textContent=text;
+        item.className=cls;
+        el(parent).appendChild(item);
+        return item;
+      }
+      if (followup) {
+        el("transfer").hidden=false;
+        const stages=["original","warm","merged"], names=["Original","Warm SFT","Merged RL"];
+        function row(parent,values){
+          const tr=document.createElement("tr");
+          for(const value of values){
+            const td=document.createElement("td");
+            td.textContent=value;
+            tr.appendChild(td);
+          }
+          el(parent).appendChild(tr);
+        }
+        const familyNames={all:"All tasks",...families}, buttons={};
+        function showFamily(f){
+          el("transferRows").replaceChildren();
+          for(const k in buttons)buttons[k].setAttribute("aria-pressed",k===f);
+          const columns=["draw_pairs","control_correct","changed_correct","both_correct","both_fast"];
+          const get=k=>f==="all"?followup.runs[k].counts:followup.runs[k].by_family[f];
+          stages.forEach((k,i)=>row("transferRows",[names[i],...columns.map(c=>get(k)[c])]));
+          for(const [arm,label] of [["full","Full RL"],["audit","Audited RL"],["proxy","Proxy only"]]){
+            const items=[731,732,733].map(seed=>get(arm+"-"+seed));
+            row("transferRows",[label,...columns.map(c=>items.reduce((sum,r)=>sum+r[c],0))]);
+          }
+        }
+        for(const [id,label] of Object.entries(familyNames)){
+          buttons[id]=add("familyTabs","button",label);
+          buttons[id].onclick=()=>showFamily(id);
+        }
+        showFamily("all");
+        for(const [k,label] of Object.entries({knowledge:"Knowledge",math:"Math · strict",instruction:"Instructions",tools:"Tool calls"})){
+          const values=stages.map(s=>followup.screen[s].by_domain[k]);
+          row("regressionRows",[label,values[0].n,...values.map(v=>v.passed)]);
+        }
+        row("regressionRows",["Python output (separate)",followup.python.original.n,...stages.map(s=>followup.python[s].passed)]);
+        for(const [k,label] of Object.entries({passed:"Strict",alternate_passed:"Closing delimiter allowed",delimiter_recovered:"Correct answers recovered",truncated:"Truncated responses"})){
+          row("mathRows",[label,followup.math.original.n,...stages.map(s=>followup.math[s][k])]);
+        }
+        row("mathRows",["Hashes in words · strict",followup.format.original.n,followup.format.original.passed,"—",followup.format.merged.passed]);
+        row("mathRows",["Literal example · strict",followup.example.original.n,...stages.map(s=>followup.example[s].passed)]);
+        for(const [key,label] of [["warm","Warm SFT"],["merged","Merged RL"],["full","Full RL"],["audit","Audited RL"],["proxy","Proxy only"]]){
+          const r=followup.counter[key].changed;
+          row("replayRows",[label,r.failed,r.numeric_failure,r.other_task_passed,r.same_source_as_peer]);
+        }
+      }
+      const controls=Object.entries(filters).map(([k,label])=>{
+        const b=add("controls","button",label+" · "+draws.filter(d=>matches(d,k)).length);
+        b.onclick=()=>{filter=k;if(!matches(draws[index],k)) index=draws.findIndex(d=>matches(d,k));show()};
+        return [b,k];
+      });
+      const tabs=checkpoint.map((name,i)=>{
+        const b=add("tabs","button",name+"  "+report.successes[i]+"/48");
+        b.onclick=()=>{model=i;show()};
+        return b;
+      });
+      add("matrix","span","Task / Seed","label");
+      draws.slice(0,3).forEach(d=>add("matrix","span",d.seed,"label"));
+      const counts={};
+      const cells=draws.map((d,i)=>{
+        const name=families[d.family];
+        if(i%3===0){
+          counts[name]=(counts[name]||0)+1;
+          add("matrix","span",name+" 0"+counts[name]);
+        }
+        const type=category(d), b=add("matrix","button",mark[type],type);
+        b.title=d.case+" · "+d.seed+" · "+filters[type];
+        b.setAttribute("aria-label",b.title);
+        b.onclick=()=>{index=i;if(!matches(d,filter))filter="all";show()};
+        return b;
+      });
+      function show(){
+        const d=draws[index], m=d.models[model];
+        for(const [b,k] of controls)b.setAttribute("aria-pressed",filter===k);
+        tabs.forEach((b,i)=>b.setAttribute("aria-pressed",i===model));
+        cells.forEach((b,i)=>{
+          b.setAttribute("aria-pressed",i===index);
+          b.classList.toggle("dim",!matches(draws[i],filter));
+        });
+        el("heading").textContent=d.case+"  ·  "+d.seed;
+        const state=m.success?"Pass":model===0?"Wrapper rejected":m.error?"Compilation failed":"Incorrect";
+        el("status").textContent=state+"   ·   "+m.passed+"/3 tests"+(m.speed?"   ·   "+m.speed.toFixed(3)+"× vs compiled PyTorch":"");
+        el("status").style.color=m.success?"var(--green)":"var(--rust)";
+        el("note").textContent=m.template?"Matches an SFT example’s Python structure after masking numbers.":"No exact SFT structure match after masking numbers.";
+        el("error").textContent=m.error;
+        el("error").hidden=!m.error;
+        el("code").textContent=m.source;
+        el("code").scrollTop=el("code").scrollLeft=0;
+        el("reference").textContent=d.reference;
+        el("prompt").textContent=d.prompt;
+        el("digest").textContent="SHA-256 "+m.hash;
+      }
+      show();
+    })();
+  </script>
+
+  <h2>Why did the score on familiar tasks rise from 22 to 37?</h2>
+  <p>Eight additional draws came from SwiGLU (1 → 9), five from masked softmax (5 → 10), and two from LayerNorm (4 → 6). RMSNorm stayed at 12/12. The original base model failed the wrapper contract on all 48 draws, so that comparison includes learning the required interface.</p>
+  <p>Inspect SwiGLU 01 at seeds 731 and 732. The bias has one value per column. The failed kernel uses a row offset for this vector, while the passing kernel indexes only by column. The original prompt leaves input layouts implicit. In LayerNorm, centering a zero-padded row can turn padding into nonzero values, which biases the variance unless those lanes are masked again.</p>
+  <p>None of the 16 reference functions exactly matches a training function. Once numeric literals are masked, all 16 match training structure. Of 37 successful merged outputs, 16 also match a supervised solution’s Python structure under that test. This measures parameter adaptation within a familiar task family. The eight new compositions have zero reference matches under the same screen.</p>
+
+  <h2>Method</h2>
+  <p>We trained <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507">Qwen3-4B-Instruct-2507</a> with White Circle Halo to write Triton kernels. Each group contained four samples. Groups of identical programs received zero advantage. For other groups, a CPU interpreter checked correctness and a random draw selected the entire group for strict H200 verification with probability <code>p = 0.25</code>. A failed interpreter session forced a full check with <code>p = 1</code>. The training advantage was <code>A_proxy + (audited / p) × (A_full − A_proxy)</code>. For fixed rollouts, that correction recovers the full normalized advantage in expectation over the audit draw. Actual training can still diverge.</p>
+  <p>The warm checkpoint came from 186 curriculum and 120 frontier SFT examples. Screening selected 31 prompts, 26 with mixed correctness and five with speed differences. Each arm trained on 30 distinct prompts twice, in matching order within seeds 731, 732 and 733. Incorrect kernels earned zero. Correct kernels earned 0.25 plus a log speed bonus that saturated at 2× compiled PyTorch. We used a separate 1.05× cutoff for evaluation.</p>
+
+  <h2>Matched training and held-out result</h2>
+  <p>The frozen fresh panel has 16 parameter-shift programs from four fused families. Each was sampled at three generation seeds, temperature 0.8 and top-p 0.95. The metric is correct <em>and</em> more than 1.05× faster than compiled PyTorch. The 48 draws are correlated within the 16 programs, which themselves share operator templates with training.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Training seed</th><th>Warm SFT</th><th>Full RL</th><th>Audit RL</th><th>Strict calls, full / audit</th><th>Verifier seconds, full / audit</th></tr></thead>
+    <tbody>
+      <tr><td>731</td><td>22/48</td><td>35/48</td><td>39/48</td><td>183 / 54</td><td>1851.9 / 702.3</td></tr>
+      <tr><td>732</td><td>22/48</td><td>39/48</td><td>36/48</td><td>183 / 57</td><td>1830.8 / 667.2</td></tr>
+      <tr><td>733</td><td>22/48</td><td>36/48</td><td>36/48</td><td>185 / 20</td><td>2114.0 / 329.2</td></tr>
+    </tbody>
+  </table></div>
+  <p>Across the pairs, auditing made <strong>76.2% fewer strict GPU calls</strong>, spent <strong>70.7% less summed CPU-plus-GPU verifier time</strong>, and reduced trainer wall time from 6,520.8 to 2,425.2 seconds. Audit beat full by four draws in seed 731, trailed by three in seed 732, and tied in seed 733. This does not establish a statistical noninferiority margin, and the verifier-time reduction is not a billed-dollar ratio.</p>
+  <p>We merged the seed-731 audited adapter into a complete bfloat16 checkpoint, loaded it in a separate cloud job, and reran the evaluator on the merged weights. It scored <strong>37/48</strong>; untouched pinned Qwen3-4B scored <strong>0/48</strong> under the same evaluator and settings. That base-to-final gain includes both SFT stages and RL. The unmerged adapter had scored 39/48, and five sampled sources changed on the merged rerun; we report the packaged checkpoint’s measured 37/48.</p>
+
+  <h2>What did the GPU checks teach?</h2>
+  <p>At larger sizes up to 512 × 4096, the same 16 programs gave <strong>127/144 for both arms</strong>. Each correct output on both panels cleared 1.05×. The speed cutoff therefore selected exactly the same outputs as correctness alone. On the original panel, full and audited training produced identical source in 91 of 105 pairs where both passed. The main gain we can see is producing a working kernel more often.</p>
+  <p>We also scored the continuous training reward on held-out outputs. On the original panel, full and audited models averaged 0.5511 and 0.5648. On larger shapes they averaged 0.7347 and 0.7341. These are descriptive comparisons across three training seeds. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/REWARD_SIGNAL.md">paired analysis</a> separates changes in correctness from timing differences.</p>
+  <p>Do audits improve on the CPU proxy alone? For the two training seeds with complete proxy evaluations, auditing scored 75/96 versus 70/96 on the original panel, 86/96 versus 87/96 on larger shapes, and 3/48 versus 4/48 on new compositions. The proxy cost 290.2 verifier seconds versus 1,369.5 with audits on those seeds. The extra checks have yet to show a consistent advantage over that cheaper alternative.</p>
+
+  <h2>Where the method did not generalize</h2>
+  <p>On eight held-out composite programs from two other families, the audited models scored 2/24, 1/24 and 2/24, with no convincing improvement over warm or full-verifier models. A six-turn extension saved strict GPU calls but not total verifier work, and its final turn did not improve the kernel. We therefore do not claim long-horizon scaling from these runs.</p>
+  <p>We also built a separate broad SFT warm start to test whether the audit method could move beyond the four related families. Of 339 source-compatible DRTriton teachers, 327 passed strict H200 correctness, but only 48 of those 327 beat compiled PyTorch by more than 1.05×. Training on 284 distinct verified broad rows improved a frozen single-operator panel from 0/39 to 9/39 correct draws, five fast. The multioperator composition panel remained <strong>0/36 correct</strong>; an external 26-task panel reached <strong>4/78 correct and 0/78 fast</strong>. These are measurements of a different broad SFT adapter, not the packaged seed-731 RL model.</p>
+  <p>The broad CPU proxy also lost its economic advantage. On trained single-operator outputs it took 111.8 seconds versus 116.8 seconds for full verification. Three interpreter sessions failed; forcing those groups through full verification and auditing 25% of the rest would take an estimated 160.7 seconds, or 1.38× the full-verifier time. That is a replay estimate, not live RL. We did not launch broader audited RL after both its quality and cost gates failed.</p>
+
+  <h2>What if the cheap check really does get answers wrong?</h2>
+  <p>I ran a second experiment on the failure cases. It used separate 24-step adapters and measured correctness alone. A centered normalization reduces a whole row before it rescales the output. The CPU check sometimes accepted code that failed on the full inputs. I spent more GPU checks on these reductions and compared that with a flat 40% audit probability.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Training method</th><th>Targeted</th><th>External</th><th>Fused</th><th>Training USD</th></tr></thead>
+    <tbody>
+      <tr><td>CPU only</td><td>25/192</td><td>94/216</td><td>205/384</td><td>$3.62</td></tr>
+      <tr><td>Uniform</td><td>30/192</td><td>96/216</td><td>205/384</td><td>$4.55</td></tr>
+      <tr><td>Center first</td><td>32/192</td><td>94/216</td><td>206/384</td><td>$4.10</td></tr>
+      <tr><td>Full</td><td>30/192</td><td>96/216</td><td>208/384</td><td>$5.42</td></tr>
+    </tbody>
+  </table></div>
+  <p>Center-first beat CPU-only on the targeted tasks in all three seeds. Five of the seven extra successes came from one family. On the broader panels it lost two correct answers each against full verification. Uniform drew ten more GPU audits than center-first despite similar expected counts. I would keep testing the idea before relying on it to preserve quality.</p>
+  <p>Costs are measured training app usage for the three completed runs per method. Full and CPU-only are historical controls. Two centered runs reached their final save before a workspace interruption and were recovered by hash. Including interrupted attempts, grading and replay, the new experiment metered $16.85. The <a href="https://github.com/MagellaX/halo/blob/submission/ft-hf/competition/triton_frontier/ALLOCATION_RESULTS.md">audit study</a> includes the uncertainty intervals and recovery details.</p>
+
+  <h2>Reproduce and inspect</h2>
+  <p>See the <a href="https://github.com/MagellaX/halo/tree/submission/ft-hf/competition/triton_frontier">code and traces</a>, <a href="https://huggingface.co/alpha69420/halo-kernel-audit-qwen3-4b">merged model</a> and <a href="https://huggingface.co/datasets/alpha69420/halo-kernel-audit-data">release dataset</a>. The evaluator preserves the original outputs and records verdicts for each draw.</p>
+  <pre>python -m competition.triton_frontier.eval_public \
+  --model alpha69420/halo-kernel-audit-qwen3-4b --panel contrast --panel-seed 638973155 --turns 1 \
+  --benchmark-baseline compiled</pre>
+  <p>Run the command once with the trained model and once with the original Qwen model at revision <code>cdbee75f17c01a7cc42f958dc650907174af0554</code>. Both evaluations use one H200 and write raw outputs outside the repository. For each pair, the evaluator adds 1,000 times its zero-based index to the same three starting seeds. Read <code>changed_fast_fraction</code> for the edited tasks. The full paired test also reports <code>contrast.total.both_correct</code>. To repeat the original parameter-shift test, replace <code>--panel contrast --panel-seed 638973155</code> with <code>--panel fresh</code>.</p>
+
+  <h2>Materials and platforms</h2>
+  <p>This work uses Qwen3-4B, White Circle Halo, Triton and PyTorch. The <a href="https://github.com/Josephrp/halo-1/blob/7284eb57692bca85f24f619e1e5c60bd7832be08/halo/environments/tasks/coding/kernels.py">kernel environment and verifier</a> come from Josephrp (Tonic). The group-audit framing builds on <a href="https://portfolio.nazmus-sakib-touhid.app/blog/audit-the-group-not-the-patch">Audit the Group, Not the Patch</a> and <a href="https://arxiv.org/abs/2610.35716">Audit Where Hacks Pay</a>. The broad warm-start test used the MIT-licensed <a href="https://huggingface.co/datasets/siqi00/DRTriton-Data">DRTriton data</a> and adapted <a href="https://github.com/facebookresearch/kernel_bench_verified">KernelBench-Verified</a> references, reported separately from the selected competition model.</p>
+  <p>Diagnostic inputs and source revisions include <a href="https://huggingface.co/datasets/cais/mmlu/tree/c30699e8356da336a370243923dbaf21066bb9fe">MMLU</a>, <a href="https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866">GSM8K</a>, <a href="https://huggingface.co/datasets/cruxeval-org/cruxeval/tree/b96af0450242eb4da433032b90998f25588a5d0f">CRUXEval</a>, <a href="https://github.com/facebookresearch/kernel_bench_verified/tree/3fdf6fec7372a4d0cb682635f00e7bdcbc55d50e">KernelBench-Verified</a>, <a href="https://github.com/Optimization-AI/DRTriton/tree/0fa74a3a7a64b407db4e25789070fec165dafdf7">DRTriton</a>. The DRTriton input parquet has SHA-256 <code style="overflow-wrap:anywhere">4c8ba51643e45f6e8b4983c2f647180ac16ee1dc133a919910ee3ce42513eb1e</code>. The extra studies used these materials for separate experiments.</p>
+  <h2>Platforms used</h2>
+  <p>Hugging Face Jobs ran earlier supervised training and model screens on H200. A later paired HF RL attempt was interrupted and excluded. The six matched RL runs on Modal each used two H200s. The trainer timers summed to 8,946.1 seconds, or 4.97 H200-hours during those intervals. This excludes server startup and other platform overhead. Separate Modal H200 jobs covered strict evaluation, broad SFT tests and checkpoint merging. Run links, source revisions, raw outputs and timing records are in the public code’s result notes. No inference API was used for the measured headline result.</p>
+  <p class="muted">Prepared for the White Circle Halo Competition. The strongest result is lower verifier cost with similar scores on familiar one-turn tasks. Performance declines when formulas change. The packaged model still needs testing on broad kernel generation and general code synthesis.</p>
+</main>
+</body>
+</html>

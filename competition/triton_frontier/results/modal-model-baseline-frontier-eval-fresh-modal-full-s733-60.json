@@ -1,0 +1,1234 @@
+{
+  "eval_slug": "frontier-eval-fresh-modal-full-s733-60",
+  "gpu": "NVIDIA H200",
+  "outputs": [
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.0283589657342929,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0011018181897022507,
+          "eager_ms": 0.006622523298630348,
+          "kernel_ms": 0.0012197647170693266,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261211
+          },
+          "vs_compiled": 0.9033038702328916,
+          "vs_eager": 5.4293448613122575
+        },
+        {
+          "compiled_ms": 0.0014159999983875374,
+          "eager_ms": 0.007931593967520672,
+          "kernel_ms": 0.0012095049392468857,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261212
+          },
+          "vs_compiled": 1.1707269250750052,
+          "vs_eager": 6.557719369430094
+        }
+      ],
+      "source_sha256": "fffbac75fde1f6628497a72e85d210ea3144563193f2fef04a5d0f925d0b1b05"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.1895524344908976,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0015058823696830694,
+          "eager_ms": 0.006628387156994112,
+          "kernel_ms": 0.001219504787808373,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261211
+          },
+          "vs_compiled": 1.2348310435003362,
+          "vs_eager": 5.435310482795467
+        },
+        {
+          "compiled_ms": 0.0015790769113944126,
+          "eager_ms": 0.007928249891847372,
+          "kernel_ms": 0.001377982309961741,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261212
+          },
+          "vs_compiled": 1.1459340950743082,
+          "vs_eager": 5.7535208068581785
+        }
+      ],
+      "source_sha256": "fffbac75fde1f6628497a72e85d210ea3144563193f2fef04a5d0f925d0b1b05"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.180240778255022,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0014848780432125416,
+          "eager_ms": 0.007695741951465607,
+          "kernel_ms": 0.0012186181816187772,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261211
+          },
+          "vs_compiled": 1.2184932619666584,
+          "vs_eager": 6.3151379714709375
+        },
+        {
+          "compiled_ms": 0.0015765581886435665,
+          "eager_ms": 0.007937910841472114,
+          "kernel_ms": 0.0013790877633973171,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261212
+          },
+          "vs_compiled": 1.1431891649591541,
+          "vs_eager": 5.7559142007883874
+        }
+      ],
+      "source_sha256": "fffbac75fde1f6628497a72e85d210ea3144563193f2fef04a5d0f925d0b1b05"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.094446794416497,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0012902856937476567,
+          "eager_ms": 0.007697159397429314,
+          "kernel_ms": 0.0012125148631558559,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261311
+          },
+          "vs_compiled": 1.064140104962824,
+          "vs_eager": 6.348094882231498
+        },
+        {
+          "compiled_ms": 0.00155027029482094,
+          "eager_ms": 0.007923428767493794,
+          "kernel_ms": 0.0013772631554227126,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261312
+          },
+          "vs_compiled": 1.1256166177952591,
+          "vs_eager": 5.753024566363222
+        }
+      ],
+      "source_sha256": "d7f93c0a66a699f632af67534e694c7133d9c99746662213da91236dd6e154b3"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.1400772847380607,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0014117894890277008,
+          "eager_ms": 0.007691077085641714,
+          "kernel_ms": 0.0012134736436500884,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261311
+          },
+          "vs_compiled": 1.163428226410493,
+          "vs_eager": 6.33806685945581
+        },
+        {
+          "compiled_ms": 0.0015348293250653801,
+          "eager_ms": 0.007907200285366603,
+          "kernel_ms": 0.0013738240003585815,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261312
+          },
+          "vs_compiled": 1.1171950152747183,
+          "vs_eager": 5.755613734585177
+        }
+      ],
+      "source_sha256": "d043e891b0e852970c6581bba5a9042853ffbdb6be83d7f5154f1f6545b83fce"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s0p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.145948019537596,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0014079999996394646,
+          "eager_ms": 0.007687420084856559,
+          "kernel_ms": 0.0012078806201913463,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261311
+          },
+          "vs_compiled": 1.1656781109845245,
+          "vs_eager": 6.364387304797353
+        },
+        {
+          "compiled_ms": 0.001354285737588292,
+          "eager_ms": 0.006836571437971933,
+          "kernel_ms": 0.0012021512419235808,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261312
+          },
+          "vs_compiled": 1.126551876635155,
+          "vs_eager": 5.6869478644239715
+        }
+      ],
+      "source_sha256": "d7f93c0a66a699f632af67534e694c7133d9c99746662213da91236dd6e154b3"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.0906524604385317,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0010917446714766481,
+          "eager_ms": 0.0066376726735721935,
+          "kernel_ms": 0.0010357241242610175,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261411
+          },
+          "vs_compiled": 1.0540882904080282,
+          "vs_eager": 6.4087265306368435
+        },
+        {
+          "compiled_ms": 0.001362742856144905,
+          "eager_ms": 0.006855999990817039,
+          "kernel_ms": 0.0012075861851716862,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261412
+          },
+          "vs_compiled": 1.1284849668524155,
+          "vs_eager": 5.677441556556314
+        }
+      ],
+      "source_sha256": "bc0dd8b5fc12c1d67f1c76e3b6a90402387dea98e825b1e27fce8af5d6867947"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.1591455223086549,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0012389743366302587,
+          "eager_ms": 0.006623529336031745,
+          "kernel_ms": 0.001029901633985707,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261411
+          },
+          "vs_compiled": 1.2030025933985975,
+          "vs_eager": 6.431225194195261
+        },
+        {
+          "compiled_ms": 0.0013486829291029674,
+          "eager_ms": 0.006849159581073816,
+          "kernel_ms": 0.0012075371486096342,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261412
+          },
+          "vs_compiled": 1.1168873194964224,
+          "vs_eager": 5.672007348974714
+        }
+      ],
+      "source_sha256": "bc0dd8b5fc12c1d67f1c76e3b6a90402387dea98e825b1e27fce8af5d6867947"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p25",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.145024631779138,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0012340513177407095,
+          "eager_ms": 0.006623293985338772,
+          "kernel_ms": 0.0010454505681991577,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261411
+          },
+          "vs_compiled": 1.180401403259483,
+          "vs_eager": 6.335348783393687
+        },
+        {
+          "compiled_ms": 0.00153104756914434,
+          "eager_ms": 0.006872701801751789,
+          "kernel_ms": 0.0013784427792971371,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261412
+          },
+          "vs_compiled": 1.1107081063785726,
+          "vs_eager": 4.985844827926883
+        }
+      ],
+      "source_sha256": "bc0dd8b5fc12c1d67f1c76e3b6a90402387dea98e825b1e27fce8af5d6867947"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.085084520902808,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.001277666655369103,
+          "eager_ms": 0.007695536250653474,
+          "kernel_ms": 0.0012048403380297812,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261511
+          },
+          "vs_compiled": 1.0604447867826299,
+          "vs_eager": 6.387183436468954
+        },
+        {
+          "compiled_ms": 0.0015320975969477398,
+          "eager_ms": 0.007931594399438389,
+          "kernel_ms": 0.0013798991797351035,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261512
+          },
+          "vs_compiled": 1.110296766204219,
+          "vs_eager": 5.747952108327944
+        }
+      ],
+      "source_sha256": "af1b8c396cd1a89e2a82bb9708783ee481a0838fec1f556b70697644079de32b"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.1353946720438084,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0014153143124920982,
+          "eager_ms": 0.00769260616013498,
+          "kernel_ms": 0.0012134737090060586,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261511
+          },
+          "vs_compiled": 1.1663329019722766,
+          "vs_eager": 6.3393265985432015
+        },
+        {
+          "compiled_ms": 0.001530666613862628,
+          "eager_ms": 0.007935314093317304,
+          "kernel_ms": 0.0013848713571482365,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261512
+          },
+          "vs_compiled": 1.105277111813921,
+          "vs_eager": 5.730000878679382
+        }
+      ],
+      "source_sha256": "af1b8c396cd1a89e2a82bb9708783ee481a0838fec1f556b70697644079de32b"
+    },
+    {
+      "all_valid": true,
+      "case": "swiglu_s1p25_r0p75",
+      "family": "swiglu_residual",
+      "geom_vs_compiled": 1.1546408633751148,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0012257560724165382,
+          "eager_ms": 0.006635999927918116,
+          "kernel_ms": 0.001035239639853643,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261511
+          },
+          "vs_compiled": 1.18403123801348,
+          "vs_eager": 6.41010996145422
+        },
+        {
+          "compiled_ms": 0.0013516190506163098,
+          "eager_ms": 0.0068672941449810475,
+          "kernel_ms": 0.0012003934529961134,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261512
+          },
+          "vs_compiled": 1.1259800253348151,
+          "vs_eager": 5.720869376487079
+        }
+      ],
+      "source_sha256": "c3cdc6219376778ebc6dff699777cb8741eb28912b7c6218450a4e018a20287f"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.5047781672603968,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0016867554850048489,
+          "eager_ms": 0.01299952934770023,
+          "kernel_ms": 0.0011589743642725497,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261611
+          },
+          "vs_compiled": 1.455386363151846,
+          "vs_eager": 11.216408014218338
+        },
+        {
+          "compiled_ms": 0.0019360000267624855,
+          "eager_ms": 0.013470315619518882,
+          "kernel_ms": 0.0012443389554144973,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261612
+          },
+          "vs_compiled": 1.5558461931440468,
+          "vs_eager": 10.825278402565026
+        }
+      ],
+      "source_sha256": "a94c74b88a2e2855908c348b9963568daf528a2f6d23602c32a9666c80aed4e8"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.5706281109487494,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0018527273258024995,
+          "eager_ms": 0.012997485910143172,
+          "kernel_ms": 0.0011589332794149716,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261611
+          },
+          "vs_compiled": 1.5986488253558087,
+          "vs_eager": 11.215042436872888
+        },
+        {
+          "compiled_ms": 0.0019229767454224964,
+          "eager_ms": 0.013491368607470864,
+          "kernel_ms": 0.0012461788407186181,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261612
+          },
+          "vs_compiled": 1.5430985365740906,
+          "vs_eager": 10.826189762370678
+        }
+      ],
+      "source_sha256": "a94c74b88a2e2855908c348b9963568daf528a2f6d23602c32a9666c80aed4e8"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.570864832753478,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0018487272953445263,
+          "eager_ms": 0.01299073703979191,
+          "kernel_ms": 0.001156283469181361,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261611
+          },
+          "vs_compiled": 1.59885300155109,
+          "vs_eager": 11.234906825217559
+        },
+        {
+          "compiled_ms": 0.0019211429393007642,
+          "eager_ms": 0.01347815379118308,
+          "kernel_ms": 0.0012447742084341663,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261612
+          },
+          "vs_compiled": 1.543366601174537,
+          "vs_eager": 10.827790052091133
+        }
+      ],
+      "source_sha256": "a94c74b88a2e2855908c348b9963568daf528a2f6d23602c32a9666c80aed4e8"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.7230868990114474,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0020872000604867935,
+          "eager_ms": 0.014201212109941425,
+          "kernel_ms": 0.001173946907562492,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261711
+          },
+          "vs_compiled": 1.7779339483252454,
+          "vs_eager": 12.096979870604123
+        },
+        {
+          "compiled_ms": 0.0021191579534819253,
+          "eager_ms": 0.014785411603310528,
+          "kernel_ms": 0.0012690086727556974,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261712
+          },
+          "vs_compiled": 1.6699318129009304,
+          "vs_eager": 11.651150950137703
+        }
+      ],
+      "source_sha256": "300dadd7b48e297cd75bb0ec40888674bcddcc17fba1ad31e5a868dcc5989d72"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.7044265583378213,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.002070486545562744,
+          "eager_ms": 0.014197943040302821,
+          "kernel_ms": 0.0011755999798576037,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261711
+          },
+          "vs_compiled": 1.761216894384036,
+          "vs_eager": 12.077188910825404
+        },
+        {
+          "compiled_ms": 0.0020926511564920112,
+          "eager_ms": 0.014788500033318996,
+          "kernel_ms": 0.0012686829256817577,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261712
+          },
+          "vs_compiled": 1.6494674233654356,
+          "vs_eager": 11.656576859322069
+        }
+      ],
+      "source_sha256": "300dadd7b48e297cd75bb0ec40888674bcddcc17fba1ad31e5a868dcc5989d72"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p25_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.7010187768850624,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.002051999978721142,
+          "eager_ms": 0.01421299995854497,
+          "kernel_ms": 0.0011743448417762229,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261711
+          },
+          "vs_compiled": 1.747357254635228,
+          "vs_eager": 12.102918540560445
+        },
+        {
+          "compiled_ms": 0.002106947334189164,
+          "eager_ms": 0.014769939310622938,
+          "kernel_ms": 0.0012723809906414578,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261712
+          },
+          "vs_compiled": 1.6559091574662461,
+          "vs_eager": 11.608110636089293
+        }
+      ],
+      "source_sha256": "300dadd7b48e297cd75bb0ec40888674bcddcc17fba1ad31e5a868dcc5989d72"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.494087248553391,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0016683921510098026,
+          "eager_ms": 0.012992000109270999,
+          "kernel_ms": 0.0011537478876714946,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261811
+          },
+          "vs_compiled": 1.4460630167453379,
+          "vs_eager": 11.260692433848423
+        },
+        {
+          "compiled_ms": 0.0019322105340267483,
+          "eager_ms": 0.01343049993738532,
+          "kernel_ms": 0.001251669720225378,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261812
+          },
+          "vs_compiled": 1.543706381008267,
+          "vs_eager": 10.730066982020624
+        }
+      ],
+      "source_sha256": "d603246c4bee224173e7c64e77756d90ffb8e9cfc4e0e722fd289e442a7bab39"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.5794837158035107,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0018742222131954299,
+          "eager_ms": 0.012981777803765401,
+          "kernel_ms": 0.00115213793670309,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261811
+          },
+          "vs_compiled": 1.626734224687216,
+          "vs_eager": 11.26755520342774
+        },
+        {
+          "compiled_ms": 0.001918476252328782,
+          "eager_ms": 0.013423111289739609,
+          "kernel_ms": 0.001250957991896557,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261812
+          },
+          "vs_compiled": 1.5336056564299263,
+          "vs_eager": 10.730265425930929
+        }
+      ],
+      "source_sha256": "d603246c4bee224173e7c64e77756d90ffb8e9cfc4e0e722fd289e442a7bab39"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_identity_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.5828129880169284,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0018681905099323817,
+          "eager_ms": 0.012996756949940243,
+          "kernel_ms": 0.0011553391166355298,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261811
+          },
+          "vs_compiled": 1.6170061958715212,
+          "vs_eager": 11.249300541115737
+        },
+        {
+          "compiled_ms": 0.0019311999902129173,
+          "eager_ms": 0.013416000124480989,
+          "kernel_ms": 0.0012464639544487,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261812
+          },
+          "vs_compiled": 1.5493428296264453,
+          "vs_eager": 10.763247566524912
+        }
+      ],
+      "source_sha256": "070cac735b65e36e8566386aa0a7e7350c735441d4e6239f016dc3df25d967bc"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 2.817185808712042,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.005491825873437136,
+          "eager_ms": 0.014223515084295563,
+          "kernel_ms": 0.0011587642072662105,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261911
+          },
+          "vs_compiled": 4.739381695602773,
+          "vs_eager": 12.274727675488082
+        },
+        {
+          "compiled_ms": 0.0021262703513776934,
+          "eager_ms": 0.014781866470972696,
+          "kernel_ms": 0.0012697235840122875,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261912
+          },
+          "vs_compiled": 1.674593098963118,
+          "vs_eager": 11.641798779748937
+        }
+      ],
+      "source_sha256": "3a854c4dc55714c703140e3d38b9be11a628a0267c91c54ec67a0d4a31140ca2"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.70436163212364,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0020413658604389283,
+          "eager_ms": 0.014236500021070242,
+          "kernel_ms": 0.0011645811490523508,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261911
+          },
+          "vs_compiled": 1.7528755828651696,
+          "vs_eager": 12.224566774633818
+        },
+        {
+          "compiled_ms": 0.0021120000903199357,
+          "eager_ms": 0.014740444719791412,
+          "kernel_ms": 0.0012744462563971843,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261912
+          },
+          "vs_compiled": 1.657190391292362,
+          "vs_eager": 11.566156396003816
+        }
+      ],
+      "source_sha256": "c4b533b9c40a79d5b6e49e5cd6ae4cc85e9bde48f9e20e5f283dfd95e865311d"
+    },
+    {
+      "all_valid": true,
+      "case": "norm_s0p75_silu_r0p25",
+      "family": "residual_norm_gate",
+      "geom_vs_compiled": 1.7015717941720674,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0020438975248581325,
+          "eager_ms": 0.014221090710524357,
+          "kernel_ms": 0.0011630769596140608,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20261911
+          },
+          "vs_compiled": 1.7573192452684738,
+          "vs_eager": 12.227127872297705
+        },
+        {
+          "compiled_ms": 0.002113170649220304,
+          "eager_ms": 0.014748108548087042,
+          "kernel_ms": 0.0012825806374831866,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20261912
+          },
+          "vs_compiled": 1.6475928198690006,
+          "vs_eager": 11.498776854317182
+        }
+      ],
+      "source_sha256": "3a854c4dc55714c703140e3d38b9be11a628a0267c91c54ec67a0d4a31140ca2"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p25_t0p75_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.369762314143847,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0031339575318579975,
+          "eager_ms": 0.011372878057200733,
+          "kernel_ms": 0.001342702690545503,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262011
+          },
+          "vs_compiled": 2.334066620947007,
+          "vs_eager": 8.470138726377503
+        },
+        {
+          "compiled_ms": 0.0035935237648941224,
+          "eager_ms": 0.011483272368257696,
+          "kernel_ms": 0.0014935652198998822,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262012
+          },
+          "vs_compiled": 2.4060039140004923,
+          "vs_eager": 7.6884974390522105
+        }
+      ],
+      "source_sha256": "06e928a0e23bfdbc808d208d5e0b4b99ff3365d70bb8f08dda186fc73aea2c0c"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p25_t0p75_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.489025278277721,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0034529729872136506,
+          "eager_ms": 0.011380799859762192,
+          "kernel_ms": 0.0013447079510815376,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262011
+          },
+          "vs_compiled": 2.567823730376884,
+          "vs_eager": 8.463398948900918
+        },
+        {
+          "compiled_ms": 0.003609142842746916,
+          "eager_ms": 0.011484727263450623,
+          "kernel_ms": 0.0014959279078621047,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262012
+          },
+          "vs_compiled": 2.4126449033930375,
+          "vs_eager": 7.6773266967550216
+        }
+      ],
+      "source_sha256": "79f877a664d7f70728d4cfd31922e95de1a89b350c476e148d8de2b125cf0742"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p25_t0p75_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.4814915965596507,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.003440780428851523,
+          "eager_ms": 0.011381052826580248,
+          "kernel_ms": 0.0013497599959373474,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262011
+          },
+          "vs_compiled": 2.5491794387209232,
+          "vs_eager": 8.43190853250664
+        },
+        {
+          "compiled_ms": 0.003593795913822797,
+          "eager_ms": 0.011485714287984939,
+          "kernel_ms": 0.0014877439737319945,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262012
+          },
+          "vs_compiled": 2.415601055877771,
+          "vs_eager": 7.720222357327459
+        }
+      ],
+      "source_sha256": "17958b30160f663cf856d1aa6ef48c84904202692434298e44bf780740225b04"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p25_t1p25_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.3905936979189253,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0031756667109827203,
+          "eager_ms": 0.011378105141614612,
+          "kernel_ms": 0.0013430943747736374,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262111
+          },
+          "vs_compiled": 2.3644404820904272,
+          "vs_eager": 8.471560416990247
+        },
+        {
+          "compiled_ms": 0.003614666768246227,
+          "eager_ms": 0.011395999653772873,
+          "kernel_ms": 0.0014954955056980922,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262112
+          },
+          "vs_compiled": 2.4170361960124467,
+          "vs_eager": 7.620216583969778
+        }
+      ],
+      "source_sha256": "1351be254178b70981acbddf9a34b538e6ade10b114027ad8040ee4ce2140d99"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p75_t0p75_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.385780024260844,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0031861818649552083,
+          "eager_ms": 0.011378341331714538,
+          "kernel_ms": 0.0013457333048184712,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262211
+          },
+          "vs_compiled": 2.3676176056183724,
+          "vs_eager": 8.455123530772232
+        },
+        {
+          "compiled_ms": 0.0035946667194366455,
+          "eager_ms": 0.011549538526779566,
+          "kernel_ms": 0.0014952347978301672,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262212
+          },
+          "vs_compiled": 2.404081770069223,
+          "vs_eager": 7.7242306984427165
+        }
+      ],
+      "source_sha256": "0efb4f88546f0c86244d5b80917ee18e0c8d6800cb4299082e0b266d491948c9"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p75_t0p75_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.479166377070438,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.0034348108881228677,
+          "eager_ms": 0.011362844705581666,
+          "kernel_ms": 0.001344820564119225,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262211
+          },
+          "vs_compiled": 2.5541034839636456,
+          "vs_eager": 8.449338899739114
+        },
+        {
+          "compiled_ms": 0.003588465237340262,
+          "eager_ms": 0.011543579007449904,
+          "kernel_ms": 0.0014911999702453614,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262212
+          },
+          "vs_compiled": 2.4064279164046773,
+          "vs_eager": 7.741134145510027
+        }
+      ],
+      "source_sha256": "676cdc59de0a1695df863473d0f1d8c9609bb49cad979c8ba89c9e2002e59e49"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p75_t1p25_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.3841986079326953,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.0031714041499381366,
+          "eager_ms": 0.011383599787950515,
+          "kernel_ms": 0.0013444174243056255,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262311
+          },
+          "vs_compiled": 2.3589430578647304,
+          "vs_eager": 8.467310510967232
+        },
+        {
+          "compiled_ms": 0.0036146665612856546,
+          "eager_ms": 0.011490976741147595,
+          "kernel_ms": 0.0015000330884594563,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262312
+          },
+          "vs_compiled": 2.4097245514750214,
+          "vs_eager": 7.660482178395746
+        }
+      ],
+      "source_sha256": "5d224d9ae59cafc31ea918b8e207a58becc114964cc643a044254f94b032b72a"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p75_t1p25_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.4614562641707134,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.003427122060845538,
+          "eager_ms": 0.011389200016856192,
+          "kernel_ms": 0.0013456270730091355,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262311
+          },
+          "vs_compiled": 2.546858731952899,
+          "vs_eager": 8.463860638138982
+        },
+        {
+          "compiled_ms": 0.0036169696937907825,
+          "eager_ms": 0.011497904502210162,
+          "kernel_ms": 0.0015204266707102457,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262312
+          },
+          "vs_compiled": 2.3789175522034,
+          "vs_eager": 7.562288089065867
+        }
+      ],
+      "source_sha256": "c1a1b5d80da76f3e625845d884099d1220d89531ad94d71d990fa4bf821e01c7"
+    },
+    {
+      "all_valid": true,
+      "case": "softmax_b0p75_t1p25_r0p25",
+      "family": "masked_softmax_fusion",
+      "geom_vs_compiled": 2.4792658326772905,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.00343639999628067,
+          "eager_ms": 0.011378544975410809,
+          "kernel_ms": 0.0013480677695597632,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262311
+          },
+          "vs_compiled": 2.549130002123625,
+          "vs_eager": 8.440632757748288
+        },
+        {
+          "compiled_ms": 0.003608615352557256,
+          "eager_ms": 0.011494399979710579,
+          "kernel_ms": 0.001496533304452896,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262312
+          },
+          "vs_compiled": 2.4113164350034273,
+          "vs_eager": 7.680684382705878
+        }
+      ],
+      "source_sha256": "a3d55d328dd5adc38a6faca3815dad418b3f6788734a536dfb434b0e4836a8ea"
+    },
+    {
+      "all_valid": true,
+      "case": "layernorm_s0p25_identity_r0p25",
+      "family": "residual_layernorm_gate",
+      "geom_vs_compiled": 2.154006735207149,
+      "seed": 732,
+      "shapes": [
+        {
+          "compiled_ms": 0.004561739123385885,
+          "eager_ms": 0.016374069041219252,
+          "kernel_ms": 0.0014346195137606259,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262411
+          },
+          "vs_compiled": 3.179755384358334,
+          "vs_eager": 11.413527338895067
+        },
+        {
+          "compiled_ms": 0.002355368415776052,
+          "eager_ms": 0.01730529050673208,
+          "kernel_ms": 0.0016142040947262123,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262412
+          },
+          "vs_compiled": 1.4591515555383037,
+          "vs_eager": 10.720633508036824
+        }
+      ],
+      "source_sha256": "e113d59b856d584571a48489b2cb2f76fe6afde143087bbf7c9acf85dd0cc849"
+    },
+    {
+      "all_valid": true,
+      "case": "layernorm_s0p25_sigmoid_r0p25",
+      "family": "residual_layernorm_gate",
+      "geom_vs_compiled": 1.3672712730186574,
+      "seed": 733,
+      "shapes": [
+        {
+          "compiled_ms": 0.0014404210409051494,
+          "eager_ms": 0.018088000161307197,
+          "kernel_ms": 0.0013402353460882225,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262511
+          },
+          "vs_compiled": 1.0747523150388036,
+          "vs_eager": 13.496137237464362
+        },
+        {
+          "compiled_ms": 0.002592999953776598,
+          "eager_ms": 0.018638154061940998,
+          "kernel_ms": 0.001490738679159869,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262512
+          },
+          "vs_compiled": 1.7394061011671924,
+          "vs_eager": 12.502629952853201
+        }
+      ],
+      "source_sha256": "004a38f6b3aeebc5423f3f2079bad9a2635daa37800a2fce072aea6e7ba5a6d2"
+    },
+    {
+      "all_valid": true,
+      "case": "layernorm_s0p75_identity_r0p25",
+      "family": "residual_layernorm_gate",
+      "geom_vs_compiled": 2.346759974775696,
+      "seed": 731,
+      "shapes": [
+        {
+          "compiled_ms": 0.004462095243590218,
+          "eager_ms": 0.016548965511650873,
+          "kernel_ms": 0.0013391158298442238,
+          "shape": {
+            "cols": 97,
+            "rows": 53,
+            "seed": 20262611
+          },
+          "vs_compiled": 3.332120451529039,
+          "vs_eager": 12.358128507506311
+        },
+        {
+          "compiled_ms": 0.0023480000802212292,
+          "eager_ms": 0.017295999773617447,
+          "kernel_ms": 0.001420631547246063,
+          "shape": {
+            "cols": 192,
+            "rows": 128,
+            "seed": 20262612
+          },
+          "vs_compiled": 1.6527861040203549,
+          "vs_eager": 12.174866739476723
+        }
+      ],
+      "source_sha256": "c437da72534b181a22a2231fe0446446e09a7396383e38283173ee441efd736c"
+    }
+  ],
+  "record_name": "adapter",
+  "source_sha": "66c69abd1a5b725f44c01d5300d79e21cbe62923",
+  "torch": "2.11.0+cu130",
+  "triton": "3.6.0"
+}

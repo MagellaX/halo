@@ -1,0 +1,11 @@
+{
+  "baseline_errors": 23,
+  "correct": 0,
+  "correct_and_faster_105": 0,
+  "harness_errors": 0,
+  "scored": 18,
+  "source_sha": "9e1c4c4c5e530e1a720583d6ea24db5b12052537",
+  "task_manifest_sha256": "0d9c4a830640bd7ba1672c84b4d49275ceaf10e4744f5c3b35f6f9dfddd6720a",
+  "tasks": 41,
+  "variant": "audit"
+}

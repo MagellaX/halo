@@ -1,0 +1,134 @@
+{"case": "drt-sft-0827", "max_intermediate_elements": 112424, "output_elements": [112424], "status": "bounded"}
+{"case": "drt-sft-1481", "max_intermediate_elements": 112424, "output_elements": [2444], "status": "bounded"}
+{"case": "drt-sft-0660", "max_intermediate_elements": 1517, "output_elements": [1517], "status": "bounded"}
+{"case": "drt-sft-0501", "max_intermediate_elements": 6336, "output_elements": [6336], "status": "bounded"}
+{"case": "drt-sft-1764", "max_intermediate_elements": 2200, "output_elements": [2200], "status": "bounded"}
+{"case": "drt-sft-0798", "max_intermediate_elements": 1829, "output_elements": [1829], "status": "bounded"}
+{"case": "drt-sft-1760", "max_intermediate_elements": 60928, "output_elements": [260, 60928], "status": "bounded"}
+{"case": "drt-sft-2225", "max_intermediate_elements": 103530, "output_elements": [34300, 2444], "status": "bounded"}
+{"case": "drt-sft-1701", "max_intermediate_elements": 41952, "output_elements": [736, 736], "status": "bounded"}
+{"case": "drt-sft-0805", "max_intermediate_elements": 57960, "output_elements": [19320], "status": "bounded"}
+{"case": "drt-sft-1847", "max_intermediate_elements": 39015, "output_elements": [29835], "status": "bounded"}
+{"case": "drt-sft-1506", "max_intermediate_elements": 10557, "output_elements": [3404], "status": "bounded"}
+{"case": "drt-sft-0585", "max_intermediate_elements": 20500, "output_elements": [20500], "status": "bounded"}
+{"case": "drt-sft-2195", "max_intermediate_elements": 6840, "output_elements": [6840], "status": "bounded"}
+{"case": "drt-sft-1717", "max_intermediate_elements": 139200, "output_elements": [139200], "status": "bounded"}
+{"case": "drt-sft-1912", "max_intermediate_elements": 13000, "output_elements": [250], "status": "bounded"}
+{"case": "drt-sft-2175", "max_intermediate_elements": 23128, "output_elements": [1, 3822], "status": "bounded"}
+{"case": "drt-sft-1776", "max_intermediate_elements": 46592, "output_elements": [46592], "status": "bounded"}
+{"case": "drt-sft-2187", "max_intermediate_elements": 12390, "output_elements": [26, 12390, 7938], "status": "bounded"}
+{"case": "drt-sft-1723", "max_intermediate_elements": 12803, "output_elements": [3481], "status": "bounded"}
+{"case": "drt-sft-0907", "max_intermediate_elements": 3840, "output_elements": [120], "status": "bounded"}
+{"case": "drt-sft-0094", "max_intermediate_elements": 1650, "output_elements": [33], "status": "bounded"}
+{"case": "drt-sft-0599", "max_intermediate_elements": 124644, "output_elements": [124644], "status": "bounded"}
+{"case": "drt-sft-2090", "max_intermediate_elements": 10320, "output_elements": [1032], "status": "bounded"}
+{"case": "drt-sft-0646", "max_intermediate_elements": 62244, "output_elements": [2394], "status": "bounded"}
+{"case": "drt-sft-1910", "max_intermediate_elements": 5760, "output_elements": [192], "status": "bounded"}
+{"case": "drt-sft-0835", "max_intermediate_elements": 1517, "output_elements": [41], "status": "bounded"}
+{"case": "drt-sft-2845", "error": "RuntimeError('intermediate exceeds cap: 95938395')", "max_intermediate_elements": 95938395, "status": "meta_error"}
+{"case": "drt-sft-1699", "max_intermediate_elements": 6000, "output_elements": [6000], "status": "bounded"}
+{"case": "drt-sft-2327", "max_intermediate_elements": 107113, "output_elements": [84694], "status": "bounded"}
+{"case": "drt-sft-0316", "max_intermediate_elements": 133980, "output_elements": [133980], "status": "bounded"}
+{"case": "drt-sft-1772", "max_intermediate_elements": 6216, "output_elements": [6216], "status": "bounded"}
+{"case": "drt-sft-2101", "max_intermediate_elements": 44460, "output_elements": [1634, 4940], "status": "bounded"}
+{"case": "drt-sft-1314", "max_intermediate_elements": 1404, "output_elements": [1404], "status": "bounded"}
+{"case": "drt-sft-1253", "max_intermediate_elements": 8100, "output_elements": [3240], "status": "bounded"}
+{"case": "drt-sft-2325", "max_intermediate_elements": 14000, "output_elements": [700], "status": "bounded"}
+{"case": "drt-sft-0814", "max_intermediate_elements": 123750, "output_elements": [2475], "status": "bounded"}
+{"case": "drt-sft-1675", "max_intermediate_elements": 30888, "output_elements": [30888], "status": "bounded"}
+{"case": "drt-sft-1864", "max_intermediate_elements": 43400, "output_elements": [1736], "status": "bounded"}
+{"case": "drt-sft-2059", "max_intermediate_elements": 816, "output_elements": [16], "status": "bounded"}
+{"case": "drt-sft-2886", "error": "RuntimeError('intermediate exceeds cap: 120225600')", "max_intermediate_elements": 120225600, "status": "meta_error"}
+{"case": "drt-sft-2150", "max_intermediate_elements": 135450, "output_elements": [94815], "status": "bounded"}
+{"case": "drt-sft-2857", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "drt-sft-1110", "max_intermediate_elements": 84, "output_elements": [84], "status": "bounded"}
+{"case": "drt-sft-0723", "max_intermediate_elements": 41496, "output_elements": [1482], "status": "bounded"}
+{"case": "drt-sft-2342", "max_intermediate_elements": 155520, "output_elements": [155520], "status": "bounded"}
+{"case": "drt-sft-2106", "max_intermediate_elements": 1666, "output_elements": [1666], "status": "bounded"}
+{"case": "drt-sft-2352", "max_intermediate_elements": 80136, "output_elements": [80136, 78], "status": "bounded"}
+{"case": "drt-sft-0487", "max_intermediate_elements": 1463, "output_elements": [133], "status": "bounded"}
+{"case": "drt-sft-0071", "max_intermediate_elements": 2100, "output_elements": [2100], "status": "bounded"}
+{"case": "drt-sft-0672", "max_intermediate_elements": 924, "output_elements": [660], "status": "bounded"}
+{"case": "drt-sft-0364", "max_intermediate_elements": 2460, "output_elements": [2460], "status": "bounded"}
+{"case": "drt-sft-2238", "max_intermediate_elements": 65856, "output_elements": [65856, 5, 1], "status": "bounded"}
+{"case": "drt-sft-1612", "max_intermediate_elements": 96, "output_elements": [32], "status": "bounded"}
+{"case": "drt-sft-1396", "max_intermediate_elements": 2028, "output_elements": [2028], "status": "bounded"}
+{"case": "drt-sft-2345", "max_intermediate_elements": 19800, "output_elements": [19800, 34], "status": "bounded"}
+{"case": "drt-sft-1869", "max_intermediate_elements": 36608, "output_elements": [704, 228], "status": "bounded"}
+{"case": "drt-sft-1640", "max_intermediate_elements": 912, "output_elements": [912], "status": "bounded"}
+{"case": "drt-sft-2904", "error": "RuntimeError('intermediate exceeds cap: 159144750')", "max_intermediate_elements": 159144750, "status": "meta_error"}
+{"case": "drt-sft-1867", "max_intermediate_elements": 3300, "output_elements": [660], "status": "bounded"}
+{"case": "drt-sft-2045", "max_intermediate_elements": 21735, "output_elements": [21735], "status": "bounded"}
+{"case": "drt-sft-1949", "max_intermediate_elements": 95472, "output_elements": [95472], "status": "bounded"}
+{"case": "drt-sft-1647", "max_intermediate_elements": 15635, "output_elements": [1325], "status": "bounded"}
+{"case": "drt-sft-2123", "max_intermediate_elements": 44928, "output_elements": [44928], "status": "bounded"}
+{"case": "drt-sft-2887", "error": "RuntimeError('intermediate exceeds cap: 9355500')", "max_intermediate_elements": 9355500, "status": "meta_error"}
+{"case": "drt-sft-1368", "max_intermediate_elements": 31, "output_elements": [31], "status": "bounded"}
+{"case": "drt-sft-0395", "max_intermediate_elements": 962, "output_elements": [962], "status": "bounded"}
+{"case": "drt-sft-1879", "max_intermediate_elements": 550, "output_elements": [110], "status": "bounded"}
+{"case": "drt-sft-2230", "max_intermediate_elements": 28710, "output_elements": [1, 3780, 1218], "status": "bounded"}
+{"case": "drt-sft-0157", "max_intermediate_elements": 71370, "output_elements": [71370], "status": "bounded"}
+{"case": "drt-sft-1655", "max_intermediate_elements": 17820, "output_elements": [1113, 41, 6912], "status": "bounded"}
+{"case": "drt-sft-1180", "max_intermediate_elements": 1856, "output_elements": [1856], "status": "bounded"}
+{"case": "drt-sft-0456", "max_intermediate_elements": 24225, "output_elements": [24225], "status": "bounded"}
+{"case": "drt-sft-2259", "max_intermediate_elements": 14336, "output_elements": [14336], "status": "bounded"}
+{"case": "drt-sft-1707", "max_intermediate_elements": 23940, "output_elements": [7, 4200], "status": "bounded"}
+{"case": "drt-sft-1877", "max_intermediate_elements": 17400, "output_elements": [58, 17400], "status": "bounded"}
+{"case": "drt-sft-0674", "max_intermediate_elements": 1134, "output_elements": [63], "status": "bounded"}
+{"case": "drt-sft-2347", "max_intermediate_elements": 25984, "output_elements": [18928, 336, 40, 448], "status": "bounded"}
+{"case": "drt-sft-1903", "max_intermediate_elements": 2695, "output_elements": [55], "status": "bounded"}
+{"case": "drt-sft-2282", "max_intermediate_elements": 126378, "output_elements": [33453], "status": "bounded"}
+{"case": "drt-sft-1639", "max_intermediate_elements": 72540, "output_elements": [72540, 224], "status": "bounded"}
+{"case": "drt-sft-1710", "max_intermediate_elements": 21952, "output_elements": [21952], "status": "bounded"}
+{"case": "drt-sft-1948", "max_intermediate_elements": 23409, "output_elements": [918], "status": "bounded"}
+{"case": "drt-sft-0759", "max_intermediate_elements": 700, "output_elements": [700], "status": "bounded"}
+{"case": "drt-sft-2228", "max_intermediate_elements": 980, "output_elements": [980], "status": "bounded"}
+{"case": "drt-sft-1582", "max_intermediate_elements": 43200, "output_elements": [1350, 24000], "status": "bounded"}
+{"case": "drt-sft-1245", "max_intermediate_elements": 3234, "output_elements": [3234], "status": "bounded"}
+{"case": "drt-sft-1842", "max_intermediate_elements": 15400, "output_elements": [15400], "status": "bounded"}
+{"case": "drt-sft-1721", "max_intermediate_elements": 200640, "output_elements": [8788, 3135, 1], "status": "bounded"}
+{"case": "drt-sft-2014", "max_intermediate_elements": 63336, "output_elements": [1092, 375], "status": "bounded"}
+{"case": "drt-sft-2275", "max_intermediate_elements": 2205, "output_elements": [4], "status": "bounded"}
+{"case": "drt-sft-1812", "max_intermediate_elements": 784, "output_elements": [784], "status": "bounded"}
+{"case": "drt-sft-2197", "max_intermediate_elements": 129360, "output_elements": [528, 2352], "status": "bounded"}
+{"case": "drt-sft-1905", "max_intermediate_elements": 462, "output_elements": [176], "status": "bounded"}
+{"case": "drt-sft-1570", "max_intermediate_elements": 16400, "output_elements": [16400], "status": "bounded"}
+{"case": "drt-sft-2210", "max_intermediate_elements": 29988, "output_elements": [196], "status": "bounded"}
+{"case": "drt-sft-0605", "max_intermediate_elements": 442, "output_elements": [442], "status": "bounded"}
+{"case": "drt-sft-1785", "max_intermediate_elements": 244, "output_elements": [244], "status": "bounded"}
+{"case": "drt-sft-1616", "max_intermediate_elements": 31304, "output_elements": [2236], "status": "bounded"}
+{"case": "drt-sft-1694", "max_intermediate_elements": 11232, "output_elements": [45, 432], "status": "bounded"}
+{"case": "drt-sft-1802", "max_intermediate_elements": 16400, "output_elements": [1512, 820], "status": "bounded"}
+{"case": "drt-sft-2055", "max_intermediate_elements": 9272, "output_elements": [5776], "status": "bounded"}
+{"case": "drt-sft-1789", "max_intermediate_elements": 58500, "output_elements": [58500, 50], "status": "bounded"}
+{"case": "drt-sft-1823", "max_intermediate_elements": 24500, "output_elements": [24500], "status": "bounded"}
+{"case": "drt-sft-2191", "max_intermediate_elements": 91575, "output_elements": [91575], "status": "bounded"}
+{"case": "drt-sft-1726", "max_intermediate_elements": 2100, "output_elements": [60], "status": "bounded"}
+{"case": "drt-sft-1638", "max_intermediate_elements": 616, "output_elements": [616], "status": "bounded"}
+{"case": "drt-sft-1565", "max_intermediate_elements": 1410, "output_elements": [30], "status": "bounded"}
+{"case": "drt-sft-2088", "max_intermediate_elements": 5100, "output_elements": [1830, 102], "status": "bounded"}
+{"case": "drt-sft-1688", "max_intermediate_elements": 28644, "output_elements": [462], "status": "bounded"}
+{"case": "drt-sft-1659", "max_intermediate_elements": 1100, "output_elements": [1100], "status": "bounded"}
+{"case": "drt-sft-2369", "max_intermediate_elements": 27370, "output_elements": [3717, 595], "status": "bounded"}
+{"case": "drt-sft-1990", "max_intermediate_elements": 16744, "output_elements": [4, 299, 57], "status": "bounded"}
+{"case": "drt-sft-2208", "max_intermediate_elements": 112424, "output_elements": [112424, 2958], "status": "bounded"}
+{"case": "drt-sft-2274", "max_intermediate_elements": 12036, "output_elements": [510, 374, 12036], "status": "bounded"}
+{"case": "drt-sft-1901", "max_intermediate_elements": 20500, "output_elements": [20500], "status": "bounded"}
+{"case": "drt-sft-1956", "max_intermediate_elements": 88, "output_elements": [1], "status": "bounded"}
+{"case": "drt-sft-2115", "max_intermediate_elements": 33453, "output_elements": [54], "status": "bounded"}
+{"case": "drt-sft-1959", "max_intermediate_elements": 180, "output_elements": [180], "status": "bounded"}
+{"case": "drt-sft-2170", "max_intermediate_elements": 25520, "output_elements": [6380, 45], "status": "bounded"}
+{"case": "drt-sft-2269", "max_intermediate_elements": 28710, "output_elements": [340, 1, 58], "status": "bounded"}
+{"case": "drt-sft-1960", "max_intermediate_elements": 13440, "output_elements": [384], "status": "bounded"}
+{"case": "drt-sft-2028", "max_intermediate_elements": 5100, "output_elements": [1700], "status": "bounded"}
+{"case": "drt-sft-2294", "max_intermediate_elements": 13338, "output_elements": [13338, 5040], "status": "bounded"}
+{"case": "drt-sft-2127", "max_intermediate_elements": 1624, "output_elements": [56, 61], "status": "bounded"}
+{"case": "drt-sft-1749", "max_intermediate_elements": 1188, "output_elements": [231], "status": "bounded"}
+{"case": "drt-sft-2314", "max_intermediate_elements": 75843, "output_elements": [1935, 1431], "status": "bounded"}
+{"case": "drt-sft-1630", "max_intermediate_elements": 2501, "output_elements": [2501], "status": "bounded"}
+{"case": "drt-sft-1602", "max_intermediate_elements": 8600, "output_elements": [8600], "status": "bounded"}
+{"case": "drt-sft-2162", "max_intermediate_elements": 161, "output_elements": [161], "status": "bounded"}
+{"case": "drt-sft-2173", "max_intermediate_elements": 3364, "output_elements": [1], "status": "bounded"}
+{"case": "drt-sft-2200", "max_intermediate_elements": 83490, "output_elements": [83490], "status": "bounded"}
+{"case": "drt-sft-2320", "max_intermediate_elements": 33280, "output_elements": [40, 33280], "status": "bounded"}
+{"case": "drt-sft-2309", "max_intermediate_elements": 165, "output_elements": [11], "status": "bounded"}

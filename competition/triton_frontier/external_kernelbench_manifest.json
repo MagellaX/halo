@@ -1,0 +1,305 @@
+{
+  "cases": [
+    {
+      "name": "1_Square_matrix_multiplication_.py",
+      "problem_id": 1,
+      "prompt_sha256": "30d01788fd7a55521a248814be77f706824f75655d4343c01448e609f6cb05cf",
+      "reference_sha256": "e56d445fba51251fd9508465417157208e77347da4582c93833e73c21dd7f7a9",
+      "source_sha256": "2d349d77a97fd1a6f29365553275729685ab1cfff57ca4458bb6a8c09b88e91d"
+    },
+    {
+      "name": "2_Standard_matrix_multiplication_.py",
+      "problem_id": 2,
+      "prompt_sha256": "4e649e4da9b2a054abcd5a95fa66b0aa819007f33d39bc4b107c0edb6d446120",
+      "reference_sha256": "90a109f8451bc34dfbf2ce867441cc8bd1ab1b08925a88ebdbea785590403af1",
+      "source_sha256": "bce22f4d7998a206e01997a59183bd8290b8d2e9993e19ec44d40fe019ff6965"
+    },
+    {
+      "name": "3_Batched_matrix_multiplication.py",
+      "problem_id": 3,
+      "prompt_sha256": "843081ce8e8360ea78e10a55e184e1127d8c86fda7496ce8ccd17a415286e9e8",
+      "reference_sha256": "125c73e167bfb14cad52f11c1c27cdc45e716e4d7671a2b7f3b1bc858d587c7d",
+      "source_sha256": "f785135fb4b6dcce703e086882993fddda81c107eef5dd425da53b1d26a1e04e"
+    },
+    {
+      "name": "4_Matrix_vector_multiplication_.py",
+      "problem_id": 4,
+      "prompt_sha256": "3d06ff1fcc3510dcaea1486b0438fca77164ae61b51a835d580b502ca090f41f",
+      "reference_sha256": "98488bc1253476d83aa2c7ba7904b4f830bb620e34b7fc2b14f45b69b60ded0f",
+      "source_sha256": "e2dae47c5eb114f64a2800006e1fe2dbf66c47536e9dae5e1404ebd5ddeda14b"
+    },
+    {
+      "name": "5_Matrix_scalar_multiplication.py",
+      "problem_id": 5,
+      "prompt_sha256": "401c425a0ef9c50077843bd42ad87af6a650735176e71936fdbb9d4c6eb29723",
+      "reference_sha256": "144e881041a93790b9806098ba416c620e39e2f09a044e036240cb7563d6794d",
+      "source_sha256": "cebe7f46e6399e4711743bcf1a89efceed348feaf481961b4ae1ff329d6a58c1"
+    },
+    {
+      "name": "6_Matmul_with_large_K_dimension_.py",
+      "problem_id": 6,
+      "prompt_sha256": "59ae368db74d5e691a9619ae21598ac4426491b6f39e5cc57666b46312b5689b",
+      "reference_sha256": "252a8303b8ad5faf8f194a72d226a8a5efa23e921c3cb8a94783dfdccedafd93",
+      "source_sha256": "98dc90d168182da70323df08295acd6136dd946f74f801fda2cd22fe2ba473d2"
+    },
+    {
+      "name": "7_Matmul_with_small_K_dimension_.py",
+      "problem_id": 7,
+      "prompt_sha256": "e3075d26f278ba2ba4432aba317504e0316e29b6d212dbf08ae89aefab7df2ee",
+      "reference_sha256": "b5ecba3a0fb474587f3be86777369fd6a0147aaee1e4a92d98d690927e5fd4c6",
+      "source_sha256": "3aa3688513fc95456e6ed9f2de9a0c71773a33f16e42405d3bca4678d8c27024"
+    },
+    {
+      "name": "8_Matmul_with_irregular_shapes_.py",
+      "problem_id": 8,
+      "prompt_sha256": "3523721589d8923e1757b401560f0ee98ed80117999c0a37476226d836091ab7",
+      "reference_sha256": "a666884baa7dbe159e1ee15a63ed55b3fa69268ccaea406c35df63244350bbe6",
+      "source_sha256": "e5a83f3620f6cc123f7292399be80e8ae17969ee180d3540bbd35a3a4807150f"
+    },
+    {
+      "name": "9_Tall_skinny_matrix_multiplication_.py",
+      "problem_id": 9,
+      "prompt_sha256": "b44fc27cd9aebc2bf9390dcdf970e798188e5492d078fd230b61dbc7496631c6",
+      "reference_sha256": "a3a67af2f243368c4203f0e340bef146fc812f792f2683699939c9760196d460",
+      "source_sha256": "183b5173c6b56a8ac1c20d606c075fba88e3b606208dfe129d0038aa7be52fc1"
+    },
+    {
+      "name": "10_3D_tensor_matrix_multiplication.py",
+      "problem_id": 10,
+      "prompt_sha256": "5dea2c8eb0c9628f7248c7653dc20ba96b89074cca0140f7facedada4ec07b84",
+      "reference_sha256": "9a118ec6d8ab6d4be72cc7b4cda9ade6b2bd85a405d67c87a713aeef96cbe215",
+      "source_sha256": "9feadc5bac2eb98fa95bd224f87bdffb390fe41632e58b6811a0ade4367233ab"
+    },
+    {
+      "name": "11_4D_tensor_matrix_multiplication.py",
+      "problem_id": 11,
+      "prompt_sha256": "989e1b6471be6d58081d57cd6822e50724f95e8ce534884b503b3fce56f98001",
+      "reference_sha256": "af9fea3122d6a0927343f5c5c92e75fc7be7aadf3237c537b65d6328172d2fd1",
+      "source_sha256": "09fc7f7f20b65c2a9e59251cb3abaa1cf59211f71ce80245ddd791fe537bd698"
+    },
+    {
+      "name": "12_Matmul_with_diagonal_matrices_.py",
+      "problem_id": 12,
+      "prompt_sha256": "d65c578b75bf1b053ec3b2d99a5e48cdfe170e31b331037cf51739d720f51942",
+      "reference_sha256": "bdf6c0c2725fef6cfb0c405efa2bd891c49474f2b6355a9766a8dfcffccd0f4e",
+      "source_sha256": "62342e32e5d33f65deb299004b052473b5f78094cc897daa845cf09e1a6e0bec"
+    },
+    {
+      "name": "13_Matmul_for_symmetric_matrices.py",
+      "problem_id": 13,
+      "prompt_sha256": "522be0fe91bac55716c193ae47526c3d9ae7d0fceed9f99536d230cde6c413f4",
+      "reference_sha256": "2678fdf5eb9d937cff4fe66b1a11bc07b0e9d3e0056cd4df29567aa06ee5d07f",
+      "source_sha256": "8782872f96b406fc9d134201c1ae0cc840bd460a72a57b6891cb76be1a5f2864"
+    },
+    {
+      "name": "14_Matmul_for_upper_triangular_matrices.py",
+      "problem_id": 14,
+      "prompt_sha256": "eb5f2213d8db432cc5c11d1eff2b38b7ad41d42fd5315625a1652bb9ec0aa358",
+      "reference_sha256": "9e5fae22864b5ede70d0ddc69729653e28cc5338d348007203707b352ed3b248",
+      "source_sha256": "070bdfbd6afcb82c1ddd8cd82c5a2fbb742089afc6aabfbc8d952e579068129d"
+    },
+    {
+      "name": "15_Matmul_for_lower_triangular_matrices.py",
+      "problem_id": 15,
+      "prompt_sha256": "038d81c029b2782315bdd0cb5874feb646e88b1a511e0f43de2601370dcb4507",
+      "reference_sha256": "2ac41a61b7944f60f338c6c5b88fed199972a12e72d2dba21a547fae3f57785a",
+      "source_sha256": "069687881e034120fa1de076b1b9d9761c8fe45d5ac9a2972dbe1f8307c931c7"
+    },
+    {
+      "name": "16_Matmul_with_transposed_A.py",
+      "problem_id": 16,
+      "prompt_sha256": "8ffbfe29eefc3998932e4fd877b3c2bf02e96ebda3e12a8e44da599db97ace0f",
+      "reference_sha256": "dc215166b1a35fd5f33f92112a8f305fe8acda6e8ee8c23ab5ce15c101d1114d",
+      "source_sha256": "e44b045efbae7379e912e8fa7770acb1b5e8b82eaef80d77b875630e27d05776"
+    },
+    {
+      "name": "17_Matmul_with_transposed_B.py",
+      "problem_id": 17,
+      "prompt_sha256": "ebe2e3ca68144456ef8644d75400fe1ffee48095825979a347f001799d3e16f7",
+      "reference_sha256": "dd94d5b904ab99bcea6601e7ff0be712b40843ab9c7eb2a547650309d5a3cec4",
+      "source_sha256": "a89773f8bd7f34b13fbcdba2c5670d0985cf38f767e272e9fe2ac7cb011d1b7c"
+    },
+    {
+      "name": "18_Matmul_with_transposed_both.py",
+      "problem_id": 18,
+      "prompt_sha256": "d37b162c0534b506b65cdf1927af5fbffc5e355fe89b06fb85b411cf1f3d5712",
+      "reference_sha256": "45d61eed0a9d3198e95598208c851b31c4a580f82786d30f4a675211135f68bf",
+      "source_sha256": "fc22bfbd08aa11fc82a1ec02c2469ad6f39a650404e5ae73d21f53bbede91701"
+    },
+    {
+      "name": "19_ReLU.py",
+      "problem_id": 19,
+      "prompt_sha256": "9d1e78cb66f6446475ecffff7128f183338bdfec66234aa50976a9c84dc091aa",
+      "reference_sha256": "09a6bd9b5d2ca1366e49224fca159f909a580f0dc460461ebc0cde5411d7267a",
+      "source_sha256": "3f3571481e280fdd960ec50ca9cbda184948b86b283c62af3ea6eb971848d84c"
+    },
+    {
+      "name": "20_LeakyReLU.py",
+      "problem_id": 20,
+      "prompt_sha256": "c185c0c9b6d1effc6f3c29aabb5ffcc4a33e6d570ad5062359e6b13117bc65d4",
+      "reference_sha256": "c86c1a63809f970bcc3121cd0a1656e6585acc635b6d2050c0c176299003ca23",
+      "source_sha256": "324f633b00a15888a798203317d76bd14287d50804c9b3f75f62b9e9cbda9345"
+    },
+    {
+      "name": "21_Sigmoid.py",
+      "problem_id": 21,
+      "prompt_sha256": "9115ef91eebff2a7fcb82c7523adcab17a81218b2b903644c40deded8def251f",
+      "reference_sha256": "fd8439cdb9bae61f34b87200f98c7c615aac97cbec208c3eca20caed58f2b864",
+      "source_sha256": "2220654dea1baaa2be7805ae74fc072b3c0a715d3bd6eb13098077eaf1fbe90a"
+    },
+    {
+      "name": "22_Tanh.py",
+      "problem_id": 22,
+      "prompt_sha256": "cc911f4e8fcea9ad93e6c5a0022ea5145661d8d5cfa73ad9a7fc353ca75c0428",
+      "reference_sha256": "9ddd8447b2625d2d2b1fae2d578f04da05f34feac1d6ecb0161c02aecd069a25",
+      "source_sha256": "d72fb7d9001f9d19b712ac2030187c7f9a123963ae00ef74db083268efd12c88"
+    },
+    {
+      "name": "23_Softmax.py",
+      "problem_id": 23,
+      "prompt_sha256": "aeb3526c02ffe25752ab19963c550070bdf8b10a3f2e88b4b178a39e411b37f4",
+      "reference_sha256": "690b877433f61bd1820e44abd172051bf03532fb5ce175cb6a245304419a7760",
+      "source_sha256": "4314753740f2f885486149f2449e04d463314dd0daa35a961e3b8b61bf334a8c"
+    },
+    {
+      "name": "24_LogSoftmax.py",
+      "problem_id": 24,
+      "prompt_sha256": "f1c8261591ad0915a86f8d193a515a22519159217a428cec487e592d656e8aab",
+      "reference_sha256": "2811fbb76d2a565179cfc5a82109405dd8b825ec0ccaf9bff662b71e8162d455",
+      "source_sha256": "e22665b54ec00bf7510cdcde13dec2d645721976f3e12486ca2bddfc875b3a7e"
+    },
+    {
+      "name": "25_Swish.py",
+      "problem_id": 25,
+      "prompt_sha256": "cdf5b0c385a53bcada847250d2fd01c9575b10b3f75212918c812f39ec6329fd",
+      "reference_sha256": "0682a2d38f7095cf3bd24eda60f9ee828d6fd80d692904d2f8a43d69b6c57841",
+      "source_sha256": "455a745129977ab79abb2ca0cee1b3aad5fea82ccbf2eac975185237ae275b89"
+    },
+    {
+      "name": "26_GELU_.py",
+      "problem_id": 26,
+      "prompt_sha256": "8cf1b889a963438abdc668bbff24dbebeb17db1fc98b32472af1e06b31c4244e",
+      "reference_sha256": "f8fef2a1cd98a50d63d9486225614260e5b4971a538aa4bcc77f115c71ef0d04",
+      "source_sha256": "5a63f7999287a10c0974b9beb591253b5b9c6d27d5d067583abad208dd322f6e"
+    },
+    {
+      "name": "27_SELU_.py",
+      "problem_id": 27,
+      "prompt_sha256": "91f25e4d1c36912f2173b908ac61ade8ac9dae51f14fcc31a45e9677d9eeab90",
+      "reference_sha256": "3b093420b8fb2d324c3ddd919266c09e2eb954e1edc404079123a881d9533e5a",
+      "source_sha256": "c54c764742a5ec1994ac41f9e4becae6f4ada027b1b554e7a5b31af6513e0b16"
+    },
+    {
+      "name": "28_HardSigmoid.py",
+      "problem_id": 28,
+      "prompt_sha256": "1b7189e74758763f143c91257add3c8868b70f8efb754f23bbf689a81bcc3137",
+      "reference_sha256": "4ed4781e7822c74ca2c6dff868a0d6b3156790fb850eb43937162cc3480f5058",
+      "source_sha256": "e8077a6dfbf48823180676e7ad6d45c28a8b78e29d68e6daa32be339318873ea"
+    },
+    {
+      "name": "29_Softplus.py",
+      "problem_id": 29,
+      "prompt_sha256": "167addcc5e18d4a82ac8e40f9f2b4b3c3a266c98718a7bac0e87736c2d6e41a9",
+      "reference_sha256": "0a67c4fa4792797831a33cd02daeae3cd40fdfbd5e34afe49e7961911ccece85",
+      "source_sha256": "7481cd5fb1ddfd951c6fc859e2aae0e37bbd6a8620377b83f7c6535371609a9e"
+    },
+    {
+      "name": "30_Softsign.py",
+      "problem_id": 30,
+      "prompt_sha256": "4560bdd730bc9127cebbd0e583302bc3a804b68d76abc74aa39d3367ede870fb",
+      "reference_sha256": "73e7b9afdedfa6cbb262046175a04fc3b1fb9461b07eedb29b954aa2c843eb43",
+      "source_sha256": "d549a64f573785690f590740d9850aa4b7a4a7c579790b1a3fa7ae1ac529effd"
+    },
+    {
+      "name": "32_HardTanh.py",
+      "problem_id": 32,
+      "prompt_sha256": "0b19518dac792f2591c6e2afd81a32269ff0a6089d99c53d92b69712d17ab556",
+      "reference_sha256": "d0ca77ad9e57acffa651d34df5a7f494febbca5d4d29e8785b152883b8d68749",
+      "source_sha256": "abe4bc7205002c762d007832256f6ac459f2c05a9643d084d43d98f78b7a88ac"
+    },
+    {
+      "name": "37_FrobeniusNorm_.py",
+      "problem_id": 37,
+      "prompt_sha256": "03af61707386502fb340a04fac471fbd5fac6f30d7f235b8c0926193c9cafd3f",
+      "reference_sha256": "753a0971d77317d0c626a4486fdb11a7125547142b48dcc0e6e8629aa243602a",
+      "source_sha256": "87c0d8e9d80ada38d30140c842f7d17d566c86852f1c506b8306827b94ca47b9"
+    },
+    {
+      "name": "38_L1Norm_.py",
+      "problem_id": 38,
+      "prompt_sha256": "faccc3a46a2ae1442f9d97fef90d2530776ae4fd157f114f6d783de699b9c937",
+      "reference_sha256": "ee06577874b39b73ed4dfaa99a169f577d87a1154ee8a5632c0261c05a9ad72d",
+      "source_sha256": "f6dc16b4edfc7a6700002794ccc3708caca2609eb2ef32126855ba8a09158204"
+    },
+    {
+      "name": "39_L2Norm_.py",
+      "problem_id": 39,
+      "prompt_sha256": "f619259ed1a8dfb2cec2cb0b0ce18bbdf22e7ce34fdc894381554cc960983b89",
+      "reference_sha256": "40249f9c3fd6d2ffe3120e0e93c8b272841910f4c4c0823fe63775331fe0bf6d",
+      "source_sha256": "0b483cf3c5c4c963163e8b0e388452f20679c41ac4201e1e4bc436949b8c146f"
+    },
+    {
+      "name": "88_MinGPTNewGelu.py",
+      "problem_id": 88,
+      "prompt_sha256": "da121794c6e1221579118660771e24fc194f0275d1857ca75d7f0a75c9e5ad15",
+      "reference_sha256": "f586db2ba482f198ee07b55ad798ba8d7ee937bcb7eaa3ca38a74ffbc98d92a0",
+      "source_sha256": "ae3a237ab91e2589255fdc9ef9b9cc4ace03a8d8afe51c25aef4c0a0680cdf23"
+    },
+    {
+      "name": "94_MSELoss.py",
+      "problem_id": 94,
+      "prompt_sha256": "747cd96caa79e69e0042bf1fcca024fc9e6844a60b0ff975e6585ebb7c22afa2",
+      "reference_sha256": "b6a65e34a94c8b99a72a5685687bb70b2ed9eff5b0d778d8fe77d18a5042f5e9",
+      "source_sha256": "538280e46663419892c0acefa6a8264976be2d0327eebd3a288cb4debcfbbe89"
+    },
+    {
+      "name": "95_CrossEntropyLoss.py",
+      "problem_id": 95,
+      "prompt_sha256": "8fc5feffe4f23e3c91ce8005bc8a1c53e0e79b704724c72bce7709b0dc79ebb7",
+      "reference_sha256": "3093e676aea4da80934e8645ab9e4881d3aa18bf2c9d8d696f490f670cd19e7f",
+      "source_sha256": "5c666d9e45fd6fcaf2690fabed98b2fab856e02c7fd94906a1d043776f5298f9"
+    },
+    {
+      "name": "96_HuberLoss.py",
+      "problem_id": 96,
+      "prompt_sha256": "d726e0c610bb28e616864e7ab7abbc09e243d112219a86eccf69a117549779d8",
+      "reference_sha256": "dabc36c08f0a5fadcd15ea896a54f36859d3b5ae7979ea4127828fca58f46042",
+      "source_sha256": "547112ff0b584d76f0d18a182440b9a7c212ab9e6925858f1e8930a0fe44c6c6"
+    },
+    {
+      "name": "97_ScaledDotProductAttention.py",
+      "problem_id": 97,
+      "prompt_sha256": "51550c35f5967f97b7984bdfe95026a8169f38d763ba095805ce91da27b69874",
+      "reference_sha256": "b55a565d865281b1ce554f66271e3a581a75c94242c039820f28585038c4b7ad",
+      "source_sha256": "735745270232c3b928377533e3cfebebdcddab44efc097d4968e1c4eb3984b92"
+    },
+    {
+      "name": "98_KLDivLoss.py",
+      "problem_id": 98,
+      "prompt_sha256": "6d857eaab6610d60508f1c72ae746c010bf252f1be943b26af11e691c7a12158",
+      "reference_sha256": "35ee8a5b26685980560a785af596e0680d13e5f6c2fd9a2c38fdb9ac371156cb",
+      "source_sha256": "2f253e58d23590369c5e860ebe09651eb96276376aa9db4e244c43264eb62ad8"
+    },
+    {
+      "name": "100_HingeLoss.py",
+      "problem_id": 100,
+      "prompt_sha256": "c843af95ddbc145bb4fcdcd031645dd6d695d28afdc1acae1c482d245d7cffce",
+      "reference_sha256": "ea9e3f9734e9bd947c70c4b21ef7b4dea98108eff9453628466bf9eb2d0e2505",
+      "source_sha256": "695acd3fbedece6b39112b5513816403bc47a28ad6f8503db8ea4471c9e675d7"
+    }
+  ],
+  "input_scales": [
+    1.0,
+    3.0,
+    0.01,
+    -1.0
+  ],
+  "input_seeds": [
+    731,
+    732
+  ],
+  "level": 1,
+  "selection": "empty get_init_inputs and no nn/torch/F calls in Model.__init__",
+  "upstream": "https://github.com/facebookresearch/kernel_bench_verified",
+  "upstream_commit": "3fdf6fec7372a4d0cb682635f00e7bdcbc55d50e"
+}

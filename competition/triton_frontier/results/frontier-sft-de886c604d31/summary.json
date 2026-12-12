@@ -1,0 +1,64 @@
+{
+  "arms": {
+    "step-120": {
+      "frontier": {
+        "cases": 14,
+        "correct": 14,
+        "correct_faster_105": 14
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 4,
+        "correct_faster_105": 4
+      }
+    },
+    "step-40": {
+      "frontier": {
+        "cases": 14,
+        "correct": 11,
+        "correct_faster_105": 11
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 4,
+        "correct_faster_105": 4
+      }
+    },
+    "step-80": {
+      "frontier": {
+        "cases": 14,
+        "correct": 14,
+        "correct_faster_105": 14
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 4,
+        "correct_faster_105": 4
+      }
+    },
+    "warm": {
+      "frontier": {
+        "cases": 14,
+        "correct": 0,
+        "correct_faster_105": 0
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 2,
+        "correct_faster_105": 2
+      }
+    }
+  },
+  "estimated_gpu_usd": 1.7294801507623763,
+  "frontier_heldout_programs": 14,
+  "seed_heldout_programs": 4,
+  "steps": [
+    40,
+    80,
+    120
+  ],
+  "train_programs": 40,
+  "train_rows": 120,
+  "train_s": 94.67371282703243,
+  "wall_s": 1245.225708548911
+}

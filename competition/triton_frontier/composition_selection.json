@@ -1,0 +1,136 @@
+{
+  "difficulty": {
+    "1": 8,
+    "2": 4
+  },
+  "excluded_count": 12,
+  "excluded_from_training": [
+    "drt-sft-1647",
+    "drt-sft-1655",
+    "drt-sft-1675",
+    "drt-sft-1748",
+    "drt-sft-1880",
+    "drt-sft-2080",
+    "drt-sft-2090",
+    "drt-sft-2115",
+    "drt-sft-2173",
+    "drt-sft-2230",
+    "drt-sft-2325",
+    "drt-sft-2352"
+  ],
+  "meta_summary_sha256": "f6629a2e2d0c9759de735d5945a08b83fe9dbf4fc04bffa12aa009ec8380706d",
+  "rule": "eight difficulty-1 and four difficulty-2 hash-selected bounded composite tasks; hold out every matching fused_operator AST; each primitive remains in training",
+  "selected_cases": [
+    {
+      "case": "drt-sft-1647",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.conv1d+torch.matmul+torch.sigmoid",
+      "prompt_sha256": "d92c76978b5ca2175c72858ab30179a62abb0bf2eb6a90ca24c8c3db08ebcf04",
+      "reference_sha256": "afb6c60088c15f2c7fe03b0e3904a518ed4ecd248589dabe6d3ecca0cdcb2593",
+      "structure_sha256": "039b4b53db3b7b9ff3ea234d436535d1d0fddf7342a78bc33da25c8046806747"
+    },
+    {
+      "case": "drt-sft-2352",
+      "cluster_size": 1,
+      "difficulty": 2,
+      "operators": "torch.div+torch.log_softmax+torch.max+torch.relu+torch.softmax",
+      "prompt_sha256": "d68b87b6725ed53b528f7fd62df7ec3ab2c52a2e88895ac167c98fce75aab4d4",
+      "reference_sha256": "eb8518d238160da8cccd954a72ed881507cd6d90357ac62a905ea0a7bf7ef545",
+      "structure_sha256": "a873f922b1d7560d7794f3eecee446731f461202cb970946caadfe0b77437247"
+    },
+    {
+      "case": "drt-sft-1748",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.min+torch.mul+torch.transpose",
+      "prompt_sha256": "0d93600f341f2f55da4e37232e0416503d8472919575d7637dcc00e18b228c05",
+      "reference_sha256": "ae7c35ee7fe49939fd6c716678499f9e0812145a85343073d8e3c0b402cb3cf2",
+      "structure_sha256": "92f6730f9bcb3db2a78720c0a90b330721e0fab95358a10da3c73432a0b11edb"
+    },
+    {
+      "case": "drt-sft-2325",
+      "cluster_size": 1,
+      "difficulty": 2,
+      "operators": "torch.clamp+torch.matmul+torch.mul+torch.relu",
+      "prompt_sha256": "77f053e7214e5234e9213c413f2a60e2c4f9686fcb9056ca44a6c5bce63a51e7",
+      "reference_sha256": "d12bf7b304416ef346bb199e9c5f9d1d6e68d7d3aa17f06eecd4bf5b3bb3a793",
+      "structure_sha256": "c557ef7420ac498aadefad732d3148ee8f7d21bac6d7807edbc9483c6029670e"
+    },
+    {
+      "case": "drt-sft-2115",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.add+torch.matmul+torch.min",
+      "prompt_sha256": "a8fa6b8304fd48797971ce52937dc9691a7dd9376faf30fdcb73ab97987e9a33",
+      "reference_sha256": "48d968ec1aa90df6844d73c15ffcdf6a51cec1c2c9e300271a07582ea0e9a380",
+      "structure_sha256": "41e317289a9b91fd7bf6b4cad1ac30e430e72ae68a7760edcf35ed590136002a"
+    },
+    {
+      "case": "drt-sft-1880",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.amax+torch.log_softmax+torch.min",
+      "prompt_sha256": "3588b0311f43aa7801d1ddd5e35f939e0952fde290e64306320f93df390acb8d",
+      "reference_sha256": "fcf23b7c39cdb8f205fa7870df856416312b22d9447755ba704355768d5deeda",
+      "structure_sha256": "414a6d0f000a18eb3039803a4e2b8a910492e80588b00912733ed955bec11c5e"
+    },
+    {
+      "case": "drt-sft-2090",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.amax+torch.mul+torch.transpose",
+      "prompt_sha256": "d4566b201576e7936577bc3528b47e7c01cd6eec0409f492c49de0ae862224c1",
+      "reference_sha256": "ce5d2ebd575b69821f176e87d4a20d7b08b2f99a45caf3760efc3e65c58b919a",
+      "structure_sha256": "04912f07818b6fa0f1fa0fc1cfc59d4736cddd957446d9f7e60a2c54e542c85e"
+    },
+    {
+      "case": "drt-sft-1675",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.add+torch.sigmoid+torch.softmax",
+      "prompt_sha256": "93bd81288865b34be3b0fdd9379663c0e903b45c7aa382c94b399fcfa9915650",
+      "reference_sha256": "6b6c2679c0748c00b14de6ca7581f50c2d780fd191961992d3f7d910fbfebcc2",
+      "structure_sha256": "01a45d0fe68965792ceaeb22c317176763a30946605805e8dbc39a9c6f30e39f"
+    },
+    {
+      "case": "drt-sft-2230",
+      "cluster_size": 1,
+      "difficulty": 2,
+      "operators": "torch.conv1d+torch.exp+torch.max+torch.relu+torch.sub",
+      "prompt_sha256": "4104fdf948f208c38cb760bbc8b508f2b2a661fdf65d133ded63c9f386367fc9",
+      "reference_sha256": "38953b11004ebdb20c0b2af922996059991f10384c2ad180d3cb61a468c497fe",
+      "structure_sha256": "5405e87459a3ceda0833419c7eb33b64349825c1f87971ffb98ef1f0026b57ac"
+    },
+    {
+      "case": "drt-sft-1655",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.conv1d+torch.max+torch.sum",
+      "prompt_sha256": "7f79f14bcc0dbe745a302d627a2d2227c8220b5d49799d84f0a6df4b950169b2",
+      "reference_sha256": "4ea5848fadf67f851f5a5b328b36ca32bb8fbca0c8626bd8dd7c73540074cbee",
+      "structure_sha256": "d24e9a117c9e9d5027e6b106893ee40079e4ea5c1672a522922018c7821809ca"
+    },
+    {
+      "case": "drt-sft-2173",
+      "cluster_size": 1,
+      "difficulty": 2,
+      "operators": "torch.abs+torch.addmm+torch.amax+torch.clamp+torch.sum",
+      "prompt_sha256": "82d5c896c520b4d607681cc92b3c2bb3a1bfb2ed33c76cb4fefe953f3ba19a9a",
+      "reference_sha256": "f4bea6437c60be6c8aa638722ab93d4053f68cdcdc662a4f753c90f6696a77b9",
+      "structure_sha256": "f6ca6383478b63e79d8f781a71140c4aa59dea177e740f253d14f26ab19b79c4"
+    },
+    {
+      "case": "drt-sft-2080",
+      "cluster_size": 1,
+      "difficulty": 1,
+      "operators": "torch.relu+torch.sub+torch.sum",
+      "prompt_sha256": "4b1452b934141c90fe5ed59bdc6b0e102c1d12ca9820518e06e837f81f527c6b",
+      "reference_sha256": "3e7bdacf4e9a824f40353cdf347041fdeee3b12f25388164d445fffd2f3ba452",
+      "structure_sha256": "eadd76fb27940d62093bc8164c494f7d253da91df5ff866ba720ca17717cee17"
+    }
+  ],
+  "selected_count": 12,
+  "source_manifest_sha256": "defa9068f78b3e264c0c4552371b831be376554fd9227ff1eb1718476ccb9392",
+  "within_selection_sha256": "4d09cdabd211d9b809b82e63925dc765f602cea68e612c3499cf53350c4c518d"
+}

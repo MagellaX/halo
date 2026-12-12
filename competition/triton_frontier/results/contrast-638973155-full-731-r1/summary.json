@@ -1,0 +1,98 @@
+{
+  "adapter": "/mnt/checkpoints/frontier-rl-modal-compiled2-full-s731-60/adapter/checkpoint-60",
+  "base": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "base_skipped": true,
+  "benchmark_baseline": "compiled",
+  "panel": "contrast",
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "results": {
+    "adapter": {
+      "cases": 32,
+      "contrast": {
+        "by_family": {
+          "masked_softmax_fusion": {
+            "both_correct": 8,
+            "both_fast": 8,
+            "changed_correct": 8,
+            "changed_fast": 8,
+            "control_correct": 9,
+            "control_fast": 9,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_layernorm_gate": {
+            "both_correct": 4,
+            "both_fast": 4,
+            "changed_correct": 7,
+            "changed_fast": 7,
+            "control_correct": 5,
+            "control_fast": 5,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "residual_norm_gate": {
+            "both_correct": 5,
+            "both_fast": 5,
+            "changed_correct": 5,
+            "changed_fast": 5,
+            "control_correct": 12,
+            "control_fast": 12,
+            "draw_pairs": 12,
+            "identical_code": 0
+          },
+          "swiglu_residual": {
+            "both_correct": 5,
+            "both_fast": 5,
+            "changed_correct": 5,
+            "changed_fast": 5,
+            "control_correct": 12,
+            "control_fast": 12,
+            "draw_pairs": 12,
+            "identical_code": 0
+          }
+        },
+        "pairs": 16,
+        "total": {
+          "both_correct": 22,
+          "both_fast": 22,
+          "changed_correct": 25,
+          "changed_fast": 25,
+          "control_correct": 38,
+          "control_fast": 38,
+          "draw_pairs": 48,
+          "identical_code": 0
+        }
+      },
+      "per_seed": {
+        "731": {
+          "correct": 22,
+          "fast_105": 22,
+          "median_correct_speedup": 1.5814776736582934
+        },
+        "732": {
+          "correct": 21,
+          "fast_105": 21,
+          "median_correct_speedup": 1.624548460257738
+        },
+        "733": {
+          "correct": 20,
+          "fast_105": 20,
+          "median_correct_speedup": 1.617946839148513
+        }
+      },
+      "resumed_rows": 0,
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "resume": false,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "trained_model": null,
+  "turns": 1,
+  "wall_s": 2475.625830554
+}

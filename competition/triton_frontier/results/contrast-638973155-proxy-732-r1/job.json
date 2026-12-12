@@ -1,0 +1,29 @@
+{
+  "attempt": 1,
+  "call_id": "fc-01M9KJXJG312AT346NNQPG6A2H",
+  "code_revision": "4b54633ac8217913d8dffb11b4fd974c1f2f3aad",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.eval_checkpoint",
+    "--base",
+    "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+    "--adapter",
+    "/mnt/checkpoints/frontier-rl-modal-compiled2-proxy-s732-60/adapter/checkpoint-60",
+    "--skip-base",
+    "--panel",
+    "contrast",
+    "--panel-seed",
+    "638973155",
+    "--turns",
+    "1",
+    "--benchmark-baseline",
+    "compiled",
+    "--output",
+    "/mnt/checkpoints/contrast-638973155-proxy-732-r1/eval"
+  ],
+  "device": "NVIDIA H200",
+  "seed": 638973155,
+  "variant": "proxy-732"
+}

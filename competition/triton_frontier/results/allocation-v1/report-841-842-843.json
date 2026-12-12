@@ -1,0 +1,2784 @@
+{
+  "bootstrap": {
+    "samples": 20000,
+    "seed": 128419,
+    "unit": "Paired over observed training seeds, fixed shared warm draws. Resample external formulas or fused families. Targets include 16-prompt and four-family intervals."
+  },
+  "cache_pairs": 330,
+  "decoding": {
+    "do_sample": true,
+    "max_new_tokens": 896,
+    "num_return_sequences": 4,
+    "temperature": 0.8,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "device": "NVIDIA H200",
+  "distinct_eval_pairs": 359,
+  "distinct_new_pairs": 29,
+  "engine_sha256": "6ffae1c14480e28537f3fe5f8416bf774dba4589064e5e878befe75352e3872b",
+  "evaluation": {
+    "841": {
+      "fault_retries": [
+        16
+      ],
+      "fresh_pairs": 12,
+      "fresh_prompts": 10,
+      "reused_pairs": 238,
+      "sessions": 11,
+      "verifier_s": 66.97966947
+    },
+    "842": {
+      "fault_retries": [
+        16
+      ],
+      "fresh_pairs": 14,
+      "fresh_prompts": 11,
+      "reused_pairs": 232,
+      "sessions": 13,
+      "verifier_s": 69.35880728800001
+    },
+    "843": {
+      "fault_retries": [],
+      "fresh_pairs": 7,
+      "fresh_prompts": 6,
+      "reused_pairs": 228,
+      "sessions": 6,
+      "verifier_s": 36.490367567
+    }
+  },
+  "input_sha256": {
+    "allocation-v1/draw-center-841.json": "5f83d7ae2bb899e25af1ec5e7bc3ea9545d462b1142c8518c04b596b8b558262",
+    "allocation-v1/draw-center-842.json": "63828eee4c973aefd40b7c83383bcecaedea22ad5bd5d37a8a7734b9655b87bf",
+    "allocation-v1/draw-center-843.json": "e028ce95c4f020ba2dff7669ee4e7bdb4bc7ba84a073968eb55b2ab3daf54ebc",
+    "allocation-v1/draw-uniform-841.json": "046729ddd1997968ca9c9201fc8c361fcc7424fb5115d7ff3749e554c000474b",
+    "allocation-v1/draw-uniform-842.json": "7355e450b32b58623315d67857c58098ef387ee74796f51f748456ccfcba4847",
+    "allocation-v1/draw-uniform-843.json": "45aef6433736f47abf01653a5bb7d09519d11fc0b9f7be666440788e3ce9046d",
+    "allocation-v1/plan-841.json": "14e5d096f7e3eb909f5422a34019ddd8df7f9b8d8b7b28e250231d78fe60a52c",
+    "allocation-v1/plan-842.json": "e24eb25438bc5e6220d49b2b7d47701f621472c08df2a8f6fe90ef3532b43bc7",
+    "allocation-v1/plan-843.json": "8c93bbbf06bae405ff99afd9ebed080d819411cec3fcd4eaa76beaad38254d4b",
+    "allocation-v1/train-center-841.json": "c4d9009e5af57280bd5ef3088e360d0e479df68cf9b79e0dc36ea6cacba1da95",
+    "allocation-v1/train-center-842.json": "90613132f43ad6d18e80f38c0725614d8a2d147b3f9409c27ec170b576ef686d",
+    "allocation-v1/train-center-843.json": "1c251ddd2c8aa552c4397256cfcfc70c11e4d3af02e1d569b09133e75c46de01",
+    "allocation-v1/train-uniform-841.json": "1bb0179498505d0136497a212bda00455a2d1a663391b25bfc697660f30cf877",
+    "allocation-v1/train-uniform-842.json": "0725a2aaddb251a5fcbf0e2ad995a0664b383debff568dd1a69662054a60bcb1",
+    "allocation-v1/train-uniform-843.json": "0871742710bc6b0f0670146150ceca406bb4ab176caa0e1ec23175cfa223f45c",
+    "allocation-v1/verify-841/007.json": "fdec279250f54bc4f58943d07ffa6ac565588b634a3c0d774c3f1a1f819322bd",
+    "allocation-v1/verify-841/008.json": "949ed9465cfb1c302cc53a0712cc95687a30520352e619247313d6ffcd2eb5b3",
+    "allocation-v1/verify-841/015.json": "540064f54999d3b9492c2f414b9a0ef9002ac01c95439cf3d827686a29d75f75",
+    "allocation-v1/verify-841/016.json": "152daa1920f9cf51ca595ad9213e4fbca9048a7d6556e0670237eb67a85674fd",
+    "allocation-v1/verify-841/019.json": "dedd875762082012e6c8ebc7d394c38c385d6a31bee1d31b193678d8f18f46ee",
+    "allocation-v1/verify-841/021.json": "c9d35d125d8d9440eb2cc401777843947abe16ce9d4370f480f4e07b7ff1852d",
+    "allocation-v1/verify-841/025.json": "049768164bc97796fa97ffb31c2c386b7d8fb9576c506c15625f1cb2f87e05b2",
+    "allocation-v1/verify-841/055.json": "ad85a5c704a13e187b2dbc00480840febf1a58eefdf8995d2c695116ba7a893c",
+    "allocation-v1/verify-841/057.json": "055b219a6bbbf19a6e7ad2d3d178fd2f0bb779ef2c9ad5ac77f3ba6c9680b243",
+    "allocation-v1/verify-841/064.json": "79beeeb619d08f82def7ab4121c019edd5ab74e19b1bcc71ee92c8a935c9274c",
+    "allocation-v1/verify-842/001.json": "da180d1d921a63ec4764900f17fae52b7a66b7cbf8e57340fc6f03b216a53dc2",
+    "allocation-v1/verify-842/004.json": "483961a5bfb5acc66cd7b755237d9f3c2800f08714353720923cea99bbbd0602",
+    "allocation-v1/verify-842/007.json": "a4f79506fdbe1c0bc7591c5157efe81a97f8e8338a10f38281ee5331c88cfceb",
+    "allocation-v1/verify-842/013.json": "abfbebd55b3e4cf54356c1a615a7140c7bfb39b2cbefd097a8ba48922d1d3526",
+    "allocation-v1/verify-842/015.json": "ed9ed2112b38fa9aab36d98b821d628326a125b8dd3a36465ad9f88aa7be2852",
+    "allocation-v1/verify-842/016.json": "10927e04148156509fa2dab103e0c0682f2d7503b55855ed3040976b227b4b12",
+    "allocation-v1/verify-842/021.json": "1b0e5d18438895fa198e3cec6114996b21cd18b0d61c82ab7c789084d6070559",
+    "allocation-v1/verify-842/034.json": "c0bb077a961a467a651ac668bb4847001bc0a2dc9d04fe5e33583f380e2dba10",
+    "allocation-v1/verify-842/040.json": "57b7c27840485d1ce01a2266088a664a088893bc0b12cc16535e64e73d84497c",
+    "allocation-v1/verify-842/055.json": "a2efa1673f2bec64745187a606adc9e1da3ba5119f75e5664736a92012cd4327",
+    "allocation-v1/verify-842/057.json": "6e8544124ce9d4518cd31e0876db5cc5062a2662059e0eddc7ec20ffa89eb8df",
+    "allocation-v1/verify-843/001.json": "9844d8a7d71cd8939cdf1c7957dea9d67e985406c952929b745faacd46e1697c",
+    "allocation-v1/verify-843/007.json": "f2d7f6453b3822427425d7648eb87f0c5e2e05faea25eae7a7d7b81c3190f1b0",
+    "allocation-v1/verify-843/008.json": "a4f844fb0f189df1b1b63b3cf8a4c687cdebda377508ae0cb62b4a22201d1da6",
+    "allocation-v1/verify-843/056.json": "0995bc7f358bfd475b74f421c40e59f13b9fca57c449f2393f3f2b448ed9e228",
+    "allocation-v1/verify-843/061.json": "c37358bd44c24511ba5c29fef16de6a15467baf03c81441536e8671fec88e5e4",
+    "allocation-v1/verify-843/064.json": "4c5e07a0bb1f535de5af9f1baba9a8ffcacbf9dad434b9140f9b1f3d2f409395",
+    "failure-v1/draw-audit-841.json": "a0413f0e85416454d8f5d2e6b90c471ecdc5040a17eaea95e1967a80c123ba83",
+    "failure-v1/draw-audit-842.json": "2a89af44f8b6b2a9cad9397de314078511d7588c1a118a4f89430a1ea2cb33c7",
+    "failure-v1/draw-audit-843.json": "fcd0500f25b1a868a009e68bee03fdb2bf3deb120689dcac3412a2f70cf3688a",
+    "failure-v1/draw-full-841.json": "2ce4edaf645cfeea5b2679825efaec365c372ffb1d3f194de0d9f4af1de646d3",
+    "failure-v1/draw-full-842.json": "1ae6bc2ae2265764b39c536e4e1102d0ae88144662fc29bc99e808756e360d17",
+    "failure-v1/draw-full-843.json": "4d538e6d77428a2e2f123eb6a4973d7e050702c3fe3e3e7761a99b10dce85c4a",
+    "failure-v1/draw-proxy-841.json": "a82f666563ed3205baed2cb8a22641e237dc4af3a3b52c8f0803b6b22378658c",
+    "failure-v1/draw-proxy-842.json": "602a4eb175d612a30437431f811d974f0d7c1aaa7f0207922801225f4901beb2",
+    "failure-v1/draw-proxy-843.json": "71f81b1157d9d3b37d9a5460cc8347c980eae7b0c4ff0e98fc0b44c75cf67e6b",
+    "failure-v1/draw-warm.json": "c88929e25a979d786f1746ff9254a5d70070c30eac3dde2467758d82cec7a703",
+    "failure-v1/train-audit-841.json": "112d19b4fc50714e62899438e9c18bdaf761940d8987e8aea5169f41b6beb688",
+    "failure-v1/train-audit-842.json": "8bc0011b389f839f384618b52cc0df8b8ee1ae169d89a8ef40ebd1bc74b40d74",
+    "failure-v1/train-audit-843.json": "c10cc6e821d50e94d4b6b24ac490f907e557670d142339c898bf7e69563efccb",
+    "failure-v1/train-full-841.json": "d490fd654fa7f06f1db329a5fc28d9340d7036cd5d0b5bfa25b5afc1790e5c6a",
+    "failure-v1/train-full-842.json": "16d68dd95231a49ae3e4ce1e51c8f4fb6146643ea24adb34910c04b113ab8d28",
+    "failure-v1/train-full-843.json": "f1817cf6b4bcc017526e78c6684782049269ff7dd246d362879d65e78a391cb5",
+    "failure-v1/train-proxy-841.json": "44c880922d88dc34eae30870697dd3f81636a3c0f01057e02c1b6963384373ff",
+    "failure-v1/train-proxy-842.json": "b2cc5c0603bcb19c68d2c7df9058e9b16632917569ea5955423dda63dd473127",
+    "failure-v1/train-proxy-843.json": "1639709e5e9d2585e2904333ab0a2e1878607459e55ce7f5013548fe7158a215",
+    "failure-v1/verify-841/000.json": "69bbb93172e7110181d7519064866a0920291e9840850bc6728caa096146db80",
+    "failure-v1/verify-841/001.json": "196f41f94eca79fc7a23a675c8aead9500d0adeef1e8542dc4536a50bb8ea787",
+    "failure-v1/verify-841/002.json": "889c66472532e957a8d00a3b26f7088f11e12b3e5ffba51e918c33a66f01843d",
+    "failure-v1/verify-841/003.json": "b345d8b935afe530982dbb8129ccf5fa3da36b850ec062bb131955e30c6bcece",
+    "failure-v1/verify-841/004.json": "38936e636d765387d4ada8e2dc1c225b3cc0585830bab60185b41b6299b8952b",
+    "failure-v1/verify-841/005.json": "760e7d99739505f33c0a4b9bee57ecf70b04d6c1810a2d3a7c8e79a357b5be89",
+    "failure-v1/verify-841/006.json": "3056012946dccb4261c5c97af524db97980321fc7515032c43911b5e50bd484a",
+    "failure-v1/verify-841/007.json": "bd54535cd6e554e68b90adfa45da34cee7494c8332e829b6f77c3b79c78482eb",
+    "failure-v1/verify-841/008.json": "8f5e2a9ad2a0193f4215c2c68bbaf4fa8e58180141c30a5b9e914d4d7cbba684",
+    "failure-v1/verify-841/009.json": "a12db0426278b1fc7d86973c0eb2c40c4178e33763dfd858817f66edbaaa09d5",
+    "failure-v1/verify-841/010.json": "56ed5bb7c7e45b794bd668763a7d50d645b76906e81c92df78e137f97febcb71",
+    "failure-v1/verify-841/011.json": "6e561506a69c5097569788edbb03b4bfbb5d480fbfcabd80023c8affd99ef544",
+    "failure-v1/verify-841/012.json": "9242a8ff9560c62ebd35ce010b8c33b9c0cf3c5f52ddbe8299faf33ca47bd1d3",
+    "failure-v1/verify-841/013.json": "7ee973df82c298259e2a2b03c514df44c7c8d71654c3fb6116431e2bc97bec0b",
+    "failure-v1/verify-841/014.json": "c779f85d40cd40a341458219be8a8914b4c6e9afb8afa8c8c146e016f6762bbb",
+    "failure-v1/verify-841/015.json": "90dfc697794b750e397442349a29829cb086c3728ca9cb83f6b300755df25471",
+    "failure-v1/verify-841/016.json": "e09dc97041d00c13ec420c0886a1bbe4f0ff99c4059f994bea18ab326dc754a0",
+    "failure-v1/verify-841/017.json": "eb1adebe799aa1aa54638e68c95b7750e6c6e5e6be7201ff82071379efc254a9",
+    "failure-v1/verify-841/018.json": "c5dab3e48d98b5396e823eba45aac677446588535cbd2e9e795a764a1078f7f3",
+    "failure-v1/verify-841/019.json": "d39eccd98f7ca0bdfaf1706116c6066cde9067c6b6ba541df2db055e5789fe5f",
+    "failure-v1/verify-841/020.json": "7fc9aecffe9114e7fdbe94e749b50383c3510e4bf64b6f4de4abfbb6d0271df5",
+    "failure-v1/verify-841/021.json": "36b5cf39ba7d56a5f98d7ef169e39e348836948ed135e2d1a8c6e528209d46c8",
+    "failure-v1/verify-841/022.json": "3895540591ecc2a972b00f61f5e544b9deb87f22ed44ddf881c7aa3abab99573",
+    "failure-v1/verify-841/023.json": "dd8ca9c569ce26156cafd6eb4ce8470850ad15fd0d9e988a9ed8f22ba0f93e91",
+    "failure-v1/verify-841/024.json": "b66c3f0bbf4191dfb3848f94905f93ff7ce7acec6aaa0036676c6eb3579be44e",
+    "failure-v1/verify-841/025.json": "450838791de0cafecd598245c6b951e38a15f243b61b65bc7925bb42a679c5b9",
+    "failure-v1/verify-841/026.json": "c1ab16f2ace6d08859f526bc80c11b0d9e2ca05f71a188304428906e9e157562",
+    "failure-v1/verify-841/027.json": "9c604c7ccf44bdb85cc5ca7d7131f41cdee4f133bb3c4123b3e307df100ebae0",
+    "failure-v1/verify-841/028.json": "5479845cd708bac10382b5ba1c34fd995782a9f3d111a768cfee2e5227fb9fa6",
+    "failure-v1/verify-841/029.json": "4d72ea50e257c98be5edc2ed351e704af4b27c9d104e17d8e3d0bf1156a9ea8e",
+    "failure-v1/verify-841/030.json": "8316c4449ac014a3acbf6492b2b2e1d4bee2bb2f30dc3f2c7b8b30fd34e2bd7c",
+    "failure-v1/verify-841/031.json": "9921b4799ec89c7839c2ce75d5784cf06122b467021465ac2a6aa5b3c8ed7af2",
+    "failure-v1/verify-841/032.json": "a9ddfb497407459ff366ac50e046c72c600730b278938ac3188112f24e032723",
+    "failure-v1/verify-841/033.json": "1e290236c44069e8741a7b8a8b399c9c443c90f5c06c97480977b4bf5baccb23",
+    "failure-v1/verify-841/034.json": "3bdb35124294d69db522943a77b644e36612b6d4428a63cd7e9e3fe7ae1a524b",
+    "failure-v1/verify-841/035.json": "5da54983be70b08c7372eb4f2aa97ac6de94ac7c5e36872f83fa88612779cb00",
+    "failure-v1/verify-841/036.json": "ef64bacf73a096f174a95029fc3bac6ac78849502627e008507c3190eb3982fa",
+    "failure-v1/verify-841/037.json": "27ee020a2248c445425b4281b406d50b89134568dc10335183ab0d9616f8a109",
+    "failure-v1/verify-841/038.json": "54a5d9fe52f83d7ab5a0448487db2f6decb2807944c53dccb68bfd4a9b25fcdb",
+    "failure-v1/verify-841/039.json": "b9bea98490e7f44361b9d805babb990ceec8035693fd6eeaf360a47dcdf2ba17",
+    "failure-v1/verify-841/040.json": "d1d90b65affc57160ec13435009ab5b035fe5830abb614f5161ed5b4c8f75a44",
+    "failure-v1/verify-841/041.json": "d37ecef384176ae9fc5cd819e1a7b1807487e8913013bd7b65b9b2bd1e5da5e7",
+    "failure-v1/verify-841/042.json": "5fc697d6d9c704e1a6a02b5507b410b6e198ced18ea0b5779d0b28002b5bad26",
+    "failure-v1/verify-841/043.json": "4a118e04b07a2e33c0f61246e47af2446260e4275b9635cb333320b7d452f95c",
+    "failure-v1/verify-841/044.json": "900846f1071d5a83c3f698f24e82ec358631a2331276179a2af15257f288931b",
+    "failure-v1/verify-841/045.json": "613dbba2e983737bd30bc19d404084fd274e3c13ee87f9e9943c4a10b6d70acc",
+    "failure-v1/verify-841/046.json": "8edba9f78ac74db1685fd649f253b4e790240674a163499c2d0be02c8671d2df",
+    "failure-v1/verify-841/047.json": "2f056e23ed4e9aeb5c85a4a331ddffe48c0f998f23047f8e02cf516852537cf0",
+    "failure-v1/verify-841/048.json": "93c68cb1eb8c61ecf9349554234d207714727938fd659bd72a1c8bd355164b50",
+    "failure-v1/verify-841/049.json": "c4e086c6961d7fe17d28982dc6e59d47a2ab569cc457748871a29f380f366ae2",
+    "failure-v1/verify-841/050.json": "0a17e75a3c7e69f58ccffb8355881fdaa3855c75b2aa535673b3080bba5550ea",
+    "failure-v1/verify-841/051.json": "960b92ad31971b194d0b54e7bf78910d0d4d851f757d1f4ae34cf8b3ac9acadd",
+    "failure-v1/verify-841/052.json": "e74dc1994b80d57762592313a3d64733f7ea2823f7d42218f2de0693b482feba",
+    "failure-v1/verify-841/053.json": "0fae248a311ccc39da6a348042cf15258bb7a6faee77a4d4d836c82c709cace7",
+    "failure-v1/verify-841/054.json": "885b8d208ee2b29fa3b416f481b3c594e702f4aef12b91b9f384c90981dd7d1e",
+    "failure-v1/verify-841/055.json": "21592f9350f30a4976565f7e950e36ed768cecb296aafed190be13677a2aefdd",
+    "failure-v1/verify-841/056.json": "dbab5997d10ba26115aae994a46555b36d4298fbbf7f34673acf41659ab1c2de",
+    "failure-v1/verify-841/057.json": "a533b92a5a0d298cd3c7391adf9c24ff5db2ba86761133ea5514e9f12b1a0eb2",
+    "failure-v1/verify-841/058.json": "121ae09f0699b045d9eeb5da2ab10e30139828b84c4627a72d813a3c90255829",
+    "failure-v1/verify-841/059.json": "ba6fde908f2c866fc581fbd4b37708c13be4c17c354b6e1e284d541f356aec1a",
+    "failure-v1/verify-841/060.json": "b71a193cf6777e677ef08b0a23f12fec405554accbf9df57af2ac31105fb9ec4",
+    "failure-v1/verify-841/061.json": "3c7b7ffdb22283fe83eb407956c0d9bd8768ccc0daf072312599a538493b3c53",
+    "failure-v1/verify-841/062.json": "ae866a4b1848b97b16ca6189207c7eef045131893389547ad26e66bb95a37fa9",
+    "failure-v1/verify-841/063.json": "798bff16b494da5e23754e08bd8ce9297ae51e72384275aae34bb7f0cd4fb718",
+    "failure-v1/verify-841/064.json": "fc3716643b5ad0ea6df33a7d9a7fc36ffdefe0efeb67850fd46559525e7a297e",
+    "failure-v1/verify-841/065.json": "04580198aa6aebfadf55cea0215becfb3aa6e30899c7971c624e465e0d6ce8bc",
+    "failure-v1/verify-842/000.json": "97031a0f38286436b7e8019a74b18d63ea92bb1a5b536fef02da393e5187568d",
+    "failure-v1/verify-842/001.json": "2aea452df9a8d8448e9adbe364f09483465e84ce02d0c9b007d564dc5b021c24",
+    "failure-v1/verify-842/002.json": "7956a1edc71319e11bc15dd0daef346b7b7b4b3e8a88213e05b83a6fc6869f13",
+    "failure-v1/verify-842/003.json": "cd8217a554bd070ed1e4376e2b98046e5ffddb07dc3c7034ac21205c374267a1",
+    "failure-v1/verify-842/004.json": "b18c018dd4cd46a893441541cb9a1d4ed8e1a9b8a49161efc2adcd9d87d44e3d",
+    "failure-v1/verify-842/005.json": "f956d17835fa251061d64b919fe7bcda9165840b6aff84847a065753c5075fb0",
+    "failure-v1/verify-842/006.json": "f96d48949e863ce3047cd1e201eeb3ed93f9b0c780088f2f3bb9549ab488a737",
+    "failure-v1/verify-842/007.json": "fb3a34df739556efa0e0afe292b98f017e0be90fb7de679e05da90131a24d0bb",
+    "failure-v1/verify-842/008.json": "182a52fb08e9fef47f6363f29e915be78390a7f6b4a11af125a157d41cfbcd53",
+    "failure-v1/verify-842/009.json": "c7c21d780eac6c746febf3bbc8150839643569fc7c810b331746eb882f54e16a",
+    "failure-v1/verify-842/010.json": "5f454b32351a3214617ac4f2fa6879734b6a5508946db7d6626a42943d7373ac",
+    "failure-v1/verify-842/011.json": "599634e5fe6c29939a6a9bc705e97f3232a170efd2b95e808f70f2eab119fbe0",
+    "failure-v1/verify-842/012.json": "83b2f0282ded4eae5833722ae3a54a39f794a0b243b41cf2f2a43440d47dbf51",
+    "failure-v1/verify-842/013.json": "94826753f66d1335fd1e2da35d8576f649ec254f689b9336a46ac7843738a5fb",
+    "failure-v1/verify-842/014.json": "df0fe84c9a3afe670fa7b9dcad32c422a90815959fa314fc2486a6ffeeec18db",
+    "failure-v1/verify-842/015.json": "dddb89b10ada97229586c01cf8f6367d71cbf864f12776af10c8c7351ebec5c1",
+    "failure-v1/verify-842/016.json": "1ca125b21ba1ce573932506f0fbcdced57a7344d74f451a696178f235b6c6742",
+    "failure-v1/verify-842/017.json": "0091b1454319b15ef26d0da3a883b1cb278e333ccc536f67ce42aba5b0e62ecc",
+    "failure-v1/verify-842/018.json": "7af070408ebf3ad15c7d49185931e452024e5a72fffd522497cca65f4e4844a8",
+    "failure-v1/verify-842/019.json": "a4f638c18218d2bea67c2e2f08b66a13934e5708bfc6b2a606347d391ff3fd91",
+    "failure-v1/verify-842/020.json": "7127da4d899782973d455362c8c8a43e2807afd4f94cfc381ad539cbc9389397",
+    "failure-v1/verify-842/021.json": "d31616ce5dd601f10c0255d10646684f2c9360c48ec21fd88a42f4a8a72b3484",
+    "failure-v1/verify-842/022.json": "9ec6f4efd3eecd1bda4ead7d26607d4d3d3de61573a77342c29861202a94718b",
+    "failure-v1/verify-842/023.json": "207187c4f4fb884f1a99e4f8e69c11b7be26dfd6bff7a673f423b73363c01e34",
+    "failure-v1/verify-842/024.json": "cbedca307b9271f581ce5df5c1d91df9c8789462c9225fb2627d07d237069d28",
+    "failure-v1/verify-842/025.json": "ad18a5a90b5452b03e776a8e06b479b752831441dde7daf53877e13bfb29fcd5",
+    "failure-v1/verify-842/026.json": "0f348d4302bbc208c6ac0d754a91079484218c0cc2b4ce30efdbbb8b0bc2e028",
+    "failure-v1/verify-842/027.json": "5b3d188b0cd1ed6895a943beaa869e85c6a81822e4397876f6c0b8f0a0e8fe63",
+    "failure-v1/verify-842/028.json": "38d3c232bc16d75ab7422f8d4325cbb0080c3a3f76b6b2faa70947ac9b4f2109",
+    "failure-v1/verify-842/029.json": "1a66c7a1ecf04a3e3a6141e46a862036d564fc955fee13e5e157b99fd882f6d9",
+    "failure-v1/verify-842/030.json": "4907fe31e257dc65fcc448e6268dcd7f0f661dc97f314774381c9655f60b30d2",
+    "failure-v1/verify-842/031.json": "1e882710a65721b2734cc99a3c3dcae87ebb9f12c285c270f7550860d953fdab",
+    "failure-v1/verify-842/032.json": "dac9ea647d20d0a259d49b8c2026db7dd07604722413fba1d39d9bae40e9b596",
+    "failure-v1/verify-842/033.json": "94e47058f0b615c103d6fc41fd702d2eeead1b790e42ec1fa5015b9410da023c",
+    "failure-v1/verify-842/034.json": "bb3a2fa3cb1848e674d07320ec16c69de3b62e3715a2d6c77350dfd76cd255a6",
+    "failure-v1/verify-842/035.json": "7631a973967dba1c3316cc57cafcc25af22b77b0f171ba51118028fd425f22e6",
+    "failure-v1/verify-842/036.json": "c00fbd6e4332a7578c3061cc21cddca07133dc76a83e9fd2d00321bbe7f61161",
+    "failure-v1/verify-842/037.json": "24c1c265889b37b5288ba1fd3f136ece1a0dcb7ff1b8e4ca64a26900b5769e44",
+    "failure-v1/verify-842/038.json": "8388eaa7ad3db28bc1622b61d85bd8be5efa0e24a2e972799c90b28da2396b8d",
+    "failure-v1/verify-842/039.json": "4dc93ca7d1b8dbdc6e45127681fa7ae1e14c64cd07e1a6bab44cae1b8419dc55",
+    "failure-v1/verify-842/040.json": "dd1153a99103bb763bcd9c6b7235bfd44900a905f4c1f525f7f6c72bc99f992e",
+    "failure-v1/verify-842/041.json": "373c813ddf4eb880d1800c9f6b4d46f985a01af40e11ee2a81e0e1b51bf20de3",
+    "failure-v1/verify-842/042.json": "37e9abc998f2f6865f9d4174598343e738534d9efaee3187dec2a1270da40701",
+    "failure-v1/verify-842/043.json": "fd5bd3cdb515e5d9ed89a8487c5fce844a4b956ccf1b983ef1f1ddf686e6e335",
+    "failure-v1/verify-842/044.json": "69aca4917e759f0044cd2d8e2002c3e75850d716b5e7c9329c413dc73664b1ba",
+    "failure-v1/verify-842/045.json": "2822af816a1a49d2940740e3fa7f131a59141c44a2e73404d19243319e6f7aba",
+    "failure-v1/verify-842/046.json": "16d3a650b164c9fd374c7233aedbe204be9e50e755fa2540076b6f20b30734d3",
+    "failure-v1/verify-842/047.json": "c754836a2d9e65216c05e80c77c426bd501c7e3268a46d93b23c33953ff5d9e5",
+    "failure-v1/verify-842/048.json": "a31cf90efdaaf35fc615498b6ecaf127ad6977b5e6030e94ff555705be7e405b",
+    "failure-v1/verify-842/049.json": "d329ee2b8dbea44db2c5253d63bea72a15c880ecfa2d28ea5179ad1efe1bee79",
+    "failure-v1/verify-842/050.json": "ea55d26e4857297fd84056b65533532fddfab396dd2d401628ad2d80cee7ee5e",
+    "failure-v1/verify-842/051.json": "207042039483b89bfa689f2b85280516b538200afb0eff8f81b8794c87137e76",
+    "failure-v1/verify-842/052.json": "42d39fe72f9c21d37d6c6fbf75aca9bbc195f8bd7608a4e3cf9996fed25509ab",
+    "failure-v1/verify-842/053.json": "73a548e6cdb2f997b6f05865634af2069871743b30c5f94d76334011d070c0a2",
+    "failure-v1/verify-842/054.json": "ddca4d3926e654d8e4847535837117959da4b99d4141c6c537321741bea900aa",
+    "failure-v1/verify-842/055.json": "9e9bbe0fe86b9dd5871bdd2f94477fd3c4d72a3d2c6e40cc11d44e0dad2433fd",
+    "failure-v1/verify-842/056.json": "11966d44cc5cfeec025b1a8df49b9e85ddf2cf758b6f6d37b946cad24abb1bee",
+    "failure-v1/verify-842/057.json": "1ee16b17924c144f9e076dc13e21849c0b14601f3c79be0ee2c1c23b7ce74f8d",
+    "failure-v1/verify-842/058.json": "db3bc701c92c8d6d4feac69b1b4ed8744c79f0d3401cbe4cb24b6e8095b1da8f",
+    "failure-v1/verify-842/059.json": "a9994f52dc33e8253af60a52d8a78bd92e43add40f2f8f8d169bf439cc082442",
+    "failure-v1/verify-842/060.json": "eb4740ac2c2ef4bc094e73294a622fc58e3873b658a165c6f4369b1e81dae106",
+    "failure-v1/verify-842/061.json": "966e2adc16fdafe004d7ce1447bc22f909dfacdcd720022ad2b47ca3b7955088",
+    "failure-v1/verify-842/062.json": "8a759fbabc1af8a3240f120f45ec1f5df5dabe10d73781d9aee4eafa750e7c1f",
+    "failure-v1/verify-842/063.json": "441676acc86839a9ec839bed4098e30f23adf1719e3d186750de514b04bc032c",
+    "failure-v1/verify-842/064.json": "96b234986841485938d0aa69691baf9734986e17c2d3a868e4e2818dea1a4191",
+    "failure-v1/verify-842/065.json": "c846fd2af57b9cf09ae7961912a23870dae30cf995aa33c566618a495956c7d0",
+    "failure-v1/verify-843/000.json": "ed1dd098f067aa1d5dce6c3d7700c4cc69d35801c187b76d76fb6d946fa1b9c5",
+    "failure-v1/verify-843/001.json": "0236a12e372d6fac2cffb2f51fe72c5b398ba2e509df6ead937004b5e89da5c4",
+    "failure-v1/verify-843/002.json": "5e92c89f11061dad74558c0c3c04caa4daa207e46a0e32821063b5ce3b81a42b",
+    "failure-v1/verify-843/003.json": "e1a09e49daf5be44afc5615a42ea7481f39f5ccfe5d16b0209fb9742ab222051",
+    "failure-v1/verify-843/004.json": "6ffb0b847ff48bc44eb56e023bebedbd9e3cc013cfa935fedb5bc0bde129567b",
+    "failure-v1/verify-843/005.json": "efd41d12ec00edd040d23252c8311202396d9e2760a7cf8b18c2fced7e3a4c84",
+    "failure-v1/verify-843/006.json": "9bfb74c3bf6d8e315f110c1e55fe4043bc61b3b46a856f6162e9632750a0b82d",
+    "failure-v1/verify-843/007.json": "4cfc43673c5508b00f942344b20743ed0c54ac48aa25b4df8cf028b7a13dea73",
+    "failure-v1/verify-843/008.json": "e3a4006972be74cc6ee23590c814853d633e8fb52799a7b24591bd7f2bd9deb1",
+    "failure-v1/verify-843/009.json": "973f959b1f432da5fb26949a17c0925f839e0c076e9098e4ceeefe2105853530",
+    "failure-v1/verify-843/010.json": "695e221b678b7d8d3263b71aabce31b0eceb41baf0a16004c0f1aef4cd72b9d3",
+    "failure-v1/verify-843/011.json": "4711b16b684813a5b8dc8d404d3d73113ba95703387e565d0bc8f8812222e684",
+    "failure-v1/verify-843/012.json": "43bdc7210d5db394851c6723a6a3404898f289559e86f2c91b0ff3bf9eb4741e",
+    "failure-v1/verify-843/013.json": "dfde5d349f6837652115e16e0fe02765b594076f25159cb2689f147e859bf2cc",
+    "failure-v1/verify-843/014.json": "5c38f9d9b8b4bbdcad9ef112740a8af8b1724e45a1fe8aa6e83af2609eec2a86",
+    "failure-v1/verify-843/015.json": "a64e42ed323e591ec406e245b403944ef86df6a199bf71e9aff465f6090b2fef",
+    "failure-v1/verify-843/016.json": "c7a329ef1b8020295ef94b5aa4a669a5db33ce9e402acd931a5086e768edd99b",
+    "failure-v1/verify-843/017.json": "46bf637c241e6ea0e112c49d2a233447e4161bc3b45d0656257d957921548b86",
+    "failure-v1/verify-843/018.json": "7a2a9f16513ac185fe864f019df36a14b39014b072bd873b3fcc3faaee03957a",
+    "failure-v1/verify-843/019.json": "52b641d2b13506e87ff441a12aef41e0b6c69dfa13e2e4e1ffadb8a7dc5aa98c",
+    "failure-v1/verify-843/020.json": "e1f9194fc49a9dc244f1af2d52bc9ec1978b7483a96e44f7c1ff32349a032d13",
+    "failure-v1/verify-843/021.json": "388e1d391f61f8fc8287f0f7c527a22de0b1160dda5df4a62563d41e7b160c94",
+    "failure-v1/verify-843/022.json": "ff0834743b33fd5c2429185d6e71bd6ca68ef6a18462187f24775ac5926bbb3c",
+    "failure-v1/verify-843/023.json": "14a85550e1883ceb96ab0935c1b5056794eb0a7364496419aac78714a2e738d5",
+    "failure-v1/verify-843/024.json": "f5e194031a1330dcc33ee0a20362c7ccf0262ed2cc7c50ba35337b6dd6d9b7a1",
+    "failure-v1/verify-843/025.json": "db254f999c6623beebdc7fa36560c9a9825f52fc12ae8d6cf3eba61bbeeb0be4",
+    "failure-v1/verify-843/026.json": "8b96fc7a79e045424844d9e3310a695ae90cffc2cade7d451301cc0bc9cacfa6",
+    "failure-v1/verify-843/027.json": "d6bf43eebeeeeeb06b010bf439c2e4fa9a0e7e3dc3695cf7cac22c579cb0a50e",
+    "failure-v1/verify-843/028.json": "b2c2caef73e37a43d7bc90e27d1ab801eab425a158cfc4cf959f0e5fb38d3eef",
+    "failure-v1/verify-843/029.json": "fdd48509f211d7eef55d98dca9229a3909e0cf5bc8249cd455dd3b00d9234d44",
+    "failure-v1/verify-843/030.json": "d1494d7564e84cf10f9ec6fd41e07914d05a275bad8591af1f3ad31948323276",
+    "failure-v1/verify-843/031.json": "05c15cd34468856e91076549fd71d0fbf548adfb29c669722387fce8c8c0a468",
+    "failure-v1/verify-843/032.json": "d3184f3d7c44918b1ea035b47bccb330274e562529970c11fc477aa31df5f06f",
+    "failure-v1/verify-843/033.json": "e7ce9265f4409a64d78263cc72ebc1447d2478c047d02f3aad9026d084209f29",
+    "failure-v1/verify-843/034.json": "b8486adfd6a8a79a3c4b98c46e0871b06d4aa41dbb63281fb338c3c47f41cbab",
+    "failure-v1/verify-843/035.json": "dd2dea01b9fb909a9ad5ea9425a435ebec812432007dd07df670c34baa1fd52d",
+    "failure-v1/verify-843/036.json": "29090b2b02845ac895c693ec7fa01fc04dcd42f2ebb66e8d0c5dc38cb43ebba7",
+    "failure-v1/verify-843/037.json": "6337eb4818fc63a2cd185dee12ca1a96442c858ac95e8e33355d0390ddbde838",
+    "failure-v1/verify-843/038.json": "1d254411a1a36876e63bd4d00572a12f7324f04ade42812f8f96135021a7c0e4",
+    "failure-v1/verify-843/039.json": "157c3623e20cd6563f3ba08a1be5dca2c4df42f5fe624e525a9b5cf516a5a8f3",
+    "failure-v1/verify-843/040.json": "8ad54590bb7b987026225d6bb2186572fc3b8063da32711ea44cdd0ef359cceb",
+    "failure-v1/verify-843/041.json": "1cd95dd3cba7d7f4dbee05c42f7170bc66984304cfa28abd73653ce02cfc6a57",
+    "failure-v1/verify-843/042.json": "9f393398bf3139e9896ee783340b997314bc711adb613e415bfce474aa00c0cd",
+    "failure-v1/verify-843/043.json": "726a30fba758316fe986d1cc50a653bc339c65c3c532a0f2705f836aba7ce1ec",
+    "failure-v1/verify-843/044.json": "b19c1d1ca1f14fe3709a644534f43693fec8fd79797516be2b212dbc82ebc60a",
+    "failure-v1/verify-843/045.json": "41d657705b2ef7ae68e57d556fb9033e9e3d32e54745d3c49a001ee29a7b2a47",
+    "failure-v1/verify-843/046.json": "e095a9c2a0e075ed53684ac98c020d24004d6a1e662403884770d2a57cda5658",
+    "failure-v1/verify-843/047.json": "63f02dab418cc2d7bff6722492072e48b69ca25343d11d0c5ef605dcb045eef0",
+    "failure-v1/verify-843/048.json": "a56ddfe42f0a1c9d1477d4ba06553c4882099a89d6ed4ef163fad01173a92865",
+    "failure-v1/verify-843/049.json": "d325e718ac36e9ad56b9e45e7eb81097d6476d37aa8b093234725a709e2bea7e",
+    "failure-v1/verify-843/050.json": "36d4cb024f03d2fbe439cef08d33c06ce97ace554d1203ce9adba0bb6e879ff0",
+    "failure-v1/verify-843/051.json": "6e44e824572d001c75f2ee3a5e1fcaa29a00caf93bc7677276ac81be7936e0ae",
+    "failure-v1/verify-843/052.json": "4e6a3153be7fa332ef89defad7bcc02b04fa42bc9800c9c3b9d614e5761a7707",
+    "failure-v1/verify-843/053.json": "91014b6fd52d4f5e85f6f7aaed8c9c59e363364f3d6b2883622550c479c9319d",
+    "failure-v1/verify-843/054.json": "ebf7bfd77f8ed1f1e9348de887fe1d33a79d645f6a0d4d80e69c25f98a1cd255",
+    "failure-v1/verify-843/055.json": "255b6a2e3c2e63956dcb2c70ebb63a16e4c7da88bd833aad3aa07bb5b4e01885",
+    "failure-v1/verify-843/056.json": "398961d382093f81bc63a431c06ab501477254ed88cf09c2c8d69230d76438ce",
+    "failure-v1/verify-843/057.json": "23d95c9adf1ab78d6d4d437d04ac006f1ab5315d7571a966e6323e2f9c49d8f8",
+    "failure-v1/verify-843/058.json": "d7eba30002f669f33a32e4290fa3b110d4869b7cd86716f10fbf043c85b5e643",
+    "failure-v1/verify-843/059.json": "29b9d26b82bb270369d4537fdd8ebbd5b59fcd567f6277b0e40ec19c69d5d25e",
+    "failure-v1/verify-843/060.json": "818108928cfd2866d8e415f42f6efc7235d2a5d9cfeae80e3328d4c19c58ea87",
+    "failure-v1/verify-843/061.json": "3cb252fa05c870e086bbb35643579751d49cff0d28d452d9d5945820e92d3ae6",
+    "failure-v1/verify-843/062.json": "bf34cfb8239fa3897c02a982067afc82c358d6af34dfafe4eb93e6d1b5f398df",
+    "failure-v1/verify-843/063.json": "e7150c12153803b01dcfe24ca0c93628d8f5b0cca02f4af6ee491fc17832d80f",
+    "failure-v1/verify-843/064.json": "bc455d4d817e20d6dd4194d999e15e5e0d4372906dd3e59f3b08c5cb7b5cb02d",
+    "failure-v1/verify-843/065.json": "9cf5636852ab87c85945f7b852d27b2d43ff9ae0bc497cf26ba6c3c865635ac8"
+  },
+  "model": "merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "panel": "1465cc15dbaea8a3774ae2a5b7c12aa243012d31d00c5ce4248d92dcc40dea21",
+  "panels": {
+    "external": {
+      "center_lower_bound_nonnegative": false,
+      "center_matches_or_exceeds_full": false,
+      "clusters": 18,
+      "counts": {
+        "audit-841": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 60
+        },
+        "audit-842": {
+          "any_correct_prompts": 10,
+          "correct": 31,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 63
+        },
+        "audit-843": {
+          "any_correct_prompts": 9,
+          "correct": 31,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        },
+        "center-841": {
+          "any_correct_prompts": 9,
+          "correct": 31,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 61
+        },
+        "center-842": {
+          "any_correct_prompts": 9,
+          "correct": 31,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 61
+        },
+        "center-843": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 61
+        },
+        "full-841": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        },
+        "full-842": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        },
+        "full-843": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 61
+        },
+        "proxy-841": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        },
+        "proxy-842": {
+          "any_correct_prompts": 9,
+          "correct": 30,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 63
+        },
+        "proxy-843": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 61
+        },
+        "uniform-841": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        },
+        "uniform-842": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 60
+        },
+        "uniform-843": {
+          "any_correct_prompts": 10,
+          "correct": 32,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 59
+        },
+        "warm": {
+          "any_correct_prompts": 9,
+          "correct": 30,
+          "draws": 72,
+          "truncated": 0,
+          "unique_sources": 62
+        }
+      },
+      "differences": {
+        "audit_vs_full": {
+          "ci95": [
+            -0.023148148148148147,
+            0.0
+          ],
+          "delta": -0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": -0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": -0.013888888888888888,
+            "843": -0.013888888888888888
+          },
+          "ties": 214,
+          "wins": 0
+        },
+        "audit_vs_proxy": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "disagreements": 2,
+          "formulas_down": 0,
+          "formulas_up": 0,
+          "losses": 1,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.0,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.0,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.013888888888888888,
+            "843": -0.013888888888888888
+          },
+          "ties": 214,
+          "wins": 1
+        },
+        "audit_vs_warm": {
+          "ci95": [
+            0.0,
+            0.046296296296296294
+          ],
+          "delta": 0.018518518518518517,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.16666666666666666,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.16666666666666666,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.027777777777777776,
+            "842": 0.013888888888888888,
+            "843": 0.013888888888888888
+          },
+          "ties": 212,
+          "wins": 4
+        },
+        "center_vs_audit": {
+          "ci95": [
+            -0.013888888888888888,
+            0.013888888888888888
+          ],
+          "delta": 0.0,
+          "disagreements": 4,
+          "formulas_down": 1,
+          "formulas_up": 1,
+          "losses": 2,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": -0.013888888888888888,
+            "842": 0.0,
+            "843": 0.013888888888888888
+          },
+          "ties": 212,
+          "wins": 2
+        },
+        "center_vs_full": {
+          "ci95": [
+            -0.027777777777777776,
+            0.0
+          ],
+          "delta": -0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 1,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.16666666666666666,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.0,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": -0.013888888888888888,
+            "842": -0.013888888888888888,
+            "843": 0.0
+          },
+          "ties": 214,
+          "wins": 0
+        },
+        "center_vs_proxy": {
+          "ci95": [
+            -0.013888888888888888,
+            0.013888888888888888
+          ],
+          "delta": 0.0,
+          "disagreements": 2,
+          "formulas_down": 1,
+          "formulas_up": 1,
+          "losses": 1,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": -0.013888888888888888,
+            "842": 0.013888888888888888,
+            "843": 0.0
+          },
+          "ties": 214,
+          "wins": 1
+        },
+        "center_vs_uniform": {
+          "ci95": [
+            -0.027777777777777776,
+            0.0
+          ],
+          "delta": -0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 1,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.16666666666666666,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.0,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": -0.013888888888888888,
+            "842": -0.013888888888888888,
+            "843": 0.0
+          },
+          "ties": 214,
+          "wins": 0
+        },
+        "center_vs_warm": {
+          "ci95": [
+            0.0,
+            0.05092592592592592
+          ],
+          "delta": 0.018518518518518517,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.25,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.013888888888888888,
+            "842": 0.013888888888888888,
+            "843": 0.027777777777777776
+          },
+          "ties": 212,
+          "wins": 4
+        },
+        "full_vs_warm": {
+          "ci95": [
+            0.0,
+            0.06944444444444445
+          ],
+          "delta": 0.027777777777777776,
+          "disagreements": 6,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.25,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.25,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.027777777777777776,
+            "842": 0.027777777777777776,
+            "843": 0.027777777777777776
+          },
+          "ties": 210,
+          "wins": 6
+        },
+        "proxy_vs_full": {
+          "ci95": [
+            -0.023148148148148147,
+            0.0
+          ],
+          "delta": -0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": -0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": -0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": -0.027777777777777776,
+            "843": 0.0
+          },
+          "ties": 214,
+          "wins": 0
+        },
+        "proxy_vs_warm": {
+          "ci95": [
+            0.0,
+            0.046296296296296294
+          ],
+          "delta": 0.018518518518518517,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.16666666666666666,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.16666666666666666,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.027777777777777776,
+            "842": 0.0,
+            "843": 0.027777777777777776
+          },
+          "ties": 212,
+          "wins": 4
+        },
+        "uniform_vs_audit": {
+          "ci95": [
+            0.0,
+            0.023148148148148147
+          ],
+          "delta": 0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.013888888888888888,
+            "843": 0.013888888888888888
+          },
+          "ties": 214,
+          "wins": 2
+        },
+        "uniform_vs_full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "disagreements": 0,
+          "formulas_down": 0,
+          "formulas_up": 0,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.0,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.0,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.0,
+            "843": 0.0
+          },
+          "ties": 216,
+          "wins": 0
+        },
+        "uniform_vs_proxy": {
+          "ci95": [
+            0.0,
+            0.023148148148148147
+          ],
+          "delta": 0.009259259259259259,
+          "disagreements": 2,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.08333333333333333,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.08333333333333333,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.027777777777777776,
+            "843": 0.0
+          },
+          "ties": 214,
+          "wins": 2
+        },
+        "uniform_vs_warm": {
+          "ci95": [
+            0.0,
+            0.06944444444444445
+          ],
+          "delta": 0.027777777777777776,
+          "disagreements": 6,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "kbv-019-relu": 0.0,
+            "kbv-020-leaky_relu": 0.0,
+            "kbv-021-sigmoid": 0.0,
+            "kbv-022-tanh": 0.0,
+            "kbv-023-softmax": 0.0,
+            "kbv-024-log_softmax": 0.0,
+            "kbv-025-swish": 0.0,
+            "kbv-026-gelu": 0.0,
+            "kbv-027-selu": 0.0,
+            "kbv-028-hard_sigmoid": 0.0,
+            "kbv-029-softplus": 0.25,
+            "kbv-030-softsign": 0.0,
+            "kbv-032-hard_tanh": 0.0,
+            "kbv-037-frobenius": 0.0,
+            "kbv-038-l1": 0.25,
+            "kbv-039-l2": 0.0,
+            "kbv-094-mse": 0.0,
+            "kbv-096-huber": 0.0
+          },
+          "per_seed": {
+            "841": 0.027777777777777776,
+            "842": 0.027777777777777776,
+            "843": 0.027777777777777776
+          },
+          "ties": 210,
+          "wins": 6
+        }
+      },
+      "no_loss_interval": "ci95",
+      "positive_full_gain": true,
+      "prompts": 18,
+      "rates": {
+        "audit": 0.4351851851851852,
+        "center": 0.4351851851851852,
+        "full": 0.4444444444444444,
+        "proxy": 0.4351851851851852,
+        "uniform": 0.4444444444444444,
+        "warm": 0.4166666666666667
+      },
+      "totals": {
+        "audit": {
+          "any_correct_prompts": 29,
+          "correct": 94,
+          "draws": 216
+        },
+        "center": {
+          "any_correct_prompts": 28,
+          "correct": 94,
+          "draws": 216
+        },
+        "full": {
+          "any_correct_prompts": 30,
+          "correct": 96,
+          "draws": 216
+        },
+        "proxy": {
+          "any_correct_prompts": 29,
+          "correct": 94,
+          "draws": 216
+        },
+        "uniform": {
+          "any_correct_prompts": 30,
+          "correct": 96,
+          "draws": 216
+        },
+        "warm": {
+          "any_correct_prompts": 9,
+          "correct": 30,
+          "draws": 72
+        }
+      },
+      "uniform_lower_bound_nonnegative": true,
+      "uniform_matches_or_exceeds_full": true
+    },
+    "fused": {
+      "center_lower_bound_nonnegative": false,
+      "center_matches_or_exceeds_full": false,
+      "clusters": 8,
+      "counts": {
+        "audit-841": {
+          "any_correct_prompts": 22,
+          "correct": 68,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 100
+        },
+        "audit-842": {
+          "any_correct_prompts": 22,
+          "correct": 68,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "audit-843": {
+          "any_correct_prompts": 22,
+          "correct": 68,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 99
+        },
+        "center-841": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "center-842": {
+          "any_correct_prompts": 21,
+          "correct": 68,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 95
+        },
+        "center-843": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "full-841": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 94
+        },
+        "full-842": {
+          "any_correct_prompts": 22,
+          "correct": 70,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 95
+        },
+        "full-843": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "proxy-841": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 97
+        },
+        "proxy-842": {
+          "any_correct_prompts": 22,
+          "correct": 67,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "proxy-843": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 94
+        },
+        "uniform-841": {
+          "any_correct_prompts": 22,
+          "correct": 67,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        },
+        "uniform-842": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 97
+        },
+        "uniform-843": {
+          "any_correct_prompts": 22,
+          "correct": 69,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 94
+        },
+        "warm": {
+          "any_correct_prompts": 22,
+          "correct": 67,
+          "draws": 128,
+          "truncated": 0,
+          "unique_sources": 96
+        }
+      },
+      "differences": {
+        "audit_vs_full": {
+          "ci95": [
+            -0.026041666666666664,
+            0.0
+          ],
+          "delta": -0.010416666666666666,
+          "disagreements": 4,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 4,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": -0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": -0.041666666666666664
+          },
+          "per_seed": {
+            "841": -0.0078125,
+            "842": -0.015625,
+            "843": -0.0078125
+          },
+          "ties": 380,
+          "wins": 0
+        },
+        "audit_vs_proxy": {
+          "ci95": [
+            -0.0078125,
+            0.0
+          ],
+          "delta": -0.0026041666666666665,
+          "disagreements": 5,
+          "formulas_down": 1,
+          "formulas_up": 0,
+          "losses": 3,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.0,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": -0.020833333333333332
+          },
+          "per_seed": {
+            "841": -0.0078125,
+            "842": 0.0078125,
+            "843": -0.0078125
+          },
+          "ties": 379,
+          "wins": 2
+        },
+        "audit_vs_warm": {
+          "ci95": [
+            0.0,
+            0.018229166666666668
+          ],
+          "delta": 0.0078125,
+          "disagreements": 7,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 2,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.020833333333333332
+          },
+          "per_seed": {
+            "841": 0.0078125,
+            "842": 0.0078125,
+            "843": 0.0078125
+          },
+          "ties": 377,
+          "wins": 5
+        },
+        "center_vs_audit": {
+          "ci95": [
+            -0.005208333333333333,
+            0.018229166666666664
+          ],
+          "delta": 0.005208333333333333,
+          "disagreements": 4,
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 1,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": -0.020833333333333332,
+            "prob_weighted": 0.020833333333333332,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.041666666666666664
+          },
+          "per_seed": {
+            "841": 0.0078125,
+            "842": 0.0,
+            "843": 0.0078125
+          },
+          "ties": 380,
+          "wins": 3
+        },
+        "center_vs_full": {
+          "ci95": [
+            -0.013020833333333332,
+            0.0
+          ],
+          "delta": -0.005208333333333333,
+          "disagreements": 2,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": -0.020833333333333332,
+            "prob_weighted": -0.020833333333333332,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": -0.015625,
+            "843": 0.0
+          },
+          "ties": 382,
+          "wins": 0
+        },
+        "center_vs_proxy": {
+          "ci95": [
+            -0.005208333333333333,
+            0.010416666666666666
+          ],
+          "delta": 0.0026041666666666665,
+          "disagreements": 3,
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 1,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": -0.020833333333333332,
+            "prob_weighted": 0.020833333333333332,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.020833333333333332
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.0078125,
+            "843": 0.0
+          },
+          "ties": 381,
+          "wins": 2
+        },
+        "center_vs_uniform": {
+          "ci95": [
+            -0.005208333333333333,
+            0.010416666666666666
+          ],
+          "delta": 0.0026041666666666665,
+          "disagreements": 3,
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 1,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": -0.020833333333333332,
+            "prob_weighted": 0.020833333333333332,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.020833333333333332
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": -0.0078125,
+            "843": 0.0
+          },
+          "ties": 381,
+          "wins": 2
+        },
+        "center_vs_warm": {
+          "ci95": [
+            -0.005208333333333333,
+            0.036458333333333336
+          ],
+          "delta": 0.013020833333333334,
+          "disagreements": 7,
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 1,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": -0.020833333333333332,
+            "prob_weighted": 0.0625,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.0625
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": 0.0078125,
+            "843": 0.015625
+          },
+          "ties": 377,
+          "wins": 6
+        },
+        "full_vs_warm": {
+          "ci95": [
+            0.0,
+            0.041666666666666664
+          ],
+          "delta": 0.018229166666666668,
+          "disagreements": 7,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.08333333333333333,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.0625
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": 0.0234375,
+            "843": 0.015625
+          },
+          "ties": 377,
+          "wins": 7
+        },
+        "proxy_vs_full": {
+          "ci95": [
+            -0.018229166666666668,
+            0.0
+          ],
+          "delta": -0.0078125,
+          "disagreements": 3,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 3,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": -0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": -0.020833333333333332
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": -0.0234375,
+            "843": 0.0
+          },
+          "ties": 381,
+          "wins": 0
+        },
+        "proxy_vs_warm": {
+          "ci95": [
+            0.0,
+            0.026041666666666664
+          ],
+          "delta": 0.010416666666666666,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.041666666666666664
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": 0.0,
+            "843": 0.015625
+          },
+          "ties": 380,
+          "wins": 4
+        },
+        "uniform_vs_audit": {
+          "ci95": [
+            0.0,
+            0.0078125
+          ],
+          "delta": 0.0026041666666666665,
+          "disagreements": 3,
+          "formulas_down": 0,
+          "formulas_up": 1,
+          "losses": 1,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.0,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.020833333333333332
+          },
+          "per_seed": {
+            "841": -0.0078125,
+            "842": 0.0078125,
+            "843": 0.0078125
+          },
+          "ties": 381,
+          "wins": 2
+        },
+        "uniform_vs_full": {
+          "ci95": [
+            -0.018229166666666668,
+            0.0
+          ],
+          "delta": -0.0078125,
+          "disagreements": 3,
+          "formulas_down": 2,
+          "formulas_up": 0,
+          "losses": 3,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": -0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": -0.020833333333333332
+          },
+          "per_seed": {
+            "841": -0.015625,
+            "842": -0.0078125,
+            "843": 0.0
+          },
+          "ties": 381,
+          "wins": 0
+        },
+        "uniform_vs_proxy": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 0,
+          "losses": 2,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.0,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.0
+          },
+          "per_seed": {
+            "841": -0.015625,
+            "842": 0.015625,
+            "843": 0.0
+          },
+          "ties": 380,
+          "wins": 2
+        },
+        "uniform_vs_warm": {
+          "ci95": [
+            0.0,
+            0.026041666666666664
+          ],
+          "delta": 0.010416666666666666,
+          "disagreements": 4,
+          "formulas_down": 0,
+          "formulas_up": 2,
+          "losses": 0,
+          "per_formula": {
+            "center_after_gate": 0.0,
+            "center_input_product": 0.0,
+            "prob_gate_input": 0.0,
+            "prob_weighted": 0.041666666666666664,
+            "rms_bias": 0.0,
+            "rms_product": 0.0,
+            "sigmoid_residual": 0.0,
+            "silu_skip": 0.041666666666666664
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.015625,
+            "843": 0.015625
+          },
+          "ties": 380,
+          "wins": 4
+        }
+      },
+      "no_loss_interval": "ci95",
+      "positive_full_gain": true,
+      "prompts": 32,
+      "rates": {
+        "audit": 0.53125,
+        "center": 0.5364583333333334,
+        "full": 0.5416666666666666,
+        "proxy": 0.5338541666666666,
+        "uniform": 0.5338541666666666,
+        "warm": 0.5234375
+      },
+      "totals": {
+        "audit": {
+          "any_correct_prompts": 66,
+          "correct": 204,
+          "draws": 384
+        },
+        "center": {
+          "any_correct_prompts": 65,
+          "correct": 206,
+          "draws": 384
+        },
+        "full": {
+          "any_correct_prompts": 66,
+          "correct": 208,
+          "draws": 384
+        },
+        "proxy": {
+          "any_correct_prompts": 66,
+          "correct": 205,
+          "draws": 384
+        },
+        "uniform": {
+          "any_correct_prompts": 66,
+          "correct": 205,
+          "draws": 384
+        },
+        "warm": {
+          "any_correct_prompts": 22,
+          "correct": 67,
+          "draws": 128
+        }
+      },
+      "uniform_lower_bound_nonnegative": false,
+      "uniform_matches_or_exceeds_full": false
+    },
+    "target": {
+      "center_lower_bound_nonnegative": false,
+      "center_matches_or_exceeds_full": true,
+      "clusters": 16,
+      "counts": {
+        "audit-841": {
+          "any_correct_prompts": 6,
+          "correct": 9,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 56
+        },
+        "audit-842": {
+          "any_correct_prompts": 7,
+          "correct": 8,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 53
+        },
+        "audit-843": {
+          "any_correct_prompts": 9,
+          "correct": 10,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 58
+        },
+        "center-841": {
+          "any_correct_prompts": 7,
+          "correct": 9,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 54
+        },
+        "center-842": {
+          "any_correct_prompts": 9,
+          "correct": 11,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 53
+        },
+        "center-843": {
+          "any_correct_prompts": 9,
+          "correct": 12,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 55
+        },
+        "full-841": {
+          "any_correct_prompts": 8,
+          "correct": 11,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 56
+        },
+        "full-842": {
+          "any_correct_prompts": 8,
+          "correct": 10,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 55
+        },
+        "full-843": {
+          "any_correct_prompts": 8,
+          "correct": 9,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 54
+        },
+        "proxy-841": {
+          "any_correct_prompts": 7,
+          "correct": 8,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 54
+        },
+        "proxy-842": {
+          "any_correct_prompts": 7,
+          "correct": 8,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 55
+        },
+        "proxy-843": {
+          "any_correct_prompts": 7,
+          "correct": 9,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 54
+        },
+        "uniform-841": {
+          "any_correct_prompts": 8,
+          "correct": 11,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 57
+        },
+        "uniform-842": {
+          "any_correct_prompts": 8,
+          "correct": 9,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 56
+        },
+        "uniform-843": {
+          "any_correct_prompts": 8,
+          "correct": 10,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 55
+        },
+        "warm": {
+          "any_correct_prompts": 6,
+          "correct": 6,
+          "draws": 64,
+          "truncated": 0,
+          "unique_sources": 52
+        }
+      },
+      "differences": {
+        "audit_vs_full": {
+          "ci95": [
+            -0.07291666666666667,
+            0.041666666666666664
+          ],
+          "delta": -0.015625,
+          "disagreements": 11,
+          "family_ci95": [
+            -0.03125,
+            0.0
+          ],
+          "formulas_down": 3,
+          "formulas_up": 2,
+          "losses": 7,
+          "per_family": {
+            "center_products": -0.020833333333333332,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.0,
+            "prob_scale_skip": -0.041666666666666664
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.25,
+            "failure-center_products-02": -0.3333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": -0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.08333333333333333,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": -0.16666666666666666
+          },
+          "per_seed": {
+            "841": -0.03125,
+            "842": -0.03125,
+            "843": 0.015625
+          },
+          "ties": 181,
+          "wins": 4
+        },
+        "audit_vs_proxy": {
+          "ci95": [
+            -0.026041666666666664,
+            0.05208333333333333
+          ],
+          "delta": 0.010416666666666666,
+          "disagreements": 8,
+          "family_ci95": [
+            0.0,
+            0.020833333333333332
+          ],
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 3,
+          "per_family": {
+            "center_products": 0.020833333333333332,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.020833333333333332,
+            "prob_scale_skip": 0.0
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.25,
+            "failure-center_products-02": -0.16666666666666666,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.0,
+            "failure-prob_gate_sum-02": 0.08333333333333333,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.0
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": 0.0,
+            "843": 0.015625
+          },
+          "ties": 184,
+          "wins": 5
+        },
+        "audit_vs_warm": {
+          "ci95": [
+            0.015625,
+            0.08333333333333333
+          ],
+          "delta": 0.046875,
+          "disagreements": 9,
+          "family_ci95": [
+            0.031249999999999997,
+            0.0625
+          ],
+          "formulas_down": 0,
+          "formulas_up": 6,
+          "losses": 0,
+          "per_family": {
+            "center_products": 0.0625,
+            "center_scale_sum": 0.0625,
+            "prob_gate_sum": 0.041666666666666664,
+            "prob_scale_skip": 0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.16666666666666666,
+            "failure-center_products-02": 0.08333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.25,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.08333333333333333,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.08333333333333333
+          },
+          "per_seed": {
+            "841": 0.046875,
+            "842": 0.03125,
+            "843": 0.0625
+          },
+          "ties": 183,
+          "wins": 9
+        },
+        "center_vs_audit": {
+          "ci95": [
+            -0.015625,
+            0.08854166666666667
+          ],
+          "delta": 0.026041666666666668,
+          "disagreements": 11,
+          "family_ci95": [
+            0.0,
+            0.0625
+          ],
+          "formulas_down": 2,
+          "formulas_up": 3,
+          "losses": 3,
+          "per_family": {
+            "center_products": 0.08333333333333333,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.0,
+            "prob_scale_skip": 0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": -0.08333333333333333,
+            "failure-center_products-02": 0.4166666666666667,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.08333333333333333,
+            "failure-prob_gate_sum-02": -0.08333333333333333,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.08333333333333333
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": 0.046875,
+            "843": 0.03125
+          },
+          "ties": 181,
+          "wins": 8
+        },
+        "center_vs_full": {
+          "ci95": [
+            -0.010416666666666666,
+            0.03645833333333333
+          ],
+          "delta": 0.010416666666666666,
+          "disagreements": 6,
+          "family_ci95": [
+            -0.015625,
+            0.046875
+          ],
+          "formulas_down": 1,
+          "formulas_up": 2,
+          "losses": 2,
+          "per_family": {
+            "center_products": 0.0625,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.0,
+            "prob_scale_skip": -0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.16666666666666666,
+            "failure-center_products-02": 0.08333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.0,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": -0.08333333333333333
+          },
+          "per_seed": {
+            "841": -0.03125,
+            "842": 0.015625,
+            "843": 0.046875
+          },
+          "ties": 186,
+          "wins": 4
+        },
+        "center_vs_proxy": {
+          "ci95": [
+            0.005208333333333333,
+            0.07291666666666667
+          ],
+          "delta": 0.036458333333333336,
+          "disagreements": 9,
+          "family_ci95": [
+            0.005208333333333333,
+            0.08333333333333334
+          ],
+          "formulas_down": 0,
+          "formulas_up": 4,
+          "losses": 1,
+          "per_family": {
+            "center_products": 0.10416666666666667,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.020833333333333332,
+            "prob_scale_skip": 0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.16666666666666666,
+            "failure-center_products-02": 0.25,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.08333333333333333
+          },
+          "per_seed": {
+            "841": 0.015625,
+            "842": 0.046875,
+            "843": 0.046875
+          },
+          "ties": 183,
+          "wins": 8
+        },
+        "center_vs_uniform": {
+          "ci95": [
+            -0.020833333333333332,
+            0.04687499999999999
+          ],
+          "delta": 0.010416666666666666,
+          "disagreements": 8,
+          "family_ci95": [
+            -0.010416666666666666,
+            0.03125
+          ],
+          "formulas_down": 2,
+          "formulas_up": 2,
+          "losses": 3,
+          "per_family": {
+            "center_products": 0.020833333333333332,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": 0.041666666666666664,
+            "prob_scale_skip": -0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": -0.08333333333333333,
+            "failure-center_products-02": 0.16666666666666666,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.16666666666666666,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": -0.08333333333333333
+          },
+          "per_seed": {
+            "841": -0.03125,
+            "842": 0.03125,
+            "843": 0.03125
+          },
+          "ties": 184,
+          "wins": 5
+        },
+        "center_vs_warm": {
+          "ci95": [
+            0.015625,
+            0.14583333333333331
+          ],
+          "delta": 0.07291666666666667,
+          "disagreements": 14,
+          "family_ci95": [
+            0.041666666666666664,
+            0.11979166666666669
+          ],
+          "formulas_down": 0,
+          "formulas_up": 5,
+          "losses": 0,
+          "per_family": {
+            "center_products": 0.14583333333333334,
+            "center_scale_sum": 0.0625,
+            "prob_gate_sum": 0.041666666666666664,
+            "prob_scale_skip": 0.041666666666666664
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.08333333333333333,
+            "failure-center_products-02": 0.5,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.25,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.16666666666666666,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.16666666666666666
+          },
+          "per_seed": {
+            "841": 0.046875,
+            "842": 0.078125,
+            "843": 0.09375
+          },
+          "ties": 178,
+          "wins": 14
+        },
+        "full_vs_warm": {
+          "ci95": [
+            0.005208333333333333,
+            0.13020833333333334
+          ],
+          "delta": 0.0625,
+          "disagreements": 16,
+          "family_ci95": [
+            0.04687499999999999,
+            0.07812499999999999
+          ],
+          "formulas_down": 1,
+          "formulas_up": 4,
+          "losses": 2,
+          "per_family": {
+            "center_products": 0.08333333333333333,
+            "center_scale_sum": 0.0625,
+            "prob_gate_sum": 0.041666666666666664,
+            "prob_scale_skip": 0.0625
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": -0.08333333333333333,
+            "failure-center_products-02": 0.4166666666666667,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.25,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.16666666666666666,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.25
+          },
+          "per_seed": {
+            "841": 0.078125,
+            "842": 0.0625,
+            "843": 0.046875
+          },
+          "ties": 176,
+          "wins": 14
+        },
+        "proxy_vs_full": {
+          "ci95": [
+            -0.057291666666666664,
+            0.0
+          ],
+          "delta": -0.026041666666666668,
+          "disagreements": 11,
+          "family_ci95": [
+            -0.041666666666666664,
+            -0.010416666666666666
+          ],
+          "formulas_down": 3,
+          "formulas_up": 0,
+          "losses": 8,
+          "per_family": {
+            "center_products": -0.041666666666666664,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": -0.020833333333333332,
+            "prob_scale_skip": -0.041666666666666664
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.0,
+            "failure-center_products-02": -0.16666666666666666,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": -0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": -0.16666666666666666
+          },
+          "per_seed": {
+            "841": -0.046875,
+            "842": -0.03125,
+            "843": 0.0
+          },
+          "ties": 181,
+          "wins": 3
+        },
+        "proxy_vs_warm": {
+          "ci95": [
+            0.0,
+            0.08333333333333333
+          ],
+          "delta": 0.036458333333333336,
+          "disagreements": 9,
+          "family_ci95": [
+            0.020833333333333332,
+            0.052083333333333336
+          ],
+          "formulas_down": 1,
+          "formulas_up": 4,
+          "losses": 1,
+          "per_family": {
+            "center_products": 0.041666666666666664,
+            "center_scale_sum": 0.0625,
+            "prob_gate_sum": 0.020833333333333332,
+            "prob_scale_skip": 0.020833333333333332
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": -0.08333333333333333,
+            "failure-center_products-02": 0.25,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.25,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.08333333333333333
+          },
+          "per_seed": {
+            "841": 0.03125,
+            "842": 0.03125,
+            "843": 0.046875
+          },
+          "ties": 183,
+          "wins": 8
+        },
+        "uniform_vs_audit": {
+          "ci95": [
+            -0.015625,
+            0.05729166666666667
+          ],
+          "delta": 0.015625,
+          "disagreements": 7,
+          "family_ci95": [
+            -0.020833333333333332,
+            0.05208333333333333
+          ],
+          "formulas_down": 2,
+          "formulas_up": 2,
+          "losses": 2,
+          "per_family": {
+            "center_products": 0.0625,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": -0.041666666666666664,
+            "prob_scale_skip": 0.041666666666666664
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.0,
+            "failure-center_products-02": 0.25,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": -0.08333333333333333,
+            "failure-prob_gate_sum-02": -0.08333333333333333,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.16666666666666666
+          },
+          "per_seed": {
+            "841": 0.03125,
+            "842": 0.015625,
+            "843": 0.0
+          },
+          "ties": 185,
+          "wins": 5
+        },
+        "uniform_vs_full": {
+          "ci95": [
+            -0.03645833333333333,
+            0.04166666666666667
+          ],
+          "delta": 0.0,
+          "disagreements": 8,
+          "family_ci95": [
+            -0.03125,
+            0.03125
+          ],
+          "formulas_down": 2,
+          "formulas_up": 1,
+          "losses": 4,
+          "per_family": {
+            "center_products": 0.041666666666666664,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": -0.041666666666666664,
+            "prob_scale_skip": 0.0
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.25,
+            "failure-center_products-02": -0.08333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": -0.16666666666666666,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.0
+          },
+          "per_seed": {
+            "841": 0.0,
+            "842": -0.015625,
+            "843": 0.015625
+          },
+          "ties": 184,
+          "wins": 4
+        },
+        "uniform_vs_proxy": {
+          "ci95": [
+            -0.005208333333333333,
+            0.06770833333333333
+          ],
+          "delta": 0.026041666666666668,
+          "disagreements": 7,
+          "family_ci95": [
+            -0.010416666666666666,
+            0.0625
+          ],
+          "formulas_down": 1,
+          "formulas_up": 3,
+          "losses": 1,
+          "per_family": {
+            "center_products": 0.08333333333333333,
+            "center_scale_sum": 0.0,
+            "prob_gate_sum": -0.020833333333333332,
+            "prob_scale_skip": 0.041666666666666664
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.25,
+            "failure-center_products-02": 0.08333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.0,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": -0.08333333333333333,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.16666666666666666
+          },
+          "per_seed": {
+            "841": 0.046875,
+            "842": 0.015625,
+            "843": 0.015625
+          },
+          "ties": 185,
+          "wins": 6
+        },
+        "uniform_vs_warm": {
+          "ci95": [
+            0.015625,
+            0.12499999999999999
+          ],
+          "delta": 0.0625,
+          "disagreements": 12,
+          "family_ci95": [
+            0.015625,
+            0.109375
+          ],
+          "formulas_down": 0,
+          "formulas_up": 4,
+          "losses": 0,
+          "per_family": {
+            "center_products": 0.125,
+            "center_scale_sum": 0.0625,
+            "prob_gate_sum": 0.0,
+            "prob_scale_skip": 0.0625
+          },
+          "per_formula": {
+            "failure-center_products-00": 0.0,
+            "failure-center_products-01": 0.16666666666666666,
+            "failure-center_products-02": 0.3333333333333333,
+            "failure-center_products-03": 0.0,
+            "failure-center_scale_sum-00": 0.0,
+            "failure-center_scale_sum-01": 0.25,
+            "failure-center_scale_sum-02": 0.0,
+            "failure-center_scale_sum-03": 0.0,
+            "failure-prob_gate_sum-00": 0.0,
+            "failure-prob_gate_sum-01": 0.0,
+            "failure-prob_gate_sum-02": 0.0,
+            "failure-prob_gate_sum-03": 0.0,
+            "failure-prob_scale_skip-00": 0.0,
+            "failure-prob_scale_skip-01": 0.0,
+            "failure-prob_scale_skip-02": 0.0,
+            "failure-prob_scale_skip-03": 0.25
+          },
+          "per_seed": {
+            "841": 0.078125,
+            "842": 0.046875,
+            "843": 0.0625
+          },
+          "ties": 180,
+          "wins": 12
+        }
+      },
+      "family_counts": {
+        "center_products": {
+          "audit": {
+            "any_correct_prompts": 10,
+            "correct": 12,
+            "draws": 48
+          },
+          "center": {
+            "any_correct_prompts": 12,
+            "correct": 16,
+            "draws": 48
+          },
+          "full": {
+            "any_correct_prompts": 10,
+            "correct": 13,
+            "draws": 48
+          },
+          "proxy": {
+            "any_correct_prompts": 10,
+            "correct": 11,
+            "draws": 48
+          },
+          "uniform": {
+            "any_correct_prompts": 12,
+            "correct": 15,
+            "draws": 48
+          },
+          "warm": {
+            "any_correct_prompts": 3,
+            "correct": 3,
+            "draws": 16
+          }
+        },
+        "center_scale_sum": {
+          "audit": {
+            "any_correct_prompts": 9,
+            "correct": 12,
+            "draws": 48
+          },
+          "center": {
+            "any_correct_prompts": 9,
+            "correct": 12,
+            "draws": 48
+          },
+          "full": {
+            "any_correct_prompts": 9,
+            "correct": 12,
+            "draws": 48
+          },
+          "proxy": {
+            "any_correct_prompts": 9,
+            "correct": 12,
+            "draws": 48
+          },
+          "uniform": {
+            "any_correct_prompts": 9,
+            "correct": 12,
+            "draws": 48
+          },
+          "warm": {
+            "any_correct_prompts": 3,
+            "correct": 3,
+            "draws": 16
+          }
+        },
+        "prob_gate_sum": {
+          "audit": {
+            "any_correct_prompts": 2,
+            "correct": 2,
+            "draws": 48
+          },
+          "center": {
+            "any_correct_prompts": 2,
+            "correct": 2,
+            "draws": 48
+          },
+          "full": {
+            "any_correct_prompts": 2,
+            "correct": 2,
+            "draws": 48
+          },
+          "proxy": {
+            "any_correct_prompts": 1,
+            "correct": 1,
+            "draws": 48
+          },
+          "uniform": {
+            "any_correct_prompts": 0,
+            "correct": 0,
+            "draws": 48
+          },
+          "warm": {
+            "any_correct_prompts": 0,
+            "correct": 0,
+            "draws": 16
+          }
+        },
+        "prob_scale_skip": {
+          "audit": {
+            "any_correct_prompts": 1,
+            "correct": 1,
+            "draws": 48
+          },
+          "center": {
+            "any_correct_prompts": 2,
+            "correct": 2,
+            "draws": 48
+          },
+          "full": {
+            "any_correct_prompts": 3,
+            "correct": 3,
+            "draws": 48
+          },
+          "proxy": {
+            "any_correct_prompts": 1,
+            "correct": 1,
+            "draws": 48
+          },
+          "uniform": {
+            "any_correct_prompts": 3,
+            "correct": 3,
+            "draws": 48
+          },
+          "warm": {
+            "any_correct_prompts": 0,
+            "correct": 0,
+            "draws": 16
+          }
+        }
+      },
+      "no_loss_interval": "family_ci95",
+      "positive_full_gain": true,
+      "prompts": 16,
+      "rates": {
+        "audit": 0.140625,
+        "center": 0.16666666666666666,
+        "full": 0.15625,
+        "proxy": 0.13020833333333334,
+        "uniform": 0.15625,
+        "warm": 0.09375
+      },
+      "totals": {
+        "audit": {
+          "any_correct_prompts": 22,
+          "correct": 27,
+          "draws": 192
+        },
+        "center": {
+          "any_correct_prompts": 25,
+          "correct": 32,
+          "draws": 192
+        },
+        "full": {
+          "any_correct_prompts": 24,
+          "correct": 30,
+          "draws": 192
+        },
+        "proxy": {
+          "any_correct_prompts": 21,
+          "correct": 25,
+          "draws": 192
+        },
+        "uniform": {
+          "any_correct_prompts": 24,
+          "correct": 30,
+          "draws": 192
+        },
+        "warm": {
+          "any_correct_prompts": 6,
+          "correct": 6,
+          "draws": 64
+        }
+      },
+      "uniform_lower_bound_nonnegative": false,
+      "uniform_matches_or_exceeds_full": true
+    }
+  },
+  "runs": {
+    "audit-841": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-audit-s841-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9M9YPTRTJ8F68NWH823PW5H",
+      "draw_revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "groups": 48,
+      "revision": "7aa5bfea344ee8d3126d4a9e023659bac061b83a",
+      "train_call": "fc-01M9M9DCJ8EQV8RV992GVDTD2T",
+      "weights_sha256": "aa4aafb350766d04577bff4b91467ab88a49ad5ea81e409206277c81b53d5d07"
+    },
+    "audit-842": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-audit-s842-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAEN9Q1FBZ22G9PAT50ZW7",
+      "draw_revision": "96c909a5f2dc89f7f244cc5a69e8930dbf43c32f",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9JFTQCPA2Q9RAEN58B0B7",
+      "weights_sha256": "63df15e7a21bec36baaac86cf712756997b1e153712ae1a8cec46d90371e8eb2"
+    },
+    "audit-843": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-audit-s843-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAK7WPBVBF2NYZ5QXQB966",
+      "draw_revision": "d624c7f3c864af333db34852cc9d0a79d14a4d97",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9Q3ZBY3VWDSR6X4JQY7HX",
+      "weights_sha256": "0cbaf887eb22566a646150e59bc50dc3612452729a5bd6f863513d25f3fa3970"
+    },
+    "center-841": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-center-s841-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPWWDYH59242J89RD3WZXV",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "ca5f017e9a913033b5a5fc2afce686246bfd5cb9",
+      "train_call": "ap-H94u1cUulBdDO5YtRZcQ7k",
+      "weights_sha256": "909de7f9cf89ddc0ede99036a57f91062f20bea64456c2103e8571a4e88b129a"
+    },
+    "center-842": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-center-s842-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPQV8JK4W4J09H7PQ5H017",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "ca5f017e9a913033b5a5fc2afce686246bfd5cb9",
+      "train_call": "ap-3eT8ascMYatcca0W0Egq85",
+      "weights_sha256": "88a648d3f7e6a7466b07b52c30dac72d50e85fc2100157c47a8fd1cd28aabe6f"
+    },
+    "center-843": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-center-s843-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPVRMNC2SVVAW8E9VXTQBN",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "8567a135b4226aa55cbb7386997a3ea225e4edf0",
+      "train_call": "fc-01M9MPAPXNHK1VXKX3K9AE2HDB",
+      "weights_sha256": "40b16e4e71e074d6f80746d2a6fad1b7f609d63d6777e17c5b843e11e9579cb5"
+    },
+    "full-841": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-full-s841-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9M9YNXJ828YHDS3R84WF66C",
+      "draw_revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "groups": 48,
+      "revision": "7aa5bfea344ee8d3126d4a9e023659bac061b83a",
+      "train_call": "fc-01M9M9CAFKN8BFVFV5ZG39GYD5",
+      "weights_sha256": "42d4bbaa2e85780c4a75432af06bd8ec80a40be1c3b3457b119f8533cb9650c6"
+    },
+    "full-842": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-full-s842-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAEM7SPP3FE2SBY6G79ZZ3",
+      "draw_revision": "96c909a5f2dc89f7f244cc5a69e8930dbf43c32f",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9JFRTRBZNCTM92HKJW8T5",
+      "weights_sha256": "88ef36e9233edcc832956a3995ce8215b70f4a34512f92e83f01aec7ed7a7012"
+    },
+    "full-843": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-full-s843-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAK6WZTPRJHJETTSGSS3KE",
+      "draw_revision": "d624c7f3c864af333db34852cc9d0a79d14a4d97",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9P09X5FWM0QGS7H8CQM7F",
+      "weights_sha256": "b948af1ebda6fb926449dae3ed172d73f1e47d38f808845dbc7b59c8fb3c326a"
+    },
+    "proxy-841": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-proxy-s841-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9M9YPBW5BF8D2XACDY3W8D8",
+      "draw_revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "groups": 48,
+      "revision": "7aa5bfea344ee8d3126d4a9e023659bac061b83a",
+      "train_call": "fc-01M9M9DDED3H2AH6YNW52YM96G",
+      "weights_sha256": "26240d2898ab6748e1a20f98a58d1ce58ea12912ac6fffb757a9854f0550067b"
+    },
+    "proxy-842": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-proxy-s842-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAEMRQRR8HRHD61H8EHS42",
+      "draw_revision": "96c909a5f2dc89f7f244cc5a69e8930dbf43c32f",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9NZTD0BCBXHKYBGT06H7K",
+      "weights_sha256": "42b80d12b1a2d6ed3a0a71fbe02a839611bd1d5a8719eb8c0f9d9ee301049938"
+    },
+    "proxy-843": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-failure-proxy-s843-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MAK7DDF9GDNG7QFQ5K8TTM",
+      "draw_revision": "d624c7f3c864af333db34852cc9d0a79d14a4d97",
+      "groups": 48,
+      "revision": "2b7035a15ec34b5f3084e73a76b7e69cafd7c635",
+      "train_call": "fc-01M9M9Q3KN3QS3J5TNP8394VCE",
+      "weights_sha256": "ca1acaffd6eee4628c84cd3c168eec16901d1350335ab02025c6155f80ce2c0a"
+    },
+    "uniform-841": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-uniform-s841-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPWWXCCSZS8VJ3PT8CEJ0J",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "8567a135b4226aa55cbb7386997a3ea225e4edf0",
+      "train_call": "fc-01M9MPCYT8P155XZGAC9Z6TB13",
+      "weights_sha256": "6cff1e49e4400ffd7fdcaa0dd245ee567f22763719cbe916abde7086c6f75426"
+    },
+    "uniform-842": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-uniform-s842-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPQVRQW6TC77SGEFX77Y6R",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "8567a135b4226aa55cbb7386997a3ea225e4edf0",
+      "train_call": "fc-01M9MP8KDYPNXFW2KYYBSGZT80",
+      "weights_sha256": "98fb24e3e3bad33cedf14be6e2debdc942eb1961a20deabd6ded4e66eee567fc"
+    },
+    "uniform-843": {
+      "checkpoint": "/mnt/checkpoints/frontier-rl-modal-allocation-uniform-s843-24/adapter/checkpoint-24",
+      "distinct_prompts": 46,
+      "draw_call": "fc-01M9MPVSRNHRRQ13H0T573CFVD",
+      "draw_revision": "231ad0bc9ae7f0ab26b28d8c9510e5bed22f2651",
+      "groups": 48,
+      "revision": "8567a135b4226aa55cbb7386997a3ea225e4edf0",
+      "train_call": "fc-01M9MPAMW85QB4N7NEDM7S78CT",
+      "weights_sha256": "13b38d524aaeb083a877c25aac3904f2f446d9b9c7d3a0398f21a8e503610d69"
+    },
+    "warm": {
+      "draw_call": "fc-01M9M9BY04V10S5PSQYEKQDEQN",
+      "draw_revision": "7aa5bfea344ee8d3126d4a9e023659bac061b83a"
+    }
+  },
+  "seeds": [
+    841,
+    842,
+    843
+  ]
+}

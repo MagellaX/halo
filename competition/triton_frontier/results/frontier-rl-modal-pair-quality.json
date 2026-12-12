@@ -1,0 +1,129 @@
+{
+  "arms": {
+    "audit": {
+      "correct": 37,
+      "correct_and_faster": 37,
+      "per_seed": {
+        "731": {
+          "correct": 11,
+          "correct_and_faster": 11
+        },
+        "732": {
+          "correct": 13,
+          "correct_and_faster": 13
+        },
+        "733": {
+          "correct": 13,
+          "correct_and_faster": 13
+        }
+      }
+    },
+    "base": {
+      "correct": 22,
+      "correct_and_faster": 22,
+      "per_seed": {
+        "731": {
+          "correct": 7,
+          "correct_and_faster": 7
+        },
+        "732": {
+          "correct": 7,
+          "correct_and_faster": 7
+        },
+        "733": {
+          "correct": 8,
+          "correct_and_faster": 8
+        }
+      }
+    },
+    "full": {
+      "correct": 35,
+      "correct_and_faster": 35,
+      "per_seed": {
+        "731": {
+          "correct": 10,
+          "correct_and_faster": 10
+        },
+        "732": {
+          "correct": 12,
+          "correct_and_faster": 12
+        },
+        "733": {
+          "correct": 13,
+          "correct_and_faster": 13
+        }
+      }
+    }
+  },
+  "bootstrap_unit": "case_with_all_three_seeds",
+  "cases": 16,
+  "fast_threshold": 1.05,
+  "pairs": {
+    "audit_minus_base": {
+      "correct": {
+        "case_bootstrap_95pct": [
+          0.125,
+          0.5
+        ],
+        "left_only": 2,
+        "right_minus_left": 0.3125,
+        "right_only": 17
+      },
+      "correct_and_faster": {
+        "case_bootstrap_95pct": [
+          0.125,
+          0.5
+        ],
+        "left_only": 2,
+        "right_minus_left": 0.3125,
+        "right_only": 17
+      }
+    },
+    "audit_minus_full": {
+      "correct": {
+        "case_bootstrap_95pct": [
+          -0.041666666666666664,
+          0.14583333333333334
+        ],
+        "left_only": 1,
+        "right_minus_left": 0.041666666666666664,
+        "right_only": 3
+      },
+      "correct_and_faster": {
+        "case_bootstrap_95pct": [
+          -0.041666666666666664,
+          0.14583333333333334
+        ],
+        "left_only": 1,
+        "right_minus_left": 0.041666666666666664,
+        "right_only": 3
+      }
+    },
+    "full_minus_base": {
+      "correct": {
+        "case_bootstrap_95pct": [
+          0.0625,
+          0.4791666666666667
+        ],
+        "left_only": 3,
+        "right_minus_left": 0.2708333333333333,
+        "right_only": 16
+      },
+      "correct_and_faster": {
+        "case_bootstrap_95pct": [
+          0.0625,
+          0.4791666666666667
+        ],
+        "left_only": 3,
+        "right_minus_left": 0.2708333333333333,
+        "right_only": 16
+      }
+    }
+  },
+  "samples_per_arm": 48,
+  "seeds": [
+    731,
+    732,
+    733
+  ]
+}

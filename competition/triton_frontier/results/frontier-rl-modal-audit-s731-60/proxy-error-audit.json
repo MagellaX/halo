@@ -1,0 +1,236 @@
+{
+  "checked": 10,
+  "false_negative_count": 0,
+  "rows": [
+    {
+      "case": "swiglu_s1p0_r1p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.696691244,
+      "index": 2,
+      "proxy_error": "TypeError: _kernel() missing 2 required positional arguments: 'O' and 'COLS'",
+      "source_sha256": "93650a24366cb9b779984ca603d5859f3ea83cbf76a86c867db51b8cf1a844a7",
+      "step": 2
+    },
+    {
+      "case": "softmax_b0p0_t1p0_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "UnsupportedLanguageConstruct: at 11:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    tl.store(O + row * COLS + col, score, valid)\n    value = tl.load(M + row * COLS + col, valid, other=0)\n    if value:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 11:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    tl.store(O + row * COLS + col, score, valid)\n    value = tl.load(M + row * COLS + col, valid, other=0)\n    if value:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 11:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.0 * bias) * 1.0\n    tl.store(O + row * COLS + col, score, valid)\n    value = tl.load(M + row * COLS + col, valid, other=0)\n    if value:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 5.257486540999999,
+      "index": 0,
+      "proxy_error": "InterpreterError: InterpreterError(\"ValueError('axis 0 out of bounds for shape []')\")",
+      "source_sha256": "1550d56db93d35c55afb5fa76286063a2268320b5fe7b0c96a699efe885b867d",
+      "step": 9
+    },
+    {
+      "case": "swiglu_s1p0_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None",
+          "TypeError: dynamic_func() missing 2 required positional arguments: 'O' and 'COLS'; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.075158493,
+      "index": 0,
+      "proxy_error": "TypeError: _kernel() missing 2 required positional arguments: 'O' and 'COLS'",
+      "source_sha256": "8f0856ab0504aa5344d4a8966a81e5dc415e64dbdac332e3d0c2373543cad96d",
+      "step": 14
+    },
+    {
+      "case": "softmax_b1p0_t0p5_r0p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 1.0 * bias) * 0.5\n    if mask:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 1.0 * bias) * 0.5\n    if mask:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 1.0 * bias) * 0.5\n    if mask:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.657549337999999,
+      "index": 3,
+      "proxy_error": "InterpreterError: InterpreterError(\"ValueError('axis 0 out of bounds for shape []')\")",
+      "source_sha256": "25038859c7a7de6da288303e52ac61097f9de99bf936c373a05019a6fe72ca07",
+      "step": 31
+    },
+    {
+      "case": "softmax_b0p5_t1p0_r0p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=1)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m == 1:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=1)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m == 1:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=1)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m == 1:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.702934975000002,
+      "index": 1,
+      "proxy_error": "InterpreterError: InterpreterError(\"ValueError('axis 0 out of bounds for shape []')\")",
+      "source_sha256": "7a0d6ca56a18d22b7324cf2b7516308bfb6d3683b7f87b5b14124ca27e6a5e11",
+      "step": 43
+    },
+    {
+      "case": "softmax_b0p5_t1p0_r0p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=0)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=0)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None",
+          "UnsupportedLanguageConstruct: at 10:4:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    m = tl.load(M + row * COLS + col, valid, other=0)\n    b = tl.load(B + col, valid, other=0.0)\n    r = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * b) * 1.0\n    if m:\n    ^\nBoolean value of Tensor with more than one value is ambiguous; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.365819094999999,
+      "index": 2,
+      "proxy_error": "InterpreterError: InterpreterError(\"ValueError('axis 0 out of bounds for shape []')\")",
+      "source_sha256": "cbe016c74e1d56926d3a93a0cd3b0d51b811671bdb785aa7bb661048bc28938e",
+      "step": 43
+    },
+    {
+      "case": "softmax_b0p5_t1p0_r0p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 12:45:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * bias) * 1.0\n    score = tl.where(mask, -1e4, score)\n    exp = tl.exp(score - tl.max(score, 0))\n    value = tl.sum(exp, 0) if COLS == 1 else tl.sum(exp, 1)\n                                             ^; stderr=None",
+          "CompilationError: at 12:45:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * bias) * 1.0\n    score = tl.where(mask, -1e4, score)\n    exp = tl.exp(score - tl.max(score, 0))\n    value = tl.sum(exp, 0) if COLS == 1 else tl.sum(exp, 1)\n                                             ^; stderr=None",
+          "CompilationError: at 12:45:\ndef _kernel(X, M, B, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    mask = tl.load(M + row * COLS + col, valid, other=1)\n    bias = tl.load(B + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    score = (x + 0.5 * bias) * 1.0\n    score = tl.where(mask, -1e4, score)\n    exp = tl.exp(score - tl.max(score, 0))\n    value = tl.sum(exp, 0) if COLS == 1 else tl.sum(exp, 1)\n                                             ^; stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 5.2856878179999995,
+      "index": 0,
+      "proxy_error": "InterpreterError: InterpreterError('ValueError(\"axis 1 out of bounds for shape [\\'constexpr[128]\\']\")')",
+      "source_sha256": "85b5cda64b086219f4e98f0470b1b108b80af8b98009b007fe551ecc4c95492e",
+      "step": 50
+    },
+    {
+      "case": "layernorm_s0p5_sigmoid_r0p5",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 11:68:\ndef _kernel(X, R, W, G, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    weight = tl.load(W + col, valid, other=0.0)\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    z = x + 0.5 * residual\n    mean = tl.sum(z, 0) / COLS\n    centered = z - tl.full((BLOCK,), mean, dtype=tl.float32, device=tl.current_block().device)\n                                                                    ^\nAttributeError(\"module 'triton.language' has no attribute 'current_block'\"); stderr=None",
+          "CompilationError: at 11:68:\ndef _kernel(X, R, W, G, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    weight = tl.load(W + col, valid, other=0.0)\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    z = x + 0.5 * residual\n    mean = tl.sum(z, 0) / COLS\n    centered = z - tl.full((BLOCK,), mean, dtype=tl.float32, device=tl.current_block().device)\n                                                                    ^\nAttributeError(\"module 'triton.language' has no attribute 'current_block'\"); stderr=None",
+          "CompilationError: at 11:68:\ndef _kernel(X, R, W, G, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    x = tl.load(X + row * COLS + col, valid, other=0.0)\n    residual = tl.load(R + row * COLS + col, valid, other=0.0)\n    weight = tl.load(W + col, valid, other=0.0)\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    z = x + 0.5 * residual\n    mean = tl.sum(z, 0) / COLS\n    centered = z - tl.full((BLOCK,), mean, dtype=tl.float32, device=tl.current_block().device)\n                                                                    ^\nAttributeError(\"module 'triton.language' has no attribute 'current_block'\"); stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.529942626,
+      "index": 3,
+      "proxy_error": "InterpreterError: AttributeError(\"module 'triton.language' has no attribute 'current_block'\")",
+      "source_sha256": "e309f9a9e14d8fb25bdf35edb86b700283d794ac68b0aea6fd5d6843d5d730db",
+      "step": 56
+    },
+    {
+      "case": "swiglu_s1p5_r1p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None",
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None",
+          "CompilationError: at 5:39:\ndef _kernel(X, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate, up, bias, residual = tl.load(X + row * COLS + col, valid, other=0.0)\n                                       ^\nAttributeError(\"'tuple_type' object has no attribute 'scalar'\"); stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.2608832919999955,
+      "index": 1,
+      "proxy_error": "InterpreterError: AttributeError(\"'tuple' object has no attribute 'type'\")",
+      "source_sha256": "6f5d5cdfdbc5d8961b3b617f30c19ae6617564dc1f10d51beb57de4999e0a62b",
+      "step": 59
+    },
+    {
+      "case": "swiglu_s1p5_r1p0",
+      "full_all_pass": false,
+      "full_verdict": {
+        "all_pass": false,
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": null,
+        "n_pass": 0,
+        "n_tests": 3,
+        "test_errors": [
+          "CompilationError: at 7:19:\ndef _kernel(X, Y, G, U, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    up = tl.load(U + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + row * COLS + col, valid, other=0.0)\n                   ^\nNameError('B is not defined'); stderr=None",
+          "CompilationError: at 7:19:\ndef _kernel(X, Y, G, U, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    up = tl.load(U + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + row * COLS + col, valid, other=0.0)\n                   ^\nNameError('B is not defined'); stderr=None",
+          "CompilationError: at 7:19:\ndef _kernel(X, Y, G, U, R, O, COLS: tl.constexpr, BLOCK: tl.constexpr):\n    row = tl.program_id(0)\n    col = tl.arange(0, BLOCK)\n    valid = col < COLS\n    gate = tl.load(G + row * COLS + col, valid, other=0.0)\n    up = tl.load(U + row * COLS + col, valid, other=0.0)\n    bias = tl.load(B + row * COLS + col, valid, other=0.0)\n                   ^\nNameError('B is not defined'); stderr=None"
+        ],
+        "triton_launches": 0
+      },
+      "full_verifier_s": 4.411397194999999,
+      "index": 3,
+      "proxy_error": "InterpreterError: NameError(\"name 'B' is not defined\")",
+      "source_sha256": "57627e6233197de802659c92764d833e2d80e2f24a55caf6bb30cd3d6df608fd",
+      "step": 59
+    }
+  ]
+}

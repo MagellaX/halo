@@ -1,0 +1,245 @@
+{
+  "full_calls_made": 48,
+  "full_verifier_s": 519.2284555439999,
+  "scores": {
+    "arms": {
+      "turn1": {
+        "correct": 2,
+        "correct_and_faster": 2,
+        "correct_and_strongly_faster": 2,
+        "median_correct_speedup": 1.8409232553047015,
+        "per_family": {
+          "logsumexp_gate": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1,
+            "samples": 12
+          },
+          "prefix_sum_gate": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1,
+            "samples": 12
+          }
+        },
+        "per_seed": {
+          "731": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "732": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "733": {
+            "correct": 2,
+            "correct_and_faster": 2,
+            "correct_and_strongly_faster": 2
+          }
+        }
+      },
+      "turn3": {
+        "correct": 1,
+        "correct_and_faster": 1,
+        "correct_and_strongly_faster": 1,
+        "median_correct_speedup": 1.6228320873181117,
+        "per_family": {
+          "logsumexp_gate": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0,
+            "samples": 12
+          },
+          "prefix_sum_gate": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1,
+            "samples": 12
+          }
+        },
+        "per_seed": {
+          "731": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "732": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "733": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1
+          }
+        }
+      },
+      "turn6": {
+        "correct": 1,
+        "correct_and_faster": 1,
+        "correct_and_strongly_faster": 1,
+        "median_correct_speedup": 1.6353083498075096,
+        "per_family": {
+          "logsumexp_gate": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0,
+            "samples": 12
+          },
+          "prefix_sum_gate": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1,
+            "samples": 12
+          }
+        },
+        "per_seed": {
+          "731": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "732": {
+            "correct": 0,
+            "correct_and_faster": 0,
+            "correct_and_strongly_faster": 0
+          },
+          "733": {
+            "correct": 1,
+            "correct_and_faster": 1,
+            "correct_and_strongly_faster": 1
+          }
+        }
+      }
+    },
+    "benchmark_baseline": "compiled",
+    "bootstrap_unit": "case_with_all_three_seeds",
+    "cases": 8,
+    "fast_threshold": 1.05,
+    "pairs": {
+      "turn3_minus_turn1": {
+        "both_correct_speed_ratio": {
+          "case_bootstrap_95pct": [
+            1.0003043450540858,
+            1.0003043450540858
+          ],
+          "right_over_left_geomean": 1.0003043450540858,
+          "samples": 1
+        },
+        "correct": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        },
+        "correct_and_faster": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        },
+        "correct_and_strongly_faster": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        }
+      },
+      "turn6_minus_turn1": {
+        "both_correct_speed_ratio": {
+          "case_bootstrap_95pct": [
+            1.0079946413427208,
+            1.0079946413427208
+          ],
+          "right_over_left_geomean": 1.0079946413427208,
+          "samples": 1
+        },
+        "correct": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        },
+        "correct_and_faster": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        },
+        "correct_and_strongly_faster": {
+          "case_bootstrap_95pct": [
+            -0.125,
+            0.0
+          ],
+          "left_only": 1,
+          "right_minus_left": -0.041666666666666664,
+          "right_only": 0
+        }
+      },
+      "turn6_minus_turn3": {
+        "both_correct_speed_ratio": {
+          "case_bootstrap_95pct": [
+            1.0076879564970989,
+            1.0076879564970989
+          ],
+          "right_over_left_geomean": 1.0076879564970989,
+          "samples": 1
+        },
+        "correct": {
+          "case_bootstrap_95pct": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "right_minus_left": 0.0,
+          "right_only": 0
+        },
+        "correct_and_faster": {
+          "case_bootstrap_95pct": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "right_minus_left": 0.0,
+          "right_only": 0
+        },
+        "correct_and_strongly_faster": {
+          "case_bootstrap_95pct": [
+            0.0,
+            0.0
+          ],
+          "left_only": 0,
+          "right_minus_left": 0.0,
+          "right_only": 0
+        }
+      }
+    },
+    "samples_per_arm": 24,
+    "seeds": [
+      731,
+      732,
+      733
+    ],
+    "strong_speed_threshold": 1.5
+  },
+  "source_eval": "/mnt/checkpoints/frontier-eval-novel-modal-compiled2-base-s734-60-t6",
+  "source_rows": 24
+}

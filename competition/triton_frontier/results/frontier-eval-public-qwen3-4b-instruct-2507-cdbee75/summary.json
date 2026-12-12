@@ -1,0 +1,42 @@
+{
+  "adapter": null,
+  "base": "/__modal/volumes/vo-ON7KcowUidXD0YoxYRT2OD/qwen3-4b-instruct-2507-cdbee75",
+  "base_skipped": false,
+  "benchmark_baseline": "compiled",
+  "panel": "fresh",
+  "panel_sha256": "013dfc1bf33dd736aac2c9cacce9bf5a8f2a2650464f6a0ce78a11719960b1fb",
+  "results": {
+    "base": {
+      "cases": 16,
+      "per_seed": {
+        "731": {
+          "correct": 0,
+          "fast_105": 0,
+          "median_correct_speedup": null
+        },
+        "732": {
+          "correct": 0,
+          "fast_105": 0,
+          "median_correct_speedup": null
+        },
+        "733": {
+          "correct": 0,
+          "fast_105": 0,
+          "median_correct_speedup": null
+        }
+      },
+      "resumed_rows": 0,
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "resume": false,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "trained_model": null,
+  "turns": 1,
+  "wall_s": 1037.293659449
+}

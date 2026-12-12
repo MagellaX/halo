@@ -1,0 +1,23 @@
+{
+  "call_id": "fc-01M9KJKC0KS8MEPY7DNM97KVNQ",
+  "command": [
+    "python3",
+    "-u",
+    "-m",
+    "competition.triton_frontier.regression_suite",
+    "--model",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--tokenizer",
+    "/mnt/checkpoints/qwen3-4b-instruct-2507-cdbee75",
+    "--panel",
+    "/mnt/checkpoints/halo-regression-v1/panel.jsonl",
+    "--output",
+    "/mnt/checkpoints/halo-regression-v1-original-r1"
+  ],
+  "device": "NVIDIA H200",
+  "elapsed": 117.242190259,
+  "panel_sha256": "f56c3df08479407d7bf3a9289cab3079469834deb5df6e4be98fff06b156f08b",
+  "results_sha256": "b1500a3d55690da1c06bc20ff08ac40d5d50cd19b0ac509737c5f26f7e836c0a",
+  "revision": "37af95a819bab50640aa691ec32036a779675276",
+  "variant": "original"
+}

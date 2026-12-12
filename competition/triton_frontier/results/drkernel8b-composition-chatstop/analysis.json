@@ -1,0 +1,23 @@
+{
+  "all_tests_passed": 0,
+  "assistant_turn_ended": 36,
+  "correct_and_faster_than_1p05_compiled": 0,
+  "distinct_tasks": 12,
+  "error_categories": {
+    "SyntaxError: invalid character '\u2019' (U+2019)": 1,
+    "SyntaxError: invalid decimal literal": 2,
+    "SyntaxError: invalid syntax": 2,
+    "ValueError: all helper functions must be @triton.jit kernels": 3,
+    "ValueError: custom_kernel may allocate, read metadata, and launch Triton only": 17,
+    "ValueError: nested Python functions are forbidden": 2,
+    "ValueError: top level may contain only imports and functions": 3,
+    "wrong_or_runtime": 6
+  },
+  "fast_distinct_tasks": 0,
+  "fast_task_ids": [],
+  "hit_generation_limit": 0,
+  "partial_test_pass": 0,
+  "rows": 36,
+  "source_rejected": 30,
+  "triton_launched": 2
+}

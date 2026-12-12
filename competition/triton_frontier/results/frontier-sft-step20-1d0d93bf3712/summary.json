@@ -1,0 +1,38 @@
+{
+  "arms": {
+    "step-20": {
+      "frontier": {
+        "cases": 14,
+        "correct": 8,
+        "correct_faster_105": 8
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 4,
+        "correct_faster_105": 4
+      }
+    },
+    "warm": {
+      "frontier": {
+        "cases": 14,
+        "correct": 0,
+        "correct_faster_105": 0
+      },
+      "seed": {
+        "cases": 4,
+        "correct": 2,
+        "correct_faster_105": 2
+      }
+    }
+  },
+  "estimated_gpu_usd": 1.0457409743694572,
+  "frontier_heldout_programs": 14,
+  "seed_heldout_programs": 4,
+  "steps": [
+    20
+  ],
+  "train_programs": 40,
+  "train_rows": 120,
+  "train_s": 77.1823382260045,
+  "wall_s": 752.9335015460092
+}

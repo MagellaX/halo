@@ -1,0 +1,12 @@
+{
+  "selected": 24,
+  "completed_pairs": 8,
+  "incomplete": true,
+  "stop_reason": "Stopped after a complete matched pair from each selected family to reserve credits for merged-model public evaluation.",
+  "model_adapter": "frontier-rl-modal-compiled2-audit-s735-60-t6/adapter/checkpoint-60",
+  "gpu": "H200",
+  "first_app": "https://modal.com/apps/alphacr792/main/ap-IW1x6hUUF1yBxEblZksMox",
+  "resumed_app": "https://modal.com/apps/alphacr792/main/ap-nlrngq5BdzjVxDExHOSQh6",
+  "initial_source_commit": "534cffe2",
+  "interleaved_source_commit": "b775c3e5"
+}

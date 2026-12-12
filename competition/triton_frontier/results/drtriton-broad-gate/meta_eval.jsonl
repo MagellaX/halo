@@ -1,0 +1,25 @@
+{"case": "test_v4_l0-020", "max_intermediate_elements": 7866, "output_elements": [7866], "status": "bounded"}
+{"case": "test_v4_l0-036", "max_intermediate_elements": 11952, "output_elements": [11952], "status": "bounded"}
+{"case": "test_v4_l0-037", "max_intermediate_elements": 8168, "output_elements": [8168], "status": "bounded"}
+{"case": "test_v4_l0-059", "max_intermediate_elements": 24880, "output_elements": [24880], "status": "bounded"}
+{"case": "test_v4_l0-119", "max_intermediate_elements": 4687, "output_elements": [4687], "status": "bounded"}
+{"case": "test_v4_l0-162", "max_intermediate_elements": 12514, "output_elements": [12514], "status": "bounded"}
+{"case": "test_v4_l0-198", "max_intermediate_elements": 8192, "output_elements": [8192], "status": "bounded"}
+{"case": "test_v4_l1-042", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1-047", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1-049", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1-134", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1b2-019", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1b2-038", "max_intermediate_elements": 64, "output_elements": [64], "status": "bounded"}
+{"case": "test_v4_l1b2-100", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1b2-141", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1b2-155", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l1b2-158", "error": "RuntimeError('intermediate exceeds cap: 7941250')", "max_intermediate_elements": 7941250, "status": "meta_error"}
+{"case": "test_v4_l1b2-177", "error": "RuntimeError('intermediate exceeds cap: 843979700')", "max_intermediate_elements": 843979700, "status": "meta_error"}
+{"case": "test_v4_l1b2-184", "error": "RuntimeError('intermediate exceeds cap: 10523238')", "max_intermediate_elements": 10523238, "status": "meta_error"}
+{"case": "test_v4_l2-017", "error": "RuntimeError('intermediate exceeds cap: 1073741824')", "max_intermediate_elements": 1073741824, "status": "meta_error"}
+{"case": "test_v4_l2-063", "error": "RuntimeError('intermediate exceeds cap: 6574964')", "max_intermediate_elements": 6574964, "status": "meta_error"}
+{"case": "test_v4_l2-123", "error": "RuntimeError('intermediate exceeds cap: 737671872')", "max_intermediate_elements": 737671872, "status": "meta_error"}
+{"case": "test_v4_l2-132", "error": "RuntimeError('intermediate exceeds cap: 9101760')", "max_intermediate_elements": 9101760, "status": "meta_error"}
+{"case": "test_v4_l2-138", "error": "RuntimeError('Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx')", "max_intermediate_elements": 7094, "status": "meta_error"}
+{"case": "test_v4_l2-179", "error": "RuntimeError('intermediate exceeds cap: 917802144')", "max_intermediate_elements": 917802144, "status": "meta_error"}

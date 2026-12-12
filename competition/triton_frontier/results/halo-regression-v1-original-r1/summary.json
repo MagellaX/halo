@@ -1,0 +1,414 @@
+{
+  "batch_size": 16,
+  "by_domain": {
+    "instruction": {
+      "n": 96,
+      "passed": 62,
+      "truncated": 0
+    },
+    "knowledge": {
+      "n": 114,
+      "passed": 75,
+      "truncated": 6
+    },
+    "math": {
+      "n": 96,
+      "passed": 83,
+      "truncated": 3
+    },
+    "tools": {
+      "n": 96,
+      "passed": 96,
+      "truncated": 0
+    }
+  },
+  "by_kind": {
+    "instruction/case": {
+      "n": 12,
+      "passed": 7,
+      "truncated": 0
+    },
+    "instruction/dedup": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "instruction/extract": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "instruction/filter": {
+      "n": 12,
+      "passed": 4,
+      "truncated": 0
+    },
+    "instruction/json": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "instruction/lines": {
+      "n": 12,
+      "passed": 0,
+      "truncated": 0
+    },
+    "instruction/omit": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "instruction/sort": {
+      "n": 12,
+      "passed": 3,
+      "truncated": 0
+    },
+    "knowledge/abstract_algebra": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 1
+    },
+    "knowledge/anatomy": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/astronomy": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/business_ethics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/clinical_knowledge": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/college_biology": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/college_chemistry": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/college_computer_science": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/college_mathematics": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 1
+    },
+    "knowledge/college_medicine": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/college_physics": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/computer_security": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/conceptual_physics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/econometrics": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/electrical_engineering": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/elementary_mathematics": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 1
+    },
+    "knowledge/formal_logic": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/global_facts": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_biology": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_chemistry": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_computer_science": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_european_history": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_geography": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_government_and_politics": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_macroeconomics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_mathematics": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 2
+    },
+    "knowledge/high_school_microeconomics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_physics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_psychology": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/high_school_statistics": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_us_history": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/high_school_world_history": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/human_aging": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/human_sexuality": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/international_law": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/jurisprudence": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/logical_fallacies": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/machine_learning": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/management": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/marketing": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/medical_genetics": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/miscellaneous": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/moral_disputes": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/moral_scenarios": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/nutrition": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/philosophy": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/prehistory": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/professional_accounting": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/professional_law": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 0
+    },
+    "knowledge/professional_medicine": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/professional_psychology": {
+      "n": 2,
+      "passed": 0,
+      "truncated": 1
+    },
+    "knowledge/public_relations": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/security_studies": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/sociology": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/us_foreign_policy": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "knowledge/virology": {
+      "n": 2,
+      "passed": 1,
+      "truncated": 0
+    },
+    "knowledge/world_religions": {
+      "n": 2,
+      "passed": 2,
+      "truncated": 0
+    },
+    "math/gsm8k": {
+      "n": 96,
+      "passed": 83,
+      "truncated": 3
+    },
+    "tools/convert": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/forecast": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/rooms": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/route": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/search": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/shipment": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/stock": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    },
+    "tools/unavailable": {
+      "n": 12,
+      "passed": 12,
+      "truncated": 0
+    }
+  },
+  "device": "NVIDIA H200",
+  "eos_token_id": 151645,
+  "limits": {
+    "instruction": 96,
+    "knowledge": 16,
+    "math": 384,
+    "tools": 128
+  },
+  "model": "qwen3-4b-instruct-2507-cdbee75",
+  "pad_token_id": 151643,
+  "panel_sha256": "f56c3df08479407d7bf3a9289cab3079469834deb5df6e4be98fff06b156f08b",
+  "sampling": "greedy",
+  "tokenizer": "qwen3-4b-instruct-2507-cdbee75",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "version": "halo-regression-v1",
+  "wall_s": 111.246477367
+}

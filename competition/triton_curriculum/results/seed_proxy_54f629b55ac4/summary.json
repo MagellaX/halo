@@ -1,0 +1,28 @@
+{
+  "all_full_pass_groups": 3,
+  "expected_advantage_mse": {
+    "0.25": {
+      "audit_only": 1.0312743037281582,
+      "proxy_plus_audit": 0.6855954202013317
+    },
+    "0.5": {
+      "audit_only": 0.3437581012427194,
+      "proxy_plus_audit": 0.2285318067337772
+    },
+    "0.75": {
+      "audit_only": 0.11458603374757312,
+      "proxy_plus_audit": 0.07617726891125906
+    }
+  },
+  "groups": 13,
+  "known_groups": 13,
+  "mean_full_advantage_sq": 0.3437581012427194,
+  "mean_proxy_error_sq": 0.2285318067337772,
+  "panel": "seed",
+  "proxy_fail_full_pass": 0,
+  "proxy_pass_full_fail": 2,
+  "proxy_wall_s": 37.71646925713867,
+  "screen": "/mnt/checkpoints/seed-screen-8d8788ec8d44",
+  "unknown_groups": 0,
+  "wall_s": 40.37437116820365
+}

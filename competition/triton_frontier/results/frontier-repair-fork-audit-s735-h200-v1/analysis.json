@@ -1,0 +1,36 @@
+{
+  "arms": {
+    "current": {
+      "best_checked_correct_and_faster": 1,
+      "changed_transitions": 20,
+      "proxy_s": 133.197,
+      "strict_s": 165.92,
+      "turn4_correct": 1,
+      "turn4_correct_and_faster": 1,
+      "turn4_success_lost_by_turn8": 1,
+      "turn8_correct": 0,
+      "turn8_correct_and_faster": 0,
+      "turn8_recovery_after_turn4": 0
+    },
+    "detailed": {
+      "best_checked_correct_and_faster": 0,
+      "changed_transitions": 18,
+      "proxy_s": 134.303,
+      "strict_s": 164.143,
+      "turn4_correct": 0,
+      "turn4_correct_and_faster": 0,
+      "turn4_success_lost_by_turn8": 0,
+      "turn8_correct": 0,
+      "turn8_correct_and_faster": 0,
+      "turn8_recovery_after_turn4": 0
+    }
+  },
+  "completed_pairs": 8,
+  "pairs": {
+    "turn4_current_only": 1,
+    "turn4_detailed_only": 0,
+    "turn8_current_only": 0,
+    "turn8_detailed_only": 0
+  },
+  "turn1_correct_and_faster": 0
+}

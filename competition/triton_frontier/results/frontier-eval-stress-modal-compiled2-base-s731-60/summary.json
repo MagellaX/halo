@@ -1,0 +1,38 @@
+{
+  "adapter": null,
+  "base": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+  "base_skipped": false,
+  "benchmark_baseline": "compiled",
+  "panel": "stress",
+  "panel_sha256": "f00430590e8afc6fae7b7c5bbaebd3d2700bbf0523640a9fac03df175e69660b",
+  "results": {
+    "base": {
+      "cases": 16,
+      "per_seed": {
+        "731": {
+          "correct": 7,
+          "fast_105": 7,
+          "median_correct_speedup": 1.762817436530262
+        },
+        "732": {
+          "correct": 10,
+          "fast_105": 10,
+          "median_correct_speedup": 1.822104924515061
+        },
+        "733": {
+          "correct": 11,
+          "fast_105": 11,
+          "median_correct_speedup": 1.8812715250768695
+        }
+      },
+      "seeds": [
+        731,
+        732,
+        733
+      ]
+    }
+  },
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "wall_s": 859.0899129
+}

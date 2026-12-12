@@ -1,0 +1,287 @@
+{
+  "confirmation_panel": "e47a51d580cfb3daa9751ffaf547f2ef45daeec873713f1497a97ca020ae6686",
+  "exploratory_screen": {
+    "by_stage": {
+      "merged": {
+        "alternate_passed": 85,
+        "delimiter_recovered": 14,
+        "n": 96,
+        "passed": 71,
+        "trailing_delimiter": 15,
+        "truncated": 3
+      },
+      "original": {
+        "alternate_passed": 86,
+        "delimiter_recovered": 3,
+        "n": 96,
+        "passed": 83,
+        "trailing_delimiter": 3,
+        "truncated": 3
+      },
+      "warm": {
+        "alternate_passed": 87,
+        "delimiter_recovered": 15,
+        "n": 96,
+        "passed": 72,
+        "trailing_delimiter": 15,
+        "truncated": 2
+      }
+    },
+    "paired": {
+      "original_to_merged": {
+        "alternate_passed": {
+          "both_fail": 8,
+          "both_pass": 83,
+          "delta": -1,
+          "delta_percentage_points": -1.0417,
+          "gained": 2,
+          "gains_from_truncation": 1,
+          "losses_to_truncation": 1,
+          "lost": 3,
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 96
+        },
+        "both_finished": {
+          "merged": {
+            "alternate_passed": 84,
+            "passed": 71
+          },
+          "n": 92,
+          "original": {
+            "alternate_passed": 85,
+            "passed": 82
+          }
+        },
+        "passed": {
+          "both_fail": 11,
+          "both_pass": 69,
+          "delta": -12,
+          "delta_percentage_points": -12.5,
+          "gained": 2,
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 1,
+          "lost": 14,
+          "mcnemar_exact_descriptive_p": 0.004180908203125,
+          "n": 96
+        }
+      },
+      "original_to_warm": {
+        "alternate_passed": {
+          "both_fail": 8,
+          "both_pass": 85,
+          "delta": 1,
+          "delta_percentage_points": 1.0417,
+          "gained": 2,
+          "gains_from_truncation": 1,
+          "losses_to_truncation": 0,
+          "lost": 1,
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 96
+        },
+        "both_finished": {
+          "n": 93,
+          "original": {
+            "alternate_passed": 86,
+            "passed": 83
+          },
+          "warm": {
+            "alternate_passed": 86,
+            "passed": 72
+          }
+        },
+        "passed": {
+          "both_fail": 11,
+          "both_pass": 70,
+          "delta": -11,
+          "delta_percentage_points": -11.4583,
+          "gained": 2,
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 13,
+          "mcnemar_exact_descriptive_p": 0.00738525390625,
+          "n": 96
+        }
+      },
+      "warm_to_merged": {
+        "alternate_passed": {
+          "both_fail": 9,
+          "both_pass": 85,
+          "delta": -2,
+          "delta_percentage_points": -2.0833,
+          "gained": 0,
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 1,
+          "lost": 2,
+          "mcnemar_exact_descriptive_p": 0.5,
+          "n": 96
+        },
+        "both_finished": {
+          "merged": {
+            "alternate_passed": 85,
+            "passed": 71
+          },
+          "n": 93,
+          "warm": {
+            "alternate_passed": 86,
+            "passed": 72
+          }
+        },
+        "passed": {
+          "both_fail": 21,
+          "both_pass": 68,
+          "delta": -1,
+          "delta_percentage_points": -1.0417,
+          "gained": 3,
+          "gains_from_truncation": 0,
+          "losses_to_truncation": 0,
+          "lost": 4,
+          "mcnemar_exact_descriptive_p": 1.0,
+          "n": 96
+        }
+      }
+    }
+  },
+  "independent_remainder": {
+    "by_stage": {
+      "merged": {
+        "alternate_passed": 1131,
+        "delimiter_recovered": 179,
+        "n": 1223,
+        "passed": 952,
+        "trailing_delimiter": 192,
+        "truncated": 42
+      },
+      "original": {
+        "alternate_passed": 1105,
+        "delimiter_recovered": 34,
+        "n": 1223,
+        "passed": 1071,
+        "trailing_delimiter": 38,
+        "truncated": 74
+      },
+      "warm": {
+        "alternate_passed": 1124,
+        "delimiter_recovered": 168,
+        "n": 1223,
+        "passed": 956,
+        "trailing_delimiter": 179,
+        "truncated": 54
+      }
+    },
+    "paired": {
+      "original_to_merged": {
+        "alternate_passed": {
+          "both_fail": 74,
+          "both_pass": 1087,
+          "delta": 26,
+          "delta_percentage_points": 2.1259,
+          "gained": 44,
+          "gains_from_truncation": 36,
+          "losses_to_truncation": 6,
+          "lost": 18,
+          "mcnemar_exact_descriptive_p": 0.0012990027709550095,
+          "n": 1223
+        },
+        "both_finished": {
+          "merged": {
+            "alternate_passed": 1095,
+            "passed": 926
+          },
+          "n": 1138,
+          "original": {
+            "alternate_passed": 1099,
+            "passed": 1065
+          }
+        },
+        "passed": {
+          "both_fail": 112,
+          "both_pass": 912,
+          "delta": -119,
+          "delta_percentage_points": -9.7302,
+          "gained": 40,
+          "gains_from_truncation": 26,
+          "losses_to_truncation": 6,
+          "lost": 159,
+          "mcnemar_exact_descriptive_p": 5.425322301699288e-18,
+          "n": 1223
+        }
+      },
+      "original_to_warm": {
+        "alternate_passed": {
+          "both_fail": 76,
+          "both_pass": 1082,
+          "delta": 19,
+          "delta_percentage_points": 1.5536,
+          "gained": 42,
+          "gains_from_truncation": 33,
+          "losses_to_truncation": 12,
+          "lost": 23,
+          "mcnemar_exact_descriptive_p": 0.024811974571552164,
+          "n": 1223
+        },
+        "both_finished": {
+          "n": 1131,
+          "original": {
+            "alternate_passed": 1093,
+            "passed": 1059
+          },
+          "warm": {
+            "alternate_passed": 1091,
+            "passed": 930
+          }
+        },
+        "passed": {
+          "both_fail": 109,
+          "both_pass": 913,
+          "delta": -115,
+          "delta_percentage_points": -9.4031,
+          "gained": 43,
+          "gains_from_truncation": 26,
+          "losses_to_truncation": 12,
+          "lost": 158,
+          "mcnemar_exact_descriptive_p": 1.2029474524850224e-16,
+          "n": 1223
+        }
+      },
+      "warm_to_merged": {
+        "alternate_passed": {
+          "both_fail": 84,
+          "both_pass": 1116,
+          "delta": 7,
+          "delta_percentage_points": 0.5724,
+          "gained": 15,
+          "gains_from_truncation": 11,
+          "losses_to_truncation": 4,
+          "lost": 8,
+          "mcnemar_exact_descriptive_p": 0.21003961563110352,
+          "n": 1223
+        },
+        "both_finished": {
+          "merged": {
+            "alternate_passed": 1120,
+            "passed": 944
+          },
+          "n": 1164,
+          "warm": {
+            "alternate_passed": 1120,
+            "passed": 952
+          }
+        },
+        "passed": {
+          "both_fail": 230,
+          "both_pass": 915,
+          "delta": -4,
+          "delta_percentage_points": -0.3271,
+          "gained": 37,
+          "gains_from_truncation": 8,
+          "losses_to_truncation": 4,
+          "lost": 41,
+          "mcnemar_exact_descriptive_p": 0.7343420330298468,
+          "n": 1223
+        }
+      }
+    }
+  },
+  "interpretation": "The first 96 examples suggested the delimiter hypothesis. Both rules were frozen before testing the other 1223. The secondary rule permits one closing #### after the number. All truncated answers fail. Descriptive paired tests do not establish equivalence.",
+  "original_panel": "f56c3df08479407d7bf3a9289cab3079469834deb5df6e4be98fff06b156f08b"
+}

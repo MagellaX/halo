@@ -1,0 +1,21 @@
+{
+  "by_dataset": {
+    "drt": {
+      "correct": 0,
+      "n": 24
+    },
+    "kbv": {
+      "correct": 6,
+      "n": 54
+    }
+  },
+  "correct": 6,
+  "correct_faster_105": 0,
+  "outputs": 78,
+  "selection_sha256": "51f01786bfcd02052b1f938201cd10e53cf310aee45b2c9dfe51a2bd3890d370",
+  "source_sha": "e4fca8e0ed7e6038cefcb4ff6332038a90f3ad1b",
+  "status": {
+    "scored": 78
+  },
+  "variant": "broad"
+}

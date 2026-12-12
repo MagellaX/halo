@@ -1,0 +1,27 @@
+{
+  "correct_turns": 0,
+  "error_types": {
+    "SyntaxError": 5,
+    "ValueError": 25,
+    "test_failure": 6
+  },
+  "fast_distinct_tasks": 0,
+  "fast_task_ids": [],
+  "fast_turns": 0,
+  "first_turn_fast": 0,
+  "generation_limit": 4096,
+  "max_turns": 1,
+  "measured_turns": 36,
+  "model_id": "hkust-nlp/drkernel-8b",
+  "model_revision": "990fe42cd4970686b50d9e84f25043270618ed7f",
+  "prompt_style": "example_prefill_chatstop",
+  "run_tag": "drkernel8b-composition-repair-v1-example-prefill-chatstop-4096",
+  "seeds": [
+    731,
+    732,
+    733
+  ],
+  "selection_sha": "f5df54af250b34cd897abf4565238fd3f6ced3464c868359b2bb30d24de8dbd5",
+  "source_sha": "3efebde0606b7779dd372cb80b3a1d865d29f34b",
+  "tasks": 12
+}

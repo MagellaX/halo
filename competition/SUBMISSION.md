@@ -1,45 +1,65 @@
 # Submission
 
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
+**ft-hf · Qwen/Qwen3-4B-Instruct-2507 · Modal · Team lead @MagellaX**
 
-## Track
+Public fork branch `submission/ft-hf`
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
+## What I changed
 
-## What changed and why
+I used Halo to fine-tune Qwen to write fused Triton kernels. After two
+supervised stages I sampled four kernels per prompt and ran a CPU check.
+For randomly selected groups I checked every distinct answer on an H200
+and corrected the group's relative rewards using its sampling probability.
+The GPU reward measures correctness and speed against compiled PyTorch.
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+## What improved
 
-## Result
+I changed the order of operations in 16 programs across four families
+seen in training. Each program got three draws. Sampling seeds use the same pair-specific
+offset for both versions. The checkpoints ran in separate H200 calls. A win requires all three
+numerical tests to pass and a geometric mean speedup over 1.05× on H200.
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+| Checkpoint | Edited programs correct and fast | Both versions correct |
+| --- | ---: | ---: |
+| Original Qwen | 0/48 | 0/48 |
+| Supervised warm start | 19/48 | 16/48 |
+| Merged audited checkpoint, seed 731 | **22/48** | **20/48** |
+
+The edited result is a separate measure from the original paired test.
+Draws from one program are correlated. Most of the improvement came
+before RL. In the separate three-seed training comparison, auditing cut
+strict calls from 551 to 131 and summed verifier time from 5,796.7 to
+1,698.7 seconds. This measures verifier work. The CPU-only policies
+scored highest on the paired edits. Auditing has yet to show a reliable
+quality advantage. On a strict math check, the original scored
+1,071/1,223 and the merged checkpoint 952/1,223. Formatting explains
+most of the misses.
 
 ## How to reproduce
 
+Run the command below with one H200 from the final checkout. Read
+`changed_fast_fraction`. Repeat with the original model at the revision
+in the manifest. The evaluator is part of this change. The
+[training guide](triton_frontier/release/WARM.md) covers both supervised
+stages and the audited RL run. The [transfer report](triton_frontier/TRANSFER_RESULTS.md)
+includes the controls and regressions.
+
 ```bash
-# the one command from run.command in submission.yaml
+python -m competition.triton_frontier.eval_public \
+  --model alpha69420/halo-kernel-audit-qwen3-4b --panel contrast \
+  --panel-seed 638973155 --turns 1 --benchmark-baseline compiled
 ```
 
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+## What this builds on
 
-## What it builds on
+- [Kernel environment and verifier by Josephrp (Tonic)](kernel_eval/upstream/SOURCE.md)
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+- [Audit the Group, Not the Patch](https://portfolio.nazmus-sakib-touhid.app/blog/audit-the-group-not-the-patch)
+- [Audit Where Hacks Pay](https://arxiv.org/abs/2610.35716)
 
-## Limits
-
-<!-- Where it does not help, what it costs, what you did not test. -->
+The [transfer report](triton_frontier/TRANSFER_RESULTS.md) and [broad tests](triton_frontier/DRTRITON_BROAD_GATE.md)
+document the third-party diagnostic datasets and adapted kernels.
 
 ## Acknowledgment
 
-<!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
-
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @MagellaX, 2026-12-02

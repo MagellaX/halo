@@ -1,0 +1,66 @@
+{
+  "original_verdict": {
+    "all_pass": true,
+    "benchmark_baseline": "compiled",
+    "error": null,
+    "gate": "triton-v2-cudagraph",
+    "geom_speedup": 9.482946949280743,
+    "n_pass": 8,
+    "n_tests": 8,
+    "test_errors": [],
+    "triton_launches": 8
+  },
+  "repeats": [
+    {
+      "index": 0,
+      "verdict": {
+        "all_pass": true,
+        "benchmark_baseline": "compiled",
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": 9.582896675027698,
+        "n_pass": 8,
+        "n_tests": 8,
+        "test_errors": [],
+        "triton_launches": 8
+      },
+      "verifier_s": 9.728096507999998
+    },
+    {
+      "index": 1,
+      "verdict": {
+        "all_pass": true,
+        "benchmark_baseline": "compiled",
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": 9.572231084687392,
+        "n_pass": 8,
+        "n_tests": 8,
+        "test_errors": [],
+        "triton_launches": 8
+      },
+      "verifier_s": 8.967531398000002
+    },
+    {
+      "index": 2,
+      "verdict": {
+        "all_pass": true,
+        "benchmark_baseline": "compiled",
+        "error": null,
+        "gate": "triton-v2-cudagraph",
+        "geom_speedup": 9.565790269436052,
+        "n_pass": 8,
+        "n_tests": 8,
+        "test_errors": [],
+        "triton_launches": 8
+      },
+      "verifier_s": 8.571995818999998
+    }
+  ],
+  "source_sha256": "2fc8fcb454de31e12e8041572c1684e191e1ab7baf05db42927b8f871150ac31",
+  "task": [
+    "kbv",
+    12,
+    731
+  ]
+}

@@ -1,0 +1,41 @@
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+dataset: /mnt/checkpoints/curriculum-a9877a9ca256/train_dataset
+conversation_field: messages
+train_on_completions_only: true
+assistant_message_template: "<|im_start|>assistant\n"
+use_peft: true
+lora_r: 32
+lora_alpha: 64
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+num_train_epochs: 3.0
+gradient_accumulation_steps: 1
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+learning_rate: 5.0e-5
+lr_scheduler_type: constant
+warmup_steps: 10
+max_length: 2048
+packing: false
+output_dir: /mnt/checkpoints/curriculum-a9877a9ca256/adapter
+eval_strategy: 'no'
+save_strategy: steps
+save_steps: 186
+save_total_limit: 3
+save_only_model: true
+logging_steps: 10
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+seed: 731
+bf16: true

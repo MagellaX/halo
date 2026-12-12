@@ -1,0 +1,8 @@
+{
+  "arm": "proxy",
+  "checkpoint": "/mnt/checkpoints/frontier-rl-modal-compiled2-proxy-s732-60/adapter/checkpoint-60",
+  "seed": 732,
+  "selection": 31,
+  "steps": 60,
+  "wall_s": 390.096533023
+}

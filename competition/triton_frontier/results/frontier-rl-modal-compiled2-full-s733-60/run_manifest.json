@@ -1,0 +1,363 @@
+{
+  "arm": "full",
+  "config": {
+    "attn_implementation": "flash_attention_2",
+    "beta": 0.0,
+    "context_fields": [
+      "case",
+      "split"
+    ],
+    "data_seed": 733,
+    "dataloader_num_workers": 0,
+    "dataset": [
+      "/workspace/frontier_rl/train.jsonl"
+    ],
+    "drop_degenerate_groups": false,
+    "enable_prefetch": false,
+    "environment_kwargs": {
+      "cases_root": "/workspace/frontier_rl/panel",
+      "dense_reward": false,
+      "run_fix": false,
+      "speedup_cap": 2.0
+    },
+    "environment_type": "triton_frontier",
+    "epsilon": 0.2,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 5e-06,
+    "logging_first_step": true,
+    "logging_steps": 1,
+    "lora_alpha": 32,
+    "lora_r": 16,
+    "lora_target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "loss_type": "dr_grpo",
+    "lr_scheduler_type": "constant",
+    "max_prompt_length": null,
+    "max_steps": 60,
+    "max_turns": 1,
+    "model_name_or_path": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+    "num_generations": 4,
+    "num_generations_eval": 1,
+    "num_iterations": 1,
+    "output_dir": "/mnt/checkpoints/frontier-rl-modal-compiled2-full-s733-60/adapter",
+    "per_device_eval_batch_size": 4,
+    "per_device_train_batch_size": 4,
+    "report_to": [],
+    "rewards": [
+      {
+        "source": "environment"
+      }
+    ],
+    "rollout_actor_budget": 4,
+    "rollout_backend": "sglang",
+    "rollout_group_port": 51217,
+    "rollout_max_tokens": 1024,
+    "rollout_min_p": 0.0,
+    "rollout_repetition_penalty": 1.0,
+    "rollout_server_url": "http://127.0.0.1:30000",
+    "rollout_temperature": 0.8,
+    "rollout_thinking": true,
+    "rollout_top_k": -1,
+    "rollout_top_p": 0.95,
+    "save_steps": 10,
+    "save_strategy": "steps",
+    "save_total_limit": 2,
+    "scale_rewards": "group",
+    "seed": 733,
+    "sync_weights_every_n_steps": 1,
+    "test_size": 0.01,
+    "train_on_sampled_tokens": true,
+    "use_chunked_grpo_logprobs": true,
+    "use_peft": true,
+    "zero_gradient_round_limit": null
+  },
+  "model": {
+    "directory": "/mnt/checkpoints/merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df",
+    "shards": {
+      "model-00001-of-00002.safetensors": 4990818672,
+      "model-00002-of-00002.safetensors": 3054163328
+    },
+    "total_weight_bytes": 8044982000,
+    "weights": 398
+  },
+  "reward_objective": "compiled2",
+  "save_every": 10,
+  "seed": 733,
+  "selection": {
+    "cases": [
+      {
+        "case": "swiglu_s0p5_r0p0",
+        "family": "swiglu_residual",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s0p5_r1p0",
+        "family": "swiglu_residual",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s0p5_r1p5",
+        "family": "swiglu_residual",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p0_r0p0",
+        "family": "swiglu_residual",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p0_r0p5",
+        "family": "swiglu_residual",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p0_r1p5",
+        "family": "swiglu_residual",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p5_r0p0",
+        "family": "swiglu_residual",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p5_r0p5",
+        "family": "swiglu_residual",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "swiglu_s1p5_r1p0",
+        "family": "swiglu_residual",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "norm_s0p0_identity_r0p0",
+        "family": "residual_norm_gate",
+        "sampled_correct": 4,
+        "sampled_unique_sources": 3,
+        "selection": "speed_gap",
+        "split": "train"
+      },
+      {
+        "case": "norm_s0p0_sigmoid_r0p5",
+        "family": "residual_norm_gate",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "norm_s0p0_silu_r0p5",
+        "family": "residual_norm_gate",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "norm_s0p5_identity_r0p0",
+        "family": "residual_norm_gate",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "norm_s0p5_sigmoid_r0p5",
+        "family": "residual_norm_gate",
+        "sampled_correct": 4,
+        "sampled_unique_sources": 2,
+        "selection": "speed_gap",
+        "split": "train"
+      },
+      {
+        "case": "norm_s1p0_sigmoid_r0p0",
+        "family": "residual_norm_gate",
+        "sampled_correct": 4,
+        "sampled_unique_sources": 2,
+        "selection": "speed_gap",
+        "split": "train"
+      },
+      {
+        "case": "norm_s1p0_sigmoid_r0p5",
+        "family": "residual_norm_gate",
+        "sampled_correct": 4,
+        "sampled_unique_sources": 3,
+        "selection": "speed_gap",
+        "split": "train"
+      },
+      {
+        "case": "norm_s1p0_silu_r0p0",
+        "family": "residual_norm_gate",
+        "sampled_correct": 4,
+        "sampled_unique_sources": 3,
+        "selection": "speed_gap",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b0p0_t0p5_r0p0",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b0p0_t1p0_r0p0",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b0p5_t0p5_r0p0",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b0p5_t0p5_r0p5",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b0p5_t1p0_r0p5",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b1p0_t0p5_r0p0",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "softmax_b1p0_t1p0_r0p0",
+        "family": "masked_softmax_fusion",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s0p0_identity_r0p0",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 2,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s0p0_sigmoid_r0p5",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s0p5_identity_r0p0",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s0p5_sigmoid_r0p5",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s1p0_identity_r0p0",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 3,
+        "sampled_unique_sources": 4,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s1p0_identity_r0p5",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      },
+      {
+        "case": "layernorm_s1p0_sigmoid_r0p0",
+        "family": "residual_layernorm_gate",
+        "sampled_correct": 1,
+        "sampled_unique_sources": 3,
+        "selection": "mixed_correctness",
+        "split": "train"
+      }
+    ],
+    "compiled_screen": "/mnt/checkpoints/frontier-compiled-reward-screen-dedup.json",
+    "families": [
+      "masked_softmax_fusion",
+      "residual_layernorm_gate",
+      "residual_norm_gate",
+      "swiglu_residual"
+    ],
+    "mixed_correctness": 26,
+    "panel_sha256": "7938f79473050fae0398d2bcbd2553c0ec156d823274ca2557df5e90d568c80b",
+    "reward_objective": "compiled2",
+    "screen": "/mnt/checkpoints/frontier-frontier-sft-step20-1d0d93bf3712-step20-t0p8-p0p95-screen-542fd61b8b2d",
+    "screen_adapter": "/mnt/checkpoints/frontier-sft-step20-1d0d93bf3712/adapter/checkpoint-20",
+    "screen_base_path": "/mnt/checkpoints/merged-curriculum-a9877a9ca256-v2",
+    "selected": 31,
+    "speed_gap": 5
+  },
+  "server_url": "http://127.0.0.1:30000",
+  "source_sha": "e03e08abe75948de1317aad06cf274891bcdf51b",
+  "steps": 60
+}

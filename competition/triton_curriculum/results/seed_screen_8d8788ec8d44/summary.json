@@ -1,0 +1,17 @@
+{
+  "adapter": "/mnt/checkpoints/curriculum-a9877a9ca256/adapter/checkpoint-558",
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "correct": 15,
+  "correct_faster_105": 9,
+  "estimated_gpu_usd": 0.6806777425597222,
+  "full_verifier_s": 208.3516644849733,
+  "generation_s": 186.4417377159989,
+  "groups": 13,
+  "meaningful_reward_groups": 3,
+  "nonflat_groups": 6,
+  "panel": "seed",
+  "panel_sha256": "285fce4528e87cd6cf691f1ca726c8c51699c1d17b4da243a98a462a9deb3e93",
+  "quoted_usd_per_hour": 5.0,
+  "samples": 52,
+  "wall_s": 490.08797464300005
+}

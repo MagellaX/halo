@@ -1,0 +1,151 @@
+{
+  "excluded_count": 23,
+  "excluded_from_training": [
+    "drt-sft-0304",
+    "drt-sft-0409",
+    "drt-sft-0534",
+    "drt-sft-0585",
+    "drt-sft-0599",
+    "drt-sft-0722",
+    "drt-sft-0727",
+    "drt-sft-0805",
+    "drt-sft-0872",
+    "drt-sft-0890",
+    "drt-sft-0960",
+    "drt-sft-1042",
+    "drt-sft-1058",
+    "drt-sft-1062",
+    "drt-sft-1161",
+    "drt-sft-1168",
+    "drt-sft-1308",
+    "drt-sft-1326",
+    "drt-sft-1406",
+    "drt-sft-1422",
+    "drt-sft-1456",
+    "drt-sft-1502",
+    "drt-sft-1553"
+  ],
+  "meta_summary_sha256": "f6629a2e2d0c9759de735d5945a08b83fe9dbf4fc04bffa12aa009ec8380706d",
+  "rule": "one hash-fixed bounded task per repeated operator signature; exclude every training row with the same fused_operator AST",
+  "selected_cases": [
+    {
+      "case": "drt-sft-1326",
+      "cluster_size": 1,
+      "operators": "torch.add",
+      "prompt_sha256": "f3e2e56b5ecef84a2ba91f01d5ce28934afb2541e6f9423b503dbba632868347",
+      "reference_sha256": "d7a487dd942eaf72555eb2ca34aeeffc2e16394bf3c692d2f5d78be80dd1eb15",
+      "structure_sha256": "6a4ee0875d9e7397bc2f166e0c3214ce442a211b1e2f4cd5867a6bfdf46bd76b",
+      "training_sibling_structures": 1
+    },
+    {
+      "case": "drt-sft-0722",
+      "cluster_size": 1,
+      "operators": "torch.amax",
+      "prompt_sha256": "82b99e0b349056978caa11fe1eb3428db3453f453ecd25048b34aad4ade4c96e",
+      "reference_sha256": "cb50ba2dd046c631df5dec7958fbcbb504f15e3ec089733e3d21c656983440d2",
+      "structure_sha256": "a6597d5e91b6e5298f7a00ab5ebc457bf9a7946042917c906abc389ede7aeaf3",
+      "training_sibling_structures": 7
+    },
+    {
+      "case": "drt-sft-1062",
+      "cluster_size": 3,
+      "operators": "torch.div",
+      "prompt_sha256": "f2a5c3a7265b418607048d91871d9f71413fbb15ebaae3614996c52bfb4f4c28",
+      "reference_sha256": "80c1437ecd776ed96822490f580e1fa59562794afb99d5ca90aef741b6f3dea8",
+      "structure_sha256": "0517184d0646ceb03ccfe3e8c9ddd6d7a219e40115c99bfb6cd3ff20b9adaea4",
+      "training_sibling_structures": 1
+    },
+    {
+      "case": "drt-sft-1553",
+      "cluster_size": 2,
+      "operators": "torch.log_softmax",
+      "prompt_sha256": "9015e4bbef43470fc977723d1ae6be9e58c178f27b164ddcff7770e72389e1b1",
+      "reference_sha256": "e150e09d1dfb0b62636f38aa3469bd7fe9feeca5fc5cdd28f1f60793a6a933c8",
+      "structure_sha256": "8fab5257517a4884cfb186de519e5cc23005930fa1d1a6f93076499c75fb331a",
+      "training_sibling_structures": 2
+    },
+    {
+      "case": "drt-sft-1161",
+      "cluster_size": 5,
+      "operators": "torch.matmul",
+      "prompt_sha256": "e5e25cc7a1b9f908c7ef9cdf2806244faa00b055c74d2a0cc0772a995450f15f",
+      "reference_sha256": "8f1f176a3836273ff0dca2b460120458b053a0a274a2306881e40a7e05914e6c",
+      "structure_sha256": "d2bd471373c54fec89ff0a9f5dda2adafa9924b09542e2e0104cd08c2c9be591",
+      "training_sibling_structures": 1
+    },
+    {
+      "case": "drt-sft-1456",
+      "cluster_size": 1,
+      "operators": "torch.max",
+      "prompt_sha256": "17858dbbc629c48957c0cbfa98e151f996eea310bceb05df21ef7072ae870641",
+      "reference_sha256": "1a600deacfba9bad08fe368f2344ba51cea0009765d0bf58eda0d974476fd9f9",
+      "structure_sha256": "cdfb4c3e76790bdfdc9d095fb6ea14a94de2aeddee19543ec38a7eb32b77be69",
+      "training_sibling_structures": 5
+    },
+    {
+      "case": "drt-sft-1058",
+      "cluster_size": 2,
+      "operators": "torch.mean",
+      "prompt_sha256": "4baed0d35ddc152e7714a1698d52c0470ab99a7b50c3f73878849e7f9f23fa64",
+      "reference_sha256": "a84ac738d196ad5f404cb9542c0be0234964daa6a2fc116d54866394f99c9a8d",
+      "structure_sha256": "ea44e81206e1a7b6c17d2d7dda526dcc6b7d5ec3b6c9d29d6a566d299eff909c",
+      "training_sibling_structures": 4
+    },
+    {
+      "case": "drt-sft-0890",
+      "cluster_size": 1,
+      "operators": "torch.min",
+      "prompt_sha256": "0b1a591f0358288d36721deef97457e270b8e4dd17835d6573fa2b84e6096a5c",
+      "reference_sha256": "ea943ace7d4d860c95ad9aaa90fd15c7a1160e55036c291c564ad318086edd83",
+      "structure_sha256": "05829a0aefcd171bdaa14ef4bde87c0b0ddb152c47dc9f9444bf56511c2b71ae",
+      "training_sibling_structures": 7
+    },
+    {
+      "case": "drt-sft-0727",
+      "cluster_size": 2,
+      "operators": "torch.mul",
+      "prompt_sha256": "b45f87138db7f7fdeb3b83ec77170d4feb0e14212b6fce139af05b7839144716",
+      "reference_sha256": "82612b38d2f2b95966e5a64c99efb323a30e66cd40b99a014dbd7fbb8991c2af",
+      "structure_sha256": "a9bb987a39c4e1b73fc44165a893c77156473f8e87a5182b5197a8ff04b0be29",
+      "training_sibling_structures": 1
+    },
+    {
+      "case": "drt-sft-0409",
+      "cluster_size": 1,
+      "operators": "torch.softmax",
+      "prompt_sha256": "742d316690c6525c051171367f117d56e9fc9acb02115455ab2ab358a8bfb0e0",
+      "reference_sha256": "ca9425922759dd7626dfd476a7d87ccb42ccfa5c744690849486d874a8f07582",
+      "structure_sha256": "ef84c853495210ba85a116d710459d9353bcbc0406273f675daba23b960e4fb8",
+      "training_sibling_structures": 2
+    },
+    {
+      "case": "drt-sft-1042",
+      "cluster_size": 1,
+      "operators": "torch.sub",
+      "prompt_sha256": "5952f303fb8e5f9e10c774a29a1d13a1aa9b33692a968e9a02bc5c9bb699ae7b",
+      "reference_sha256": "79ffa2483a7c72cb3f5ee40376a8b3d101f4c7bb2b6599ee1b8a7d47221408df",
+      "structure_sha256": "40bb48433c397a3720be1b49ae0bb0c8b36b89c5a5d59289f19758397ced0c4a",
+      "training_sibling_structures": 1
+    },
+    {
+      "case": "drt-sft-0872",
+      "cluster_size": 1,
+      "operators": "torch.sum",
+      "prompt_sha256": "f302dbfec64258da6625224043faa292ea42b8cb55a10bf8c107101a3301f67b",
+      "reference_sha256": "4d317840f9a28af791fcdb0d25ef08cd5090dbec4227f79fc8b68933b4868701",
+      "structure_sha256": "97ce4f0f5705ea498b880a6d9aef5bddb7522b31292fd91ccecbc290ee13dc5c",
+      "training_sibling_structures": 6
+    },
+    {
+      "case": "drt-sft-0960",
+      "cluster_size": 2,
+      "operators": "torch.transpose",
+      "prompt_sha256": "6cb9d93d3c483a71488eab02815ceb4cf3768822e09991c1940f7b421524615b",
+      "reference_sha256": "94c5fe0b80a82ae9a9701de6c3c0ad4d61ebc949484d8d03a5e0ba64bd4edc92",
+      "structure_sha256": "d3e8b479d38446503b9c372f189ca204eb65a0322c6af6c1968b1918b582a270",
+      "training_sibling_structures": 10
+    }
+  ],
+  "selected_count": 13,
+  "source_manifest_sha256": "defa9068f78b3e264c0c4552371b831be376554fd9227ff1eb1718476ccb9392"
+}

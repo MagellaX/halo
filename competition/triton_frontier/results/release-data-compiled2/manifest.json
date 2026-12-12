@@ -1,0 +1,31 @@
+{
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "curriculum_panel_sha256": "2a301a555c68943d4d98b49b5fbd2beb4298e24e870901a120334433c6d617d1",
+  "files": {
+    "curriculum_sft.jsonl": {
+      "rows": 186,
+      "sha256": "bb8160c3807c650826ad72e3345f1750917f9f9ad3584f99e1d66c2cca6c89a9"
+    },
+    "fresh_eval.jsonl": {
+      "rows": 16,
+      "sha256": "4a39bca1e897a08acfc838b6d4c5f6feb98f9c2ab72e93db12879feb55910dae"
+    },
+    "frontier_sft.jsonl": {
+      "rows": 120,
+      "sha256": "258f4d4b998eed179627d82a7083cc4586b305949c9a15ac51d2ddb40d49bb3d"
+    },
+    "novel_eval.jsonl": {
+      "rows": 8,
+      "sha256": "969e7b970f6abafda8abdf23659bbae2a37a6471dd86e2c522584e2eeed6fa5d"
+    },
+    "selected_rl_prompts.jsonl": {
+      "rows": 31,
+      "sha256": "bad2cae7830ae87298301449ea4bc65cf2957e4c428edbc58a9c0713d506dcbc"
+    }
+  },
+  "fresh_panel_sha256": "013dfc1bf33dd736aac2c9cacce9bf5a8f2a2650464f6a0ce78a11719960b1fb",
+  "frontier_panel_sha256": "7938f79473050fae0398d2bcbd2553c0ec156d823274ca2557df5e90d568c80b",
+  "notes": "SFT rows match the training messages; RL rows reconstruct the frozen selection. Evaluation rows are exact-prompt disjoint, but the fresh split shares four operator templates with training.",
+  "novel_panel_sha256": "d01a64a6b5ffd87a87b0fc410f4d9c6a2a59bf9fcd5c8402a5c1a9f23898697d"
+}

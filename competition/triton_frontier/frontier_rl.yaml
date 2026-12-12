@@ -1,0 +1,74 @@
+model_name_or_path: /mnt/checkpoints/MERGED_SELECTED_MODEL
+attn_implementation: flash_attention_2
+
+environment_type: triton_frontier
+max_turns: 1
+environment_kwargs:
+  cases_root: /workspace/frontier_rl/panel
+  run_fix: false
+  dense_reward: false
+  speedup_cap: 4.0
+rewards:
+  - source: environment
+
+rollout_actor_budget: 4
+rollout_backend: sglang
+rollout_server_url: http://localhost:30000
+rollout_group_port: 51217
+rollout_temperature: 0.8
+rollout_top_p: 0.95
+rollout_top_k: -1
+rollout_min_p: 0.0
+rollout_repetition_penalty: 1.0
+rollout_max_tokens: 1024
+rollout_thinking: true
+enable_prefetch: false
+sync_weights_every_n_steps: 1
+train_on_sampled_tokens: true
+
+dataset:
+  - /workspace/frontier_rl/train.jsonl
+test_size: 0.01
+context_fields:
+  - case
+  - split
+max_prompt_length: null
+
+num_generations: 4
+num_generations_eval: 1
+beta: 0.0
+num_iterations: 1
+epsilon: 0.2
+scale_rewards: group
+drop_degenerate_groups: false
+zero_gradient_round_limit: null
+loss_type: dr_grpo
+use_chunked_grpo_logprobs: true
+
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 1
+max_steps: 60
+learning_rate: 5.0e-6
+lr_scheduler_type: constant
+dataloader_num_workers: 0
+
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+
+output_dir: /mnt/checkpoints/RL_OUTPUT
+save_strategy: steps
+save_steps: 60
+save_total_limit: 1
+logging_steps: 1
+logging_first_step: true
+report_to: []

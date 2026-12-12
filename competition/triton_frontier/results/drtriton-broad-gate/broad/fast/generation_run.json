@@ -1,0 +1,16 @@
+{
+  "max_new_tokens": 2048,
+  "outputs": 78,
+  "panel": "external",
+  "seeds": [
+    731,
+    732,
+    733
+  ],
+  "selection_sha256": "51f01786bfcd02052b1f938201cd10e53cf310aee45b2c9dfe51a2bd3890d370",
+  "source_sha": "2d1dbf64f5c369183537dcff06abd4ae2b185205",
+  "tasks": 26,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "variant": "fast"
+}

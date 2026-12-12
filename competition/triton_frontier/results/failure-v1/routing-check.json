@@ -1,0 +1,44 @@
+{
+  "842": {
+    "different_advantages": 3,
+    "groups": 47,
+    "policy": {
+      "center_first": {
+        "expected_calls": 19.0,
+        "expected_informative_calls": 1.78,
+        "expected_mse": 0.08064149903997228
+      },
+      "online_rule": {
+        "expected_calls": 19.25,
+        "expected_informative_calls": 1.0,
+        "expected_mse": 0.11165746020919239
+      },
+      "uniform": {
+        "expected_calls": 19.250000000000004,
+        "expected_informative_calls": 1.2287234042553192,
+        "expected_mse": 0.06898318042608732
+      }
+    }
+  },
+  "843": {
+    "different_advantages": 1,
+    "groups": 47,
+    "policy": {
+      "center_first": {
+        "expected_calls": 18.38,
+        "expected_informative_calls": 0.8,
+        "expected_mse": 0.003987980105655742
+      },
+      "online_rule": {
+        "expected_calls": 19.5,
+        "expected_informative_calls": 0.25,
+        "expected_mse": 0.04785576126786892
+      },
+      "uniform": {
+        "expected_calls": 19.500000000000004,
+        "expected_informative_calls": 0.4148936170212766,
+        "expected_mse": 0.022496298031904192
+      }
+    }
+  }
+}

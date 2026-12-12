@@ -1,0 +1,25 @@
+{
+  "alternate_passed": 1105,
+  "batch_size": 16,
+  "delimiter_recovered": 34,
+  "device": "NVIDIA H200",
+  "eos_token_id": 151645,
+  "limits": {
+    "math": 384
+  },
+  "model": "qwen3-4b-instruct-2507-cdbee75",
+  "n": 1223,
+  "pad_token_id": 151643,
+  "panel_sha256": "e47a51d580cfb3daa9751ffaf547f2ef45daeec873713f1497a97ca020ae6686",
+  "passed": 1071,
+  "sampling": "greedy",
+  "shard_index": 0,
+  "shards": 1,
+  "tokenizer": "qwen3-4b-instruct-2507-cdbee75",
+  "torch": "2.11.0+cu130",
+  "trailing_delimiter": 38,
+  "transformers": "5.24.1",
+  "truncated": 74,
+  "version": "halo-math-confirmation-v1",
+  "wall_s": 824.50622055
+}

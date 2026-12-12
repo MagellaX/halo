@@ -1,0 +1,44 @@
+{
+  "all": {
+    "after": 191,
+    "before": 28,
+    "changed_draws": 261,
+    "distinct_pairs": 225,
+    "distinct_rescued": 130,
+    "false_pass_covered": 103,
+    "false_pass_repaired": 103,
+    "original_false_pass": 138,
+    "regressions": 0,
+    "replay_flips": 0,
+    "rescued": 163,
+    "tasks": 36
+  },
+  "test": {
+    "after": 20,
+    "before": 3,
+    "changed_draws": 74,
+    "distinct_pairs": 74,
+    "distinct_rescued": 17,
+    "false_pass_covered": 9,
+    "false_pass_repaired": 9,
+    "original_false_pass": 19,
+    "regressions": 0,
+    "replay_flips": 0,
+    "rescued": 17,
+    "tasks": 12
+  },
+  "train": {
+    "after": 171,
+    "before": 25,
+    "changed_draws": 187,
+    "distinct_pairs": 151,
+    "distinct_rescued": 113,
+    "false_pass_covered": 94,
+    "false_pass_repaired": 94,
+    "original_false_pass": 119,
+    "regressions": 0,
+    "replay_flips": 0,
+    "rescued": 146,
+    "tasks": 24
+  }
+}
