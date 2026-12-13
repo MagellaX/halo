@@ -20,6 +20,7 @@ from competition.audited_group_math import group_advantage
 from .analyze_fresh_eval import load_rows, outcomes
 from .analyze_rl_trace import analyze as trace_cost
 from .analyze_three_seed_compiled import PANELS, SEEDS
+from .prepare_release_data import load_release_rows
 
 ROOT = Path(__file__).resolve().parent / "results"
 ARMS = ("full", "audit", "proxy", "targeted")
@@ -45,8 +46,7 @@ def training() -> dict:
     full_vectors, binary_vectors, all_pass = [], [], []
     spans = []
     repeats = defaultdict(list)
-    prompts = ROOT / "release-data-compiled2" / "selected_rl_prompts.jsonl"
-    selected = {json.loads(line)["case"] for line in prompts.read_text(encoding="utf-8").splitlines()}
+    selected = {row["case"] for row in load_release_rows(ROOT)["selected_rl_prompts"]}
     if len(selected) != 31:
         raise ValueError("Unexpected released prompt count")
     for seed in SEEDS:

@@ -13,7 +13,8 @@ from unittest import TestCase
 from .audit_break_even import ROOT, SEEDS, compare, observations, stress
 from .contrast_panel import build_contrast_panel, score_pairs
 from .panel import _sha
-from .release.build_evidence import overlap, space_directory
+from .prepare_release_data import load_release_rows
+from .release.build_evidence import overlap, space_directory, training_prompts
 
 
 class EvidenceTest(TestCase):
@@ -97,11 +98,7 @@ class EvidenceTest(TestCase):
                     self.assertEqual(c["tests"], cases[i - 1]["tests"])
                     self.assertEqual(prompts[i].split("def ref_kernel")[0], prompts[i - 1].split("def ref_kernel")[0])
                     self.assertNotEqual(c["teacher_sha256"], cases[i - 1]["teacher_sha256"])
-            training = []
-            for name in ("curriculum_sft", "frontier_sft", "selected_rl_prompts"):
-                for line in (ROOT / "release-data-compiled2" / f"{name}.jsonl").read_text(encoding="utf-8").splitlines():
-                    row = json.loads(line)
-                    training.append(row["prompt"] if "prompt" in row else row["messages"][1]["content"])
+            training = training_prompts(load_release_rows(ROOT))
             self.assertEqual(overlap(training, prompts[::2])["same_numeric_template"], 16)
             self.assertEqual(overlap(training, prompts[1::2])["same_numeric_template"], 0)
 

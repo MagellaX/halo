@@ -4,7 +4,7 @@
 
 Public fork branch `submission/ft-hf` · [Writeup](https://huggingface.co/spaces/alpha69420/halo-kernel-audit-writeup) · [Film](https://x.com/Infopulsed/status/2131812847902654726) · [X post with writeup](https://x.com/Infopulsed/status/2131813799242121451)
 
-[Codex session logs](../trajectories.tar.gz) include a session index and redaction notes. Private material and sensitive tool payloads are omitted.
+The [Codex session logs](../trajectories.tar.gz) include a reading guide, a file index and redaction notes. The logs preserve development work, failed attempts and debugging. Private exchanges and sensitive tool data are withheld.
 
 ## What I changed
 
@@ -37,20 +37,37 @@ quality advantage. On a strict math check, the original scored
 1,071/1,223 and the merged checkpoint 952/1,223. Formatting explains
 most of the misses.
 
+## Release check
+
+I reran the two public checkpoints on the same panel in separate H200
+workers. The original scored **0/48** on edited programs and the merged
+model scored **24/48**. The table above gives the first evaluation.
+The [reproduction report](triton_frontier/results/public-recheck/README.md)
+includes all 192 new draws, changes by case and the clean checkout checks.
+
 ## How to reproduce
 
-Run the command below with one H200 from the final checkout. Read
-`changed_fast_fraction`. Repeat with the original model at the revision
-in the manifest. The evaluator is part of this change. The
-[training guide](triton_frontier/release/WARM.md) covers both supervised
-stages and the audited RL run. The [transfer report](triton_frontier/TRANSFER_RESULTS.md)
-includes the controls and regressions.
+Use the submitted checkout for both checkpoints. It contains the custom
+evaluator, which generates the 32 cases from the seed. The [public data
+release](https://huggingface.co/datasets/alpha69420/halo-kernel-audit-data/tree/35824d6358ad57971aed50cc914d783b16a8d245)
+includes the training rows and the exact [evaluation panel](https://huggingface.co/datasets/alpha69420/halo-kernel-audit-data/resolve/35824d6358ad57971aed50cc914d783b16a8d245/contrast-eval-638973155.jsonl).
+Run each command on one H200. Read `changed_fast_fraction` in the final
+`HALO_KERNEL_EVAL` line.
 
 ```bash
+python -m competition.triton_frontier.eval_public \
+  --model Qwen/Qwen3-4B-Instruct-2507 \
+  --revision cdbee75f17c01a7cc42f958dc650907174af0554 \
+  --panel contrast --panel-seed 638973155 --turns 1 --benchmark-baseline compiled
+
 python -m competition.triton_frontier.eval_public \
   --model alpha69420/halo-kernel-audit-qwen3-4b --panel contrast \
   --panel-seed 638973155 --turns 1 --benchmark-baseline compiled
 ```
+
+The [training guide](triton_frontier/release/WARM.md) covers both supervised
+stages and the audited RL run with the stock Halo images. The [transfer
+report](triton_frontier/TRANSFER_RESULTS.md) includes the controls and regressions.
 
 ## What this builds on
 

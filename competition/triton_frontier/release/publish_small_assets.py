@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import re
 import sys
@@ -16,16 +15,13 @@ ROOT = Path(__file__).resolve().parent
 if not __package__:
     sys.path.insert(0, str(ROOT.parents[2]))
 
+from competition.triton_frontier.prepare_release_data import prepare  # noqa: E402
 from competition.triton_frontier.release.build_evidence import space_directory as build_space  # noqa: E402
+from competition.triton_frontier.release.fetch_inputs import DATA_FILES, DATASET_ID, REVISION  # noqa: E402
 
-DATASET_ID = "alpha69420/halo-kernel-audit-data"
 SPACE_ID = "alpha69420/halo-kernel-audit-writeup"
-DATA_FILES = {
-    "curriculum_sft.jsonl", "frontier_sft.jsonl", "selected_rl_prompts.jsonl",
-    "fresh_eval.jsonl", "novel_eval.jsonl",
-}
 PUBLIC_FILES = {
-    "dataset": DATA_FILES | {"README.md", "manifest.json", "LICENSE"},
+    "dataset": {*DATA_FILES, "README.md", "manifest.json", "contrast-manifest.json", "LICENSE"},
     "space": {"README.md", "index.html"},
 }
 PRIVATE_MARKER = re.compile(
@@ -56,34 +52,19 @@ def space_directory(output: Path) -> Path:
     return directory
 
 
-def dataset_directory(output: Path | None = None) -> Path:
-    directory = ROOT.parent / "results" / "release-data-compiled2"
-    manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
-    if set(manifest["files"]) != DATA_FILES:
-        raise RuntimeError("Release dataset file list has changed")
-    if any((directory / name).is_symlink() for name in PUBLIC_FILES["dataset"]):
-        raise RuntimeError("Symlinks are not allowed in release data")
-    if output is not None:
-        output.mkdir(parents=True, exist_ok=True)
-    for name, record in manifest["files"].items():
-        path = directory / name
-        if not path.is_file():
-            raise FileNotFoundError(path)
-        # Git can check JSONL out with CRLF on Windows. The generator's
-        # manifest hashes the canonical LF bytes that belong on the Hub.
-        data = path.read_bytes().replace(b"\r\n", b"\n")
-        if hashlib.sha256(data).hexdigest() != record["sha256"]:
-            raise RuntimeError(f"Release dataset hash mismatch: {name}")
-        if len(data.splitlines()) != record["rows"]:
-            raise RuntimeError(f"Release dataset row count mismatch: {name}")
-        if output is not None:
-            (output / name).write_bytes(data)
-    if output is not None:
-        for name in ("README.md", "manifest.json", "LICENSE"):
-            (output / name).write_bytes(
-                (directory / name).read_bytes().replace(b"\r\n", b"\n"))
-    validate_bundle("dataset", output or directory)
-    return output or directory
+def dataset_directory(output: Path) -> Path:
+    """Reconstruct the pinned bundle offline. Only allow reviewed metadata and the six verified inputs."""
+    if output.is_symlink() or (output.exists() and any(output.iterdir())):
+        raise RuntimeError("Use a new or empty directory for the release")
+    output.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix="halo-data-") as temporary:
+        directory = Path(temporary) / "dataset"
+        prepare(directory)
+        validate_bundle("dataset", directory)
+        for name in PUBLIC_FILES["dataset"]:
+            (output / name).write_bytes((directory / name).read_bytes())
+    validate_bundle("dataset", output)
+    return output
 
 
 def publish(asset: str) -> dict:
@@ -113,6 +94,8 @@ def publish(asset: str) -> dict:
                     })
         if info.private or (extra and not template):
             raise RuntimeError("Release target is private or has unrelated files")
+        if asset == "dataset" and info.sha != REVISION and any(f.rfilename in expected for f in info.siblings):
+            raise RuntimeError("The dataset has changed since the pinned release. Review the new revision first.")
         api.upload_folder(folder_path=str(folder), repo_id=repo_id,
                           repo_type=repo_type, allow_patterns=sorted(expected),
                           parent_commit=info.sha, delete_patterns=["style.css"] if template else None,
@@ -136,7 +119,6 @@ def main() -> None:
         with TemporaryDirectory(prefix="halo-preview-") as temp:
             if args.preview is not None:
                 args.preview.mkdir(parents=True, exist_ok=False)
-            dataset_directory()
             builder = dataset_directory if args.asset == "dataset" else space_directory
             folder = builder(args.preview or Path(temp))
             sys.stdout.write(json.dumps({

@@ -1,0 +1,25 @@
+{
+  "config_name": "contrast",
+  "files": {
+    "contrast-eval-638973155.jsonl": {
+      "rows": 32,
+      "sha256": "340905fa98c93a49a525f4b8081b5a059b241030d149b31a58321d602ec41879"
+    }
+  },
+  "original_manifest_sha256": "1baaa3bc6fd9e6990139c1609cce16dc7fe92604bbcdaa2d6498879b9f935a2e",
+  "pairs": 16,
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "source": {
+    "generator": "competition/triton_frontier/contrast_panel.py",
+    "jsonl": "competition/triton_frontier/results/contrast-eval-638973155.jsonl",
+    "panel": "competition/triton_frontier/results/contrast-638973155-panel.json",
+    "repository": "https://github.com/MagellaX/halo",
+    "revision": "1a10ac9371fac235aeba020dbcdb510c22ba5f79"
+  },
+  "split": "test",
+  "variants": [
+    "control",
+    "changed"
+  ]
+}

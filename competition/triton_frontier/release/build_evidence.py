@@ -13,6 +13,7 @@ from pathlib import Path
 
 from competition.triton_frontier.analyze_fresh_eval import SEEDS, load_rows, outcomes
 from competition.triton_frontier.audit_break_even import compare, observations
+from competition.triton_frontier.prepare_release_data import load_release_rows
 
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT.parent / "results"
@@ -55,16 +56,18 @@ def overlap(training: list[str], evaluation: list[str]) -> dict:
     }
 
 
-def evidence() -> dict:
-    def rows(name):
-        path = RESULTS / "release-data-compiled2" / f"{name}.jsonl"
-        return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+def training_prompts(rows: dict[str, list[dict]]) -> list[str]:
+    prompts = [r["messages"][1]["content"] for name in ("curriculum_sft", "frontier_sft") for r in rows[name]]
+    prompts.extend(r["prompt"] for r in rows["selected_rl_prompts"])
+    return prompts
 
-    sft = rows("curriculum_sft") + rows("frontier_sft")
-    training = [r["messages"][1]["content"] for r in sft]
-    training.extend(r["prompt"] for r in rows("selected_rl_prompts"))
+
+def evidence() -> dict:
+    rows = load_release_rows(RESULTS)
+    sft = rows["curriculum_sft"] + rows["frontier_sft"]
+    training = training_prompts(rows)
     teachers = {signature(r["messages"][2]["content"], mask_numbers=True) for r in sft}
-    panels = {k: rows(k + "_eval") for k in ("fresh", "novel")}
+    panels = {k: rows[k + "_eval"] for k in ("fresh", "novel")}
     audit = {k: overlap(training, [r["prompt"] for r in items]) for k, items in panels.items()}
     cases = panels["fresh"]
     keys = [(c["case"], s) for c in cases for s in sorted(SEEDS)]

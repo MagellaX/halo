@@ -13,10 +13,10 @@ import sys
 from pathlib import Path
 
 from competition.triton_frontier.prepare_release_data import CURRICULUM_SHA, FRONTIER_SHA
+from competition.triton_frontier.release.fetch_inputs import SFT_FILES, fetch_inputs
 from competition.triton_frontier.verify_checkpoint import verify
 
 ROOT = Path(__file__).resolve().parents[3]
-RELEASE = ROOT / "competition/triton_frontier/results/release-data-compiled2"
 SFT = ROOT / "scripts/training/sft.py"
 BASE = "Qwen/Qwen3-4B-Instruct-2507"
 REVISION = "cdbee75f17c01a7cc42f958dc650907174af0554"
@@ -125,12 +125,12 @@ def rebuild(output, rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--frozen-release", type=Path, default=RELEASE, help="Directory containing the released JSONL files")
+    parser.add_argument("--frozen-release", type=Path, help="Local release directory. Defaults to pinned public SFT rows.")
     mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--check-only", action="store_true", help="Check frozen SFT rows without GPU, downloads or writes")
+    mode.add_argument("--check-only", action="store_true", help="Check frozen SFT rows without a GPU or model download")
     mode.add_argument("--output", type=Path, help="New scratch directory for both stages and merged checkpoints")
     args = parser.parse_args()
-    rows = load_rows(args.frozen_release)
+    rows = load_rows(args.frozen_release or fetch_inputs(SFT_FILES))
     if args.check_only:
         sys.stdout.write(json.dumps({"model": BASE, "revision": REVISION, "rows": {k: len(v) for k, v in rows.items()}})
                          + "\n")

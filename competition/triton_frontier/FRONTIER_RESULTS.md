@@ -1,5 +1,10 @@
 # Frontier experiment log
 
+**Release update, December 13, 2026 (UTC).** The hosting and evaluation
+plans below describe an earlier experiment. The [released checkpoint](https://huggingface.co/alpha69420/halo-kernel-audit-qwen3-4b)
+uses the later `compiled2` reward. See the [public inputs](https://huggingface.co/datasets/alpha69420/halo-kernel-audit-data/tree/35824d6358ad57971aed50cc914d783b16a8d245)
+and the [transfer and regression checks](TRANSFER_RESULTS.md) for that run.
+
 These are measured development results for Qwen3-4B-Instruct-2507 on Halo 1.3.0. The 54-program synthetic panel contains 40 training programs and 14 held-out parameter combinations across four fused workload families. The held-out combinations share reference templates with training, so they are not evidence of transfer to new workload families.
 
 ## SFT warm start

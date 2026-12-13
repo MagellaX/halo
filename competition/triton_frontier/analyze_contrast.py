@@ -14,7 +14,8 @@ from tempfile import TemporaryDirectory
 from .analyze_fresh_eval import load_rows, outcomes
 from .analyze_regression import CHECKPOINTS
 from .contrast_panel import build_contrast_panel, score_pairs
-from .release.build_evidence import overlap
+from .prepare_release_data import load_release_rows
+from .release.build_evidence import overlap, training_prompts
 
 PANEL_SEED = 638973155
 PANEL_SHA = "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469"
@@ -39,10 +40,7 @@ def panel(root: Path):
         if data != (folder / "panel.json").read_bytes() or hashlib.sha256(data).hexdigest() != PANEL_SHA:
             raise ValueError("Recorded panel differs from generator")
         prompts = [(folder / c["case"] / "prompt.txt").read_text(encoding="utf-8") for c in cases]
-    training = []
-    for name in ("curriculum_sft", "frontier_sft", "selected_rl_prompts"):
-        rows = _lines(root / "release-data-compiled2" / f"{name}.jsonl")
-        training.extend(r["prompt"] if "prompt" in r else r["messages"][1]["content"] for r in rows)
+    training = training_prompts(load_release_rows(root))
     return cases, {kind: overlap(training, prompts[i::2]) for i, kind in enumerate(("control", "changed"))}
 
 

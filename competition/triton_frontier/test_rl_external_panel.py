@@ -8,7 +8,8 @@ from collections import Counter
 from pathlib import Path
 
 from . import rl_external_panel as panel
-from .release.build_evidence import overlap, reference
+from .prepare_release_data import load_release_rows
+from .release.build_evidence import overlap, reference, training_prompts
 
 ROOT = Path(__file__).resolve().parent
 PANEL_SHA = "ed2e79db9c6b83a87cf96a4cf1ce06ef41d5fa8be467678d83a75fb876f8bc43"
@@ -38,10 +39,7 @@ class ExternalPanelTest(unittest.TestCase):
         self.assertTrue(set(ids) <= failed)
 
     def test_training_overlap(self):
-        data = ROOT / "results/release-data-compiled2"
-        sft = _read_rows(data / "curriculum_sft.jsonl") + _read_rows(data / "frontier_sft.jsonl")
-        prompts = [row["messages"][1]["content"] for row in sft]
-        prompts.extend(row["prompt"] for row in _read_rows(data / "selected_rl_prompts.jsonl"))
+        prompts = training_prompts(load_release_rows())
         self.assertEqual(len(prompts), 337)
         self.assertEqual(
             overlap(prompts, [item["prompt"] for item in self.items]),

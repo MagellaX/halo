@@ -13,11 +13,13 @@ from pathlib import Path
 
 import modal
 
+from competition.triton_frontier.release.fetch_inputs import RELEASE, RL_FILE, fetch_inputs
+
 ROOT = Path(__file__).resolve().parents[2] if modal.is_local() else Path("/workspace")
 MODEL = "merged-frontier-frontier-sft-step20-1d0d93bf3712-step20-f317e83a21df"
 SCREEN = "frontier-frontier-sft-step20-1d0d93bf3712-step20-t0p8-p0p95-screen-542fd61b8b2d"
 COMPILED_SCREEN = "frontier-compiled-reward-screen-dedup.json"
-FROZEN_RELEASE = "/workspace/frozen-release"
+FROZEN_RELEASE = Path("/workspace/frozen-release")
 app = modal.App("halo-triton-frontier-paired-rl")
 volume = modal.Volume.from_name("halo-frontier-cloud", version=2)
 base_image = modal.Image.from_dockerfile(
@@ -26,17 +28,10 @@ base_image = modal.Image.from_dockerfile(
 ).entrypoint([])
 image = base_image.add_local_dir(
     str(ROOT / "competition"), "/workspace/competition",
-    ignore=lambda path: (path.is_dir() and path.name in {"results", "__pycache__"})
-    or (path.is_file() and path.suffix not in {".py", ".yaml", ".yml"}),
+    ignore=lambda path: bool({"results", "__pycache__"}.intersection(path.parts))
+    or path.suffix not in {"", ".py", ".yaml", ".yml"},
 )
-# Modal calls ignore with paths relative to competition. Only mount the two public selection files from results.
-release = ROOT / "competition/triton_frontier/results/release-data-compiled2"
-paired_code = base_image.add_local_dir(
-    str(ROOT / "competition"), "/workspace/competition",
-    ignore=lambda path: "results" in path.parts or path.suffix not in {".py", ".yaml", ".yml"},
-)
-paired_image = (paired_code.add_local_file(release / "manifest.json", FROZEN_RELEASE + "/manifest.json")
-                .add_local_file(release / "selected_rl_prompts.jsonl", FROZEN_RELEASE + "/selected_rl_prompts.jsonl"))
+paired_image = image.add_local_file(RELEASE / "manifest.json", str(FROZEN_RELEASE / "manifest.json"))
 
 
 def _selection_args(store: Path, objective: str) -> list[str]:
@@ -46,7 +41,8 @@ def _selection_args(store: Path, objective: str) -> list[str]:
     compiled = store / COMPILED_SCREEN
     summary = screen / "summary.json"
     if objective == "compiled2" and not all(p.is_file() for p in (summary, screen / "records.jsonl", compiled)):
-        return ["--frozen-release", FROZEN_RELEASE]
+        release = fetch_inputs((RL_FILE,), release=FROZEN_RELEASE)
+        return ["--frozen-release", str(release)]
     if not summary.is_file():
         raise FileNotFoundError(summary)
     args = ["--screen", str(screen)]
@@ -68,7 +64,7 @@ def wait_for_server(server: subprocess.Popen, url: str) -> None:
             time.sleep(15)
 
 
-@app.function(image=paired_code, cpu=4, memory=16384, timeout=600)
+@app.function(image=image, cpu=4, memory=16384, timeout=600)
 def smoke_revisions() -> dict:
     """Exercise the real CPU feedback and final-turn boundary in the cloud image."""
     import tempfile  # noqa: PLC0415

@@ -1,0 +1,219 @@
+{
+  "cpu_validation": {
+    "pytest_passed": 91,
+    "subtests_passed": 27,
+    "training": "data and dry run only",
+    "warnings": 18
+  },
+  "dataset_revision": "35824d6358ad57971aed50cc914d783b16a8d245",
+  "date_utc": "2026-12-13",
+  "gpu_evaluations": {
+    "merged": {
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 8,
+          "both_fast": 8,
+          "changed_correct": 9,
+          "changed_fast": 9,
+          "control_correct": 10,
+          "control_fast": 10,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 4,
+          "both_fast": 4,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 5,
+          "control_fast": 5,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 5,
+          "both_fast": 5,
+          "changed_correct": 5,
+          "changed_fast": 5,
+          "control_correct": 12,
+          "control_fast": 12,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "changed_fast_fraction": 0.5,
+      "comparison_to_first_evaluation": {
+        "changed_gained": 2,
+        "changed_lost": 0,
+        "draws": 96,
+        "same_correctness": 93,
+        "same_fast": 93,
+        "same_source": 82
+      },
+      "elapsed_seconds": 1978.82,
+      "model": "alpha69420/halo-kernel-audit-qwen3-4b",
+      "pairs": 16,
+      "per_seed": {
+        "731": {
+          "both_correct": 7,
+          "changed_correct": 9,
+          "changed_draws": 16,
+          "changed_fast": 9
+        },
+        "732": {
+          "both_correct": 9,
+          "changed_correct": 9,
+          "changed_draws": 16,
+          "changed_fast": 9
+        },
+        "733": {
+          "both_correct": 6,
+          "changed_correct": 6,
+          "changed_draws": 16,
+          "changed_fast": 6
+        }
+      },
+      "revision": "3f888e85be8de0c1b3811de1c3002bd23b14f25c",
+      "rows_sha256": "98e1297ab1a02847b6fb8a3393f365acbc665a7618ddbb84953a1da872b749a6",
+      "total": {
+        "both_correct": 22,
+        "both_fast": 22,
+        "changed_correct": 24,
+        "changed_fast": 24,
+        "control_correct": 39,
+        "control_fast": 39,
+        "draw_pairs": 48,
+        "identical_code": 0
+      }
+    },
+    "original": {
+      "by_family": {
+        "masked_softmax_fusion": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_layernorm_gate": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "residual_norm_gate": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        },
+        "swiglu_residual": {
+          "both_correct": 0,
+          "both_fast": 0,
+          "changed_correct": 0,
+          "changed_fast": 0,
+          "control_correct": 0,
+          "control_fast": 0,
+          "draw_pairs": 12,
+          "identical_code": 0
+        }
+      },
+      "changed_fast_fraction": 0.0,
+      "comparison_to_first_evaluation": {
+        "changed_gained": 0,
+        "changed_lost": 0,
+        "draws": 96,
+        "same_correctness": 96,
+        "same_fast": 96,
+        "same_source": 23
+      },
+      "elapsed_seconds": 2071.16,
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "pairs": 16,
+      "per_seed": {
+        "731": {
+          "both_correct": 0,
+          "changed_correct": 0,
+          "changed_draws": 16,
+          "changed_fast": 0
+        },
+        "732": {
+          "both_correct": 0,
+          "changed_correct": 0,
+          "changed_draws": 16,
+          "changed_fast": 0
+        },
+        "733": {
+          "both_correct": 0,
+          "changed_correct": 0,
+          "changed_draws": 16,
+          "changed_fast": 0
+        }
+      },
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "rows_sha256": "1c1b7ed4db6fb8af436cec4c766f6afc70b6b90b7cb45db7af3e1610f577a4e6",
+      "total": {
+        "both_correct": 0,
+        "both_fast": 0,
+        "changed_correct": 0,
+        "changed_fast": 0,
+        "control_correct": 0,
+        "control_fast": 0,
+        "draw_pairs": 48,
+        "identical_code": 0
+      }
+    }
+  },
+  "hardware": "one NVIDIA H200 per model in separate calls of one Modal application",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "inputs": {
+    "contrast-eval-638973155.jsonl": {
+      "rows": 32,
+      "sha256": "340905fa98c93a49a525f4b8081b5a059b241030d149b31a58321d602ec41879"
+    },
+    "curriculum_sft.jsonl": {
+      "rows": 186,
+      "sha256": "bb8160c3807c650826ad72e3345f1750917f9f9ad3584f99e1d66c2cca6c89a9"
+    },
+    "fresh_eval.jsonl": {
+      "rows": 16,
+      "sha256": "4a39bca1e897a08acfc838b6d4c5f6feb98f9c2ab72e93db12879feb55910dae"
+    },
+    "frontier_sft.jsonl": {
+      "rows": 120,
+      "sha256": "258f4d4b998eed179627d82a7083cc4586b305949c9a15ac51d2ddb40d49bb3d"
+    },
+    "novel_eval.jsonl": {
+      "rows": 8,
+      "sha256": "969e7b970f6abafda8abdf23659bbae2a37a6471dd86e2c522584e2eeed6fa5d"
+    },
+    "selected_rl_prompts.jsonl": {
+      "rows": 31,
+      "sha256": "bad2cae7830ae87298301449ea4bc65cf2957e4c428edbc58a9c0713d506dcbc"
+    }
+  },
+  "panel_seed": 638973155,
+  "panel_sha256": "6a3999f6795c77d2699c85b1c2729f9416c12d246cebcbb7a4b457a763178469",
+  "source_commit": "1a10ac9371fac235aeba020dbcdb510c22ba5f79"
+}
