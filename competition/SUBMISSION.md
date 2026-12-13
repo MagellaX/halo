@@ -4,6 +4,8 @@
 
 Public fork branch `submission/ft-hf` · [Writeup](https://huggingface.co/spaces/alpha69420/halo-kernel-audit-writeup) · [Film](https://x.com/Infopulsed/status/2131812847902654726) · [X post with writeup](https://x.com/Infopulsed/status/2131813799242121451)
 
+[Codex session logs](../trajectories.tar.gz) include a session index and redaction notes. Private material and sensitive tool payloads are omitted.
+
 ## What I changed
 
 I used Halo to fine-tune Qwen to write fused Triton kernels. After two
